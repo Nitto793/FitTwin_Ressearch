@@ -1,0 +1,30 @@
+UTC 2026-11-29T15:14:41.599904+00:00
+Protocol SHA256 4b3afa2b42a6a53884665e7dc9e578ab833549849deea64e23feeb5a9d223cd0
+Participant split SHA256 481337f47e8b81a56d2cce76600fdcec1ad0b63783113ab1068f69eb231bc8b0
+   n  users      rho  within_mean  within_users    ci_low  ci_high   dataset load_type unit configuration
+8521     38 0.059712     0.063356            37  0.026826 0.100788 SoccerMon      srpe   AU training_days
+ 390     11 0.073803     0.074386            10 -0.084780 0.226128    PMData      srpe   AU training_days
+       n  users  age_windows  date_windows  date_users  eligible_windows  eligible_users  mean_weekly_days  median_weekly_days  mean_ratio  sd_ratio  p10_ratio  median_ratio  p90_ratio  window_coverage  user_coverage dataset load_type    unit configuration  fatigue_spearman  fatigue_n
+11305415  37488     10527143       4210087       25628           4188831           25614          2.116141            0.889503    1.007081  0.288028   0.834292      1.000000   1.133591         0.397908       0.683259   Fit20  exercise seconds        full_4               NaN        NaN
+11305415  37488     10527143         55831        3026             55132            3015          2.116141            0.889503    0.945664  0.370732   0.573574      0.976726   1.368271         0.005237       0.080426   Fit20  exercise seconds        full_6               NaN        NaN
+11305415  37488     10527143          6507         518              6334             513          2.116141            0.889503    1.002452  0.190043   0.849103      0.997190   1.133700         0.000602       0.013684   Fit20  exercise seconds        full_8               NaN        NaN
+    n  users   minimum        p01        p05     median  near20  low_windows  low_users  trigger_rate  high_ratio_rate  next_fatigue  fatigue_n   dataset load_type unit configuration
+14961     38 54.285714 110.928571 164.285714 343.928571       0            0          0           0.0              NaN           NaN          0 SoccerMon      srpe   AU    8days_20AU
+  884     11 33.928571  49.642857  55.464286 183.571429       0            0          0           0.0              NaN           NaN          0    PMData      srpe   AU    8days_20AU
+Prior tests: 2026-11-29T22:32:15.884101 ['prepare_data.py']
+Prepare SoccerMon
+Prepare PMData
+Prepare Fit20
+Prepare Running
+2026-11-29T22:34:14.468125 ['-m', 'pytest', '-q', 'tests']
+.............                                                            [100%]
+13 passed in 2.11s
+2026-11-29T22:34:17.600607 ['experiments.py']
+Experiments SoccerMon srpe
+Experiments PMData srpe
+Experiments Fit20 exercise
+Experiments Fit20 sessions
+Experiments Running duration
+Experiments Running distance
+2026-11-29T22:36:32.692003 ['publish.py']
+Verified input counts, split, zero-omission identity and transition denominators.

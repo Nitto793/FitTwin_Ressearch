@@ -1,0 +1,89 @@
+{
+  "seed": 42,
+  "bootstrap_repeats": 1000,
+  "split_development": 0.8,
+  "ratio_defaults": [
+    0.8,
+    1.3,
+    1.5
+  ],
+  "candidates": [
+    [
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    [
+      1.1,
+      1.2,
+      1.3,
+      1.4
+    ],
+    [
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      2.0
+    ]
+  ],
+  "low_candidates": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    50,
+    60
+  ],
+  "low_training_days": [
+    4,
+    6,
+    8
+  ],
+  "estimated_gate": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "full_gate": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "omission": [
+    0,
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "repeats": 100,
+  "sampled_proxy_users_per_mode": 64,
+  "status_codes": {
+    "0": "Reduced Load",
+    "1": "Stable Load",
+    "2": "Increased Load",
+    "3": "Marked Load Increase",
+    "4": "Cold Start",
+    "5": "No Baseline",
+    "6": "Sparse Training History",
+    "7": "Low Baseline",
+    "8": "Incomplete Record"
+  },
+  "unit_by_load": {
+    "srpe": "AU",
+    "exercise": "seconds",
+    "sessions": "sessions",
+    "duration": "minutes",
+    "distance": "km"
+  }
+}

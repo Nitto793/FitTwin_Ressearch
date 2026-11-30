@@ -1,0 +1,5 @@
+feature,ratio,strain,tolerance,fatigue,n,users,dataset,split,load_type,configuration
+ratio,1.0,0.4410098356535775,-0.3078765143900881,0.02637513312679064,7789,38,SoccerMon,Development,srpe,complete_case
+strain,0.4410098356535775,1.0,0.6738310275158967,0.05221423918234928,7789,38,SoccerMon,Development,srpe,complete_case
+tolerance,-0.3078765143900881,0.6738310275158967,1.0,0.024427273846410833,7789,38,SoccerMon,Development,srpe,complete_case
+fatigue,0.02637513312679064,0.05221423918234928,0.024427273846410833,1.0,7789,38,SoccerMon,Development,srpe,complete_case

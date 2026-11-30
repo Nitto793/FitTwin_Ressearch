@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "seed": 42,
+  "prediction_time": "End of analysis day",
+  "primary": "next_fatigue",
+  "secondary": "next_readiness",
+  "development": "Existing SoccerMon Development IDs only",
+  "sample": "Complete cases on every requested M0-M9 feature, finite 28-day metrics, tolerance >=20, n28 >=8, training day",
+  "fit": "Unweighted OLS with intercept, native units, no scaling, no imputation, Stable reference fixed across folds",
+  "outer": 5,
+  "inner": 5,
+  "folds": "GroupKFold grouped by participant",
+  "selection_metric": "Participant-weighted MAE; RMSE and all other metrics descriptive",
+  "bootstrap": "2000 paired participant draws, percentile 95% interval, seed 42",
+  "default": [
+    0.8,
+    1.3,
+    1.5
+  ],
+  "one_at_a_time": [
+    [
+      0.7,
+      0.8,
+      0.9
+    ],
+    [
+      1.1,
+      1.2,
+      1.3,
+      1.4
+    ],
+    [
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8
+    ]
+  ],
+  "min_category_users": 10,
+  "minimum_improvement": 0.05,
+  "selection": "Rank inner out-of-fold MAE on training participants. For a nondefault change require at least 10 feedback participants per class, gain >=0.05 and paired lower CI >0 against BOTH M5 and default M9. Otherwise retain default. Rank without engineering margin separately. Ties prefer default.",
+  "outer_guard": "Only advance a nondefault all-development choice if nested outer procedure also passes both improvement criteria.",
+  "continuous": "Choose lowest inner user-MAE among M6,M7,M8; report outer predictions of the selection process. Final continuous model selected on all Development with grouped CV.",
+  "training_days": "Keep 8 for primary validation; evaluate 4,6,8 and tiered as separate engineering comparisons. No joint optimization.",
+  "large_missing": "Stratify by whole-history weekly training frequency and max complete-window n28 (4-5,6-7,8+). Up to 8 users per occupied stratum; descriptive sample, no population weights. Identical omissions across gates; uniform without replacement among complete positive training days per user per repeat.",
+  "holdout": "Fit models on all Development before first holdout outcomes read. Evaluate frozen models once and retain receipt. External PMData after lock; no refitting there."
+}

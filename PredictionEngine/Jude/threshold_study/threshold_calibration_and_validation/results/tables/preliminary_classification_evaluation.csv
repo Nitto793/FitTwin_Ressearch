@@ -1,0 +1,34 @@
+tier,n,users,dataset,split,load_type,configuration
+Sparse Training History,941,29,SoccerMon,Development,srpe,tiered_4_8
+No Baseline,1567,23,SoccerMon,Development,srpe,tiered_4_8
+Cold Start,1080,40,SoccerMon,Development,srpe,tiered_4_8
+Full Classification,14961,38,SoccerMon,Development,srpe,tiered_4_8
+Preliminary Classification,1325,31,SoccerMon,Development,srpe,tiered_4_8
+Incomplete Record,158,6,SoccerMon,Development,srpe,tiered_4_8
+Sparse Training History,177,7,PMData,External,srpe,tiered_4_8
+No Baseline,30,3,PMData,External,srpe,tiered_4_8
+Full Classification,884,11,PMData,External,srpe,tiered_4_8
+Preliminary Classification,260,8,PMData,External,srpe,tiered_4_8
+Cold Start,385,15,PMData,External,srpe,tiered_4_8
+Low Baseline,1,1,PMData,External,srpe,tiered_4_8
+Preliminary Classification,4182497,25555,Fit20,Whole proxy cohort,exercise,tiered_4_8
+Incomplete Record,39804,1548,Fit20,Whole proxy cohort,exercise,tiered_4_8
+Full Classification,6334,513,Fit20,Whole proxy cohort,exercise,tiered_4_8
+Sparse Training History,5363952,25888,Fit20,Whole proxy cohort,exercise,tiered_4_8
+No Baseline,934556,12459,Fit20,Whole proxy cohort,exercise,tiered_4_8
+Cold Start,778272,37488,Fit20,Whole proxy cohort,exercise,tiered_4_8
+Preliminary Classification,4203580,25569,Fit20,Whole proxy cohort,sessions,tiered_4_8
+Full Classification,6507,518,Fit20,Whole proxy cohort,sessions,tiered_4_8
+Cold Start,778272,37488,Fit20,Whole proxy cohort,sessions,tiered_4_8
+Sparse Training History,5382500,25894,Fit20,Whole proxy cohort,sessions,tiered_4_8
+No Baseline,934556,12459,Fit20,Whole proxy cohort,sessions,tiered_4_8
+Full Classification,14293934,34272,Running,Whole proxy cohort,duration,tiered_4_8
+Preliminary Classification,3982345,31972,Running,Whole proxy cohort,duration,tiered_4_8
+Cold Start,978147,36412,Running,Whole proxy cohort,duration,tiered_4_8
+Sparse Training History,2825833,27871,Running,Whole proxy cohort,duration,tiered_4_8
+No Baseline,2062725,20644,Running,Whole proxy cohort,duration,tiered_4_8
+Sparse Training History,2825833,27871,Running,Whole proxy cohort,distance,tiered_4_8
+No Baseline,2062725,20644,Running,Whole proxy cohort,distance,tiered_4_8
+Full Classification,14293934,34272,Running,Whole proxy cohort,distance,tiered_4_8
+Preliminary Classification,3982345,31972,Running,Whole proxy cohort,distance,tiered_4_8
+Cold Start,978147,36412,Running,Whole proxy cohort,distance,tiered_4_8

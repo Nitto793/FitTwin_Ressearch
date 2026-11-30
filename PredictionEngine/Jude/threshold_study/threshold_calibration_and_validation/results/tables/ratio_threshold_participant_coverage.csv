@@ -1,0 +1,1441 @@
+context,cuts,fold,category,n,users,missing,within_delta,paired_users,dataset,split,load_type,configuration
+outer_1_inner,0.8/1.3/1.5,0,Reduced Load,875,29,False,-0.05803211479811344,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,0,Stable Load,4349,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,0,Increased Load,522,30,False,0.06958825351771172,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,0,Marked Load Increase,486,29,False,0.005420534974233782,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,1,Reduced Load,197,6,False,-0.15188812104378036,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,1,Stable Load,856,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,1,Increased Load,106,7,False,0.15105487314756486,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,1,Marked Load Increase,83,7,False,0.05312681576721293,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,2,Reduced Load,146,6,False,-0.03973196524911504,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,2,Stable Load,965,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,2,Increased Load,70,6,False,0.1375725201233556,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,2,Marked Load Increase,62,5,False,-0.05120438449632294,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,3,Reduced Load,152,6,False,0.012016868499349354,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,3,Stable Load,924,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,3,Increased Load,80,6,False,0.06590938557382271,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,3,Marked Load Increase,78,6,False,0.034507159441204305,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,4,Reduced Load,179,5,False,-0.0916934124696251,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,4,Stable Load,792,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,4,Increased Load,148,5,False,-0.005721084216196104,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,4,Marked Load Increase,147,5,False,-0.08185634293154616,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,5,Reduced Load,201,6,False,-0.02447416000598131,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,5,Stable Load,812,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,5,Increased Load,118,6,False,-0.02700375326728192,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.5,5,Marked Load Increase,116,6,False,0.0405947473957348,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,0,Reduced Load,461,29,False,-0.08115616806631729,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,0,Stable Load,4763,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,0,Increased Load,522,30,False,0.07324656369458044,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,0,Marked Load Increase,486,29,False,0.009391819869489238,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,1,Reduced Load,110,6,False,-0.1603912017541996,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,1,Stable Load,943,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,1,Increased Load,106,7,False,0.16939436555690873,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,1,Marked Load Increase,83,7,False,0.07146630817655682,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,2,Reduced Load,60,6,False,-0.04503953425211046,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,2,Stable Load,1051,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,2,Increased Load,70,6,False,0.14149472728215104,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,2,Marked Load Increase,62,5,False,-0.045414144574499014,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,3,Reduced Load,77,6,False,-0.012529866299427242,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,3,Stable Load,999,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,3,Increased Load,80,6,False,0.05921966684716473,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,3,Marked Load Increase,78,6,False,0.02781744071454632,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,4,Reduced Load,101,5,False,-0.09812516768496274,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,4,Stable Load,870,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,4,Increased Load,148,5,False,-4.1800774258415885e-05,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,4,Marked Load Increase,147,5,False,-0.07617705948960847,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,5,Reduced Load,113,6,False,-0.09252323694399396,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,5,Stable Load,900,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,5,Increased Load,118,6,False,-0.03207350149425844,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.7/1.3/1.5,5,Marked Load Increase,116,6,False,0.03552499916875829,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,0,Reduced Load,1599,30,False,-0.07242081902003465,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,0,Stable Load,3625,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,0,Increased Load,522,30,False,0.05530152543644452,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,0,Marked Load Increase,486,29,False,-0.008581286502668742,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,1,Reduced Load,337,7,False,-0.14022893423561936,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,1,Stable Load,716,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,1,Increased Load,106,7,False,0.12972631333115192,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,1,Marked Load Increase,83,7,False,0.031798255950800006,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,2,Reduced Load,318,6,False,-0.06474257978950397,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,2,Stable Load,793,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,2,Increased Load,70,6,False,0.12366180964087725,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,2,Marked Load Increase,62,5,False,-0.06338743315372834,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,3,Reduced Load,313,6,False,-0.06058934228636814,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,3,Stable Load,763,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,3,Increased Load,80,6,False,0.04383820624500615,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,3,Marked Load Increase,78,6,False,0.012435980112387742,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,4,Reduced Load,294,5,False,-0.050975008712337025,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,4,Stable Load,677,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,4,Increased Load,148,5,False,-0.006432363361102223,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,4,Marked Load Increase,147,5,False,-0.08256762207645227,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,5,Reduced Load,337,6,False,-0.03069257582246439,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,5,Stable Load,676,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,5,Increased Load,118,6,False,-0.036979451455752876,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.9/1.3/1.5,5,Marked Load Increase,116,6,False,0.030619049207263844,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,0,Reduced Load,875,29,False,-0.030790313091304807,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,0,Stable Load,2923,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,0,Increased Load,1948,30,False,0.0886889858078929,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,0,Marked Load Increase,486,29,False,0.034956279842289106,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,1,Reduced Load,197,6,False,-0.11046326617659726,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,1,Stable Load,573,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,1,Increased Load,389,7,False,0.1426595330213948,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,1,Marked Load Increase,83,7,False,0.1064909770819413,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,2,Reduced Load,146,6,False,-0.016662034142178078,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,2,Stable Load,688,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,2,Increased Load,347,6,False,0.1134431267573363,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,2,Marked Load Increase,62,5,False,-0.03521559683276774,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,3,Reduced Load,152,6,False,0.05009053121381216,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,3,Stable Load,642,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,3,Increased Load,362,6,False,0.11967527392491568,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,3,Marked Load Increase,78,6,False,0.07258082215566712,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,4,Reduced Load,179,5,False,-0.04851679259280202,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,4,Stable Load,519,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,4,Increased Load,421,5,False,0.08416771758809656,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,4,Marked Load Increase,147,5,False,-0.03867972305472307,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,5,Reduced Load,201,6,False,-0.031354417009008394,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,5,Stable Load,501,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,5,Increased Load,429,6,False,-0.026249358157828546,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.1/1.5,5,Marked Load Increase,116,6,False,0.03371449039270772,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,0,Reduced Load,875,29,False,-0.04367046136231395,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,0,Stable Load,3790,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,0,Increased Load,1081,30,False,0.09499993685990375,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,0,Marked Load Increase,486,29,False,0.019222266165273297,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,1,Reduced Load,197,6,False,-0.13330661092720555,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,1,Stable Load,735,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,1,Increased Load,227,7,False,0.18396184283023068,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,1,Marked Load Increase,83,7,False,0.06905382443856276,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,2,Reduced Load,146,6,False,-0.016702481297853716,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,2,Stable Load,881,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,2,Increased Load,154,6,False,0.16868888287045106,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,2,Marked Load Increase,62,5,False,-0.02681655277441717,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,3,Reduced Load,152,6,False,0.03267068665991905,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,3,Stable Load,814,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,3,Increased Load,190,6,False,0.0952599359185331,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,3,Marked Load Increase,78,6,False,0.055160977601774,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,4,Reduced Load,179,5,False,-0.07146060607482055,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,4,Stable Load,681,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,4,Increased Load,259,5,False,0.06449149064989354,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,4,Marked Load Increase,147,5,False,-0.061623536536741595,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,5,Reduced Load,201,6,False,-0.03418498595702676,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,5,Stable Load,679,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,5,Increased Load,251,6,False,-0.05731419333297912,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.2/1.5,5,Marked Load Increase,116,6,False,0.03088392144468936,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,0,Reduced Load,875,29,False,-0.062108386781219986,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,0,Stable Load,4675,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,0,Increased Load,196,28,False,0.033058391087881396,28,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,0,Marked Load Increase,486,29,False,0.0015428358919983326,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,1,Reduced Load,197,6,False,-0.15272983785695593,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,1,Stable Load,923,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,1,Increased Load,39,7,False,0.12583074885767895,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,1,Marked Load Increase,83,7,False,0.052405344213062435,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,2,Reduced Load,146,6,False,-0.0490382175236496,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,2,Stable Load,1010,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,2,Increased Load,25,5,False,0.06260267942213175,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,2,Marked Load Increase,62,5,False,-0.06122016440071203,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,3,Reduced Load,152,6,False,0.006513167896967727,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,3,Stable Load,975,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,3,Increased Load,29,5,False,0.09253456833700505,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,3,Marked Load Increase,78,6,False,0.029003458838822677,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,4,Reduced Load,179,5,False,-0.08752064496516701,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,4,Stable Load,878,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,4,Increased Load,62,5,False,0.05296275192976552,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,4,Marked Load Increase,147,5,False,-0.07768357542708806,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,5,Reduced Load,201,6,False,-0.03200177782128629,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,5,Stable Load,889,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,5,Increased Load,41,6,False,-0.16594671499793087,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.4/1.5,5,Marked Load Increase,116,6,False,0.03306712958042982,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,0,Reduced Load,875,29,False,-0.05803211479811344,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,0,Stable Load,4349,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,0,Increased Load,326,29,False,0.0670180754465587,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,0,Marked Load Increase,682,29,False,0.0010576939278332503,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,1,Reduced Load,197,6,False,-0.15188812104378036,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,1,Stable Load,856,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,1,Increased Load,67,6,False,0.03495709051259932,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,1,Marked Load Increase,122,7,False,0.07207376236194284,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,2,Reduced Load,146,6,False,-0.03973196524911504,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,2,Stable Load,965,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,2,Increased Load,45,6,False,0.15798270303353865,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,2,Marked Load Increase,87,5,False,-0.04735943149535986,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,3,Reduced Load,152,6,False,0.012016868499349354,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,3,Stable Load,924,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,3,Increased Load,51,6,False,0.09124979951717786,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,3,Marked Load Increase,107,6,False,0.04249066324618204,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,4,Reduced Load,179,5,False,-0.0916934124696251,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,4,Stable Load,792,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,4,Increased Load,86,5,False,-0.038291822656499705,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,4,Marked Load Increase,209,5,False,-0.05377448098719828,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,5,Reduced Load,201,6,False,-0.02447416000598131,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,5,Stable Load,812,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,5,Increased Load,77,6,False,0.07164095714213436,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.4,5,Marked Load Increase,157,6,False,-0.037186271615122855,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,0,Reduced Load,875,29,False,-0.05803211479811344,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,0,Stable Load,4349,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,0,Increased Load,653,30,False,0.049249275338464286,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,0,Marked Load Increase,355,29,False,0.013629739104962442,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,1,Reduced Load,197,6,False,-0.15188812104378036,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,1,Stable Load,856,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,1,Increased Load,124,7,False,0.1567467736151141,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,1,Marked Load Increase,65,7,False,-0.006611044894293031,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,2,Reduced Load,146,6,False,-0.03973196524911504,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,2,Stable Load,965,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,2,Increased Load,79,6,False,0.09687159192242745,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,2,Marked Load Increase,53,5,False,-0.030714874006812564,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,3,Reduced Load,152,6,False,0.012016868499349354,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,3,Stable Load,924,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,3,Increased Load,108,6,False,0.0437721494533209,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,3,Marked Load Increase,50,6,False,0.07871418698156529,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,4,Reduced Load,179,5,False,-0.0916934124696251,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,4,Stable Load,792,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,4,Increased Load,194,5,False,-0.0032190713337483245,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,4,Marked Load Increase,101,5,False,-0.12116461742445575,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,5,Reduced Load,201,6,False,-0.02447416000598131,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,5,Stable Load,812,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,5,Increased Load,148,6,False,-0.07458604112293643,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.6,5,Marked Load Increase,86,6,False,0.1214420139284853,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,0,Reduced Load,875,29,False,-0.05803211479811344,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,0,Stable Load,4349,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,0,Increased Load,734,30,False,0.042785090922122765,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,0,Marked Load Increase,274,28,False,0.019939758508775496,28,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,1,Reduced Load,197,6,False,-0.15188812104378036,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,1,Stable Load,856,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,1,Increased Load,139,7,False,0.16601836529272088,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,1,Marked Load Increase,50,7,False,-0.056270908839871216,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,2,Reduced Load,146,6,False,-0.03973196524911504,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,2,Stable Load,965,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,2,Increased Load,92,6,False,0.06503649944869568,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,2,Marked Load Increase,40,5,False,0.012300999009060476,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,3,Reduced Load,152,6,False,0.012016868499349354,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,3,Stable Load,924,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,3,Increased Load,119,6,False,0.0330359404968672,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,3,Marked Load Increase,39,6,False,0.13979477306215138,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,4,Reduced Load,179,5,False,-0.0916934124696251,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,4,Stable Load,792,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,4,Increased Load,216,5,False,-0.013506688851721637,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,4,Marked Load Increase,79,5,False,-0.07788950275417968,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,5,Reduced Load,201,6,False,-0.02447416000598131,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,5,Stable Load,812,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,5,Increased Load,168,6,False,-0.06657950413335538,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.7,5,Marked Load Increase,66,5,False,0.08827669609550001,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,0,Reduced Load,875,29,False,-0.05803211479811344,29,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,0,Stable Load,4349,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,0,Increased Load,790,30,False,0.04310551787407242,30,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,0,Marked Load Increase,218,27,False,0.013901644110001301,27,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,1,Reduced Load,197,6,False,-0.15188812104378036,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,1,Stable Load,856,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,1,Increased Load,145,7,False,0.17103569789626036,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,1,Marked Load Increase,44,7,False,-0.06925276825030206,7,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,2,Reduced Load,146,6,False,-0.03973196524911504,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,2,Stable Load,965,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,2,Increased Load,100,6,False,0.0661113315110043,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,2,Marked Load Increase,32,5,False,-0.013492651784590314,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,3,Reduced Load,152,6,False,0.012016868499349354,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,3,Stable Load,924,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,3,Increased Load,134,6,False,0.032387904092434784,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,3,Marked Load Increase,24,5,False,0.1597020461400505,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,4,Reduced Load,179,5,False,-0.0916934124696251,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,4,Stable Load,792,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,4,Increased Load,228,5,False,-0.019133809857884286,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,4,Marked Load Increase,67,5,False,-0.04748421239236764,5,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,5,Reduced Load,201,6,False,-0.02447416000598131,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,5,Stable Load,812,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,5,Increased Load,183,6,False,-0.06656845223047718,6,SoccerMon,Development,srpe,nested_group_cv
+outer_1_inner,0.8/1.3/1.8,5,Marked Load Increase,51,5,False,0.07329757178133738,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,0,Reduced Load,867,29,False,-0.05571540922140521,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,0,Stable Load,4343,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,0,Increased Load,569,30,False,0.01065610161378648,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,0,Marked Load Increase,446,29,False,0.01971650944090117,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,1,Reduced Load,188,7,False,-0.11972831764516803,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,1,Stable Load,853,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,1,Increased Load,128,7,False,-0.012137944000086292,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,1,Marked Load Increase,80,7,False,-0.00696903433095551,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,2,Reduced Load,156,6,False,0.006271544333573316,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,2,Stable Load,890,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,2,Increased Load,93,6,False,-0.02647903633436603,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,2,Marked Load Increase,98,6,False,0.046984888871490105,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,3,Reduced Load,159,5,False,-0.10131192871381964,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,3,Stable Load,921,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,3,Increased Load,113,5,False,0.04513079499754413,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,3,Marked Load Increase,76,5,False,0.10724272587421106,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,4,Reduced Load,180,6,False,0.01333570166278871,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,4,Stable Load,848,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,4,Increased Load,112,7,False,-0.014306379428529858,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,4,Marked Load Increase,95,6,False,-0.10820828626746166,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,5,Reduced Load,184,5,False,-0.07774649526272973,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,5,Stable Load,831,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,5,Increased Load,123,5,False,0.08760271108647659,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.5,5,Marked Load Increase,97,5,False,0.09033775382151932,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,0,Reduced Load,458,29,False,-0.06053989862915278,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,0,Stable Load,4752,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,0,Increased Load,569,30,False,0.014688537379683881,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,0,Marked Load Increase,446,29,False,0.023887994715967448,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,1,Reduced Load,102,7,False,-0.11138341890857507,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,1,Stable Load,939,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,1,Increased Load,128,7,False,0.007350653667823869,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,1,Marked Load Increase,80,7,False,0.01251956333695465,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,2,Reduced Load,83,6,False,0.02538519262490846,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,2,Stable Load,963,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,2,Increased Load,93,6,False,-0.02805302606098829,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,2,Marked Load Increase,98,6,False,0.045410899144867845,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,3,Reduced Load,81,5,False,-0.17873063443244402,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,3,Stable Load,999,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,3,Increased Load,113,5,False,0.044149460209230273,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,3,Marked Load Increase,76,5,False,0.1062613910858972,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,4,Reduced Load,88,6,False,0.07246200458397094,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,4,Stable Load,940,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,4,Increased Load,112,7,False,-0.013743630338423327,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,4,Marked Load Increase,95,6,False,-0.10755174566233738,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,5,Reduced Load,104,5,False,-0.13388062779529228,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,5,Stable Load,911,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,5,Increased Load,123,5,False,0.08659556268089821,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.7/1.3/1.5,5,Marked Load Increase,97,5,False,0.08933060541594093,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,0,Reduced Load,1565,29,False,-0.06325200887570401,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,0,Stable Load,3645,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,0,Increased Load,569,30,False,0.000723737308977146,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,0,Marked Load Increase,446,29,False,0.009441649815236342,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,1,Reduced Load,331,7,False,-0.13269330132525178,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,1,Stable Load,710,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,1,Increased Load,128,7,False,-0.03276326147275764,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,1,Marked Load Increase,80,7,False,-0.027594351803626856,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,2,Reduced Load,314,6,False,-0.06637071599267363,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,2,Stable Load,732,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,2,Increased Load,93,6,False,-0.04944706474773497,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,2,Marked Load Increase,98,6,False,0.024016860458121164,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,3,Reduced Load,290,5,False,-0.0643159134536555,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,3,Stable Load,790,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,3,Increased Load,113,5,False,0.040401203078114636,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,3,Marked Load Increase,76,5,False,0.10251313395478157,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,4,Reduced Load,310,6,False,-0.00888358456996552,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,4,Stable Load,718,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,4,Increased Load,112,7,False,-0.018512011751865693,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,4,Marked Load Increase,95,6,False,-0.11311485731135347,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,5,Reduced Load,320,5,False,-0.02646995549490825,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,5,Stable Load,695,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,5,Increased Load,123,5,False,0.09506308098750287,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.9/1.3/1.5,5,Marked Load Increase,97,5,False,0.0977981237225456,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,0,Reduced Load,867,29,False,-0.028238563662696364,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,0,Stable Load,2829,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,0,Increased Load,2083,30,False,0.07001484528980974,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,0,Marked Load Increase,446,29,False,0.04719335499961001,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,1,Reduced Load,188,7,False,-0.08804887587416843,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,1,Stable Load,553,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,1,Increased Load,428,7,False,0.056920358954093676,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,1,Marked Load Increase,80,7,False,0.024710407440044095,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,2,Reduced Load,156,6,False,0.05915787430344185,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,2,Stable Load,602,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,2,Increased Load,381,6,False,0.14214598262552927,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,2,Marked Load Increase,98,6,False,0.09987121884135863,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,3,Reduced Load,159,5,False,-0.06611765662501101,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,3,Stable Load,591,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,3,Increased Load,443,5,False,0.0771644204753219,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,3,Marked Load Increase,76,5,False,0.1424369979630197,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,4,Reduced Load,180,6,False,0.03915794677918649,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,4,Stable Load,573,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,4,Increased Load,387,7,False,0.06146466606359059,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,4,Marked Load Increase,95,6,False,-0.08238604115106389,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,5,Reduced Load,184,5,False,-0.09237657169394611,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,5,Stable Load,510,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,5,Increased Load,444,5,False,0.006610437088143417,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.1/1.5,5,Marked Load Increase,97,5,False,0.07570767739030293,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,0,Reduced Load,867,29,False,-0.04100392172889354,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,0,Stable Load,3735,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,0,Increased Load,1177,30,False,0.056411570403971795,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,0,Marked Load Increase,446,29,False,0.034427996933412836,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,1,Reduced Load,188,7,False,-0.10737049210436757,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,1,Stable Load,733,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,1,Increased Load,248,7,False,0.044911411992522875,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,1,Marked Load Increase,80,7,False,0.005388791209844955,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,2,Reduced Load,156,6,False,0.03687117150315259,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,2,Stable Load,786,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,2,Increased Load,197,6,False,0.12699323716449284,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,2,Marked Load Increase,98,6,False,0.07758451604106938,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,3,Reduced Load,159,5,False,-0.08799751202943487,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,3,Stable Load,789,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,3,Increased Load,245,5,False,0.04710272859816298,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,3,Marked Load Increase,76,5,False,0.12055714255859584,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,4,Reduced Load,180,6,False,0.032630549019705336,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,4,Stable Load,739,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,4,Increased Load,221,7,False,0.04045775955961885,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,4,Marked Load Increase,95,6,False,-0.08891343891054504,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,5,Reduced Load,184,5,False,-0.08290860967946259,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,5,Stable Load,688,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,5,Increased Load,266,5,False,0.019457969055277947,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.2/1.5,5,Marked Load Increase,97,5,False,0.08517563940478645,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,0,Reduced Load,867,29,False,-0.060644221130093295,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,0,Stable Load,4694,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,0,Increased Load,218,28,False,-0.02597155012380408,28,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,0,Marked Load Increase,446,29,False,0.014787697532213076,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,1,Reduced Load,188,7,False,-0.11847659901575255,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,1,Stable Load,933,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,1,Increased Load,48,7,False,-0.027637750542142885,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,1,Marked Load Increase,80,7,False,-0.0057173157015400254,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,2,Reduced Load,156,6,False,0.00563642912280667,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,2,Stable Load,952,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,2,Increased Load,31,5,False,0.03180533078536714,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,2,Marked Load Increase,98,6,False,0.04634977366072346,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,3,Reduced Load,159,5,False,-0.10433722650892845,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,3,Stable Load,984,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,3,Increased Load,50,5,False,-0.03926961119741064,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,3,Marked Load Increase,76,5,False,0.10421742807910225,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,4,Reduced Load,180,6,False,0.0091327714652741,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,4,Stable Load,911,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,4,Increased Load,49,6,False,-0.030936441240201118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,4,Marked Load Increase,95,6,False,-0.11241121646497627,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,5,Reduced Load,184,5,False,-0.09925505812925603,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,5,Stable Load,914,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,5,Increased Load,40,5,False,-0.06215982003401797,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.4/1.5,5,Marked Load Increase,97,5,False,0.068829190954993,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,0,Reduced Load,867,29,False,-0.05571540922140521,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,0,Stable Load,4343,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,0,Increased Load,351,30,False,0.028663151217407295,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,0,Marked Load Increase,664,29,False,-0.0019950324964881513,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,1,Reduced Load,188,7,False,-0.11972831764516803,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,1,Stable Load,853,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,1,Increased Load,80,7,False,-0.005331791344430784,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,1,Marked Load Increase,128,7,False,-0.03133628122971498,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,2,Reduced Load,156,6,False,0.006271544333573316,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,2,Stable Load,890,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,2,Increased Load,62,6,False,-0.04942970653735812,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,2,Marked Load Increase,129,6,False,0.035559928484246196,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,3,Reduced Load,159,5,False,-0.10131192871381964,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,3,Stable Load,921,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,3,Increased Load,63,5,False,0.08121933406134563,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,3,Marked Load Increase,126,5,False,0.06091915484987611,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,4,Reduced Load,180,6,False,0.01333570166278871,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,4,Stable Load,848,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,4,Increased Load,63,7,False,0.0156910041402823,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,4,Marked Load Increase,144,6,False,-0.10617289674199377,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,5,Reduced Load,184,5,False,-0.07774649526272973,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,5,Stable Load,831,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,5,Increased Load,83,5,False,0.13557232317373574,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.4,5,Marked Load Increase,137,5,False,0.05611601230139067,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,0,Reduced Load,867,29,False,-0.05571540922140521,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,0,Stable Load,4343,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,0,Increased Load,699,30,False,0.0017576108524566556,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,0,Marked Load Increase,316,29,False,0.015006667543900952,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,1,Reduced Load,188,7,False,-0.11972831764516803,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,1,Stable Load,853,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,1,Increased Load,153,7,False,-0.01928965263675732,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,1,Marked Load Increase,55,7,False,-0.049510596410332654,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,2,Reduced Load,156,6,False,0.006271544333573316,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,2,Stable Load,890,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,2,Increased Load,115,6,False,-0.05867984337370191,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,2,Marked Load Increase,76,6,False,0.1301337855261339,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,3,Reduced Load,159,5,False,-0.10131192871381964,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,3,Stable Load,921,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,3,Increased Load,144,5,False,0.09379997922263587,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,3,Marked Load Increase,45,5,False,-0.04230824946623794,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,4,Reduced Load,180,6,False,0.01333570166278871,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,4,Stable Load,848,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,4,Increased Load,139,7,False,-0.043699803464811025,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,4,Marked Load Increase,68,6,False,-0.0926110362952118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,5,Reduced Load,184,5,False,-0.07774649526272973,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,5,Stable Load,831,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,5,Increased Load,148,5,False,0.07534673648274204,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.6,5,Marked Load Increase,72,5,False,0.15363445711822266,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,0,Reduced Load,867,29,False,-0.05571540922140521,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,0,Stable Load,4343,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,0,Increased Load,777,30,False,-0.003203603410921252,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,0,Marked Load Increase,238,28,False,0.016766440747534892,28,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,1,Reduced Load,188,7,False,-0.11972831764516803,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,1,Stable Load,853,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,1,Increased Load,166,7,False,-0.025061082826436567,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,1,Marked Load Increase,42,7,False,-0.06287639727613348,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,2,Reduced Load,156,6,False,0.006271544333573316,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,2,Stable Load,890,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,2,Increased Load,130,6,False,-0.04322645344586262,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,2,Marked Load Increase,61,6,False,0.1360861664785149,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,3,Reduced Load,159,5,False,-0.10131192871381964,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,3,Stable Load,921,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,3,Increased Load,154,5,False,0.06745687787953454,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,3,Marked Load Increase,35,5,False,0.06066377850579006,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,4,Reduced Load,180,6,False,0.01333570166278871,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,4,Stable Load,848,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,4,Increased Load,159,7,False,-0.07091547846720633,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,4,Marked Load Increase,48,6,False,-0.030683958743134232,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,5,Reduced Load,184,5,False,-0.07774649526272973,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,5,Stable Load,831,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,5,Increased Load,168,5,False,0.09956043160107315,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.7,5,Marked Load Increase,52,4,False,-0.0065342542693307415,4,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,0,Reduced Load,867,29,False,-0.05571540922140521,29,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,0,Stable Load,4343,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,0,Increased Load,827,30,False,-0.0008111390264826212,30,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,0,Marked Load Increase,188,27,False,0.015828272668944134,27,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,1,Reduced Load,188,7,False,-0.11972831764516803,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,1,Stable Load,853,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,1,Increased Load,179,7,False,-0.013851241369181493,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,1,Marked Load Increase,29,7,False,-0.08549544489518114,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,2,Reduced Load,156,6,False,0.006271544333573316,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,2,Stable Load,890,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,2,Increased Load,144,6,False,-0.03350935776817221,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,2,Marked Load Increase,47,6,False,0.1519591823515308,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,3,Reduced Load,159,5,False,-0.10131192871381964,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,3,Stable Load,921,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,3,Increased Load,162,5,False,0.059887039486027936,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,3,Marked Load Increase,27,4,False,0.028860359309311634,4,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,4,Reduced Load,180,6,False,0.01333570166278871,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,4,Stable Load,848,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,4,Increased Load,165,7,False,-0.07659629539491641,7,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,4,Marked Load Increase,42,6,False,0.007898131469390742,6,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,5,Reduced Load,184,5,False,-0.07774649526272973,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,5,Stable Load,831,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,5,Increased Load,177,5,False,0.10208390714662005,5,SoccerMon,Development,srpe,nested_group_cv
+outer_2_inner,0.8/1.3/1.8,5,Marked Load Increase,43,4,False,-0.012188460958754033,4,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,0,Reduced Load,844,28,False,-0.06549849621115308,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,0,Stable Load,4425,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,0,Increased Load,531,30,False,0.06758964149398859,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,0,Marked Load Increase,434,28,False,-0.013750808011676592,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,1,Reduced Load,185,5,False,-0.00817261388283388,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,1,Stable Load,819,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,1,Increased Load,134,6,False,0.04323021839817224,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,1,Marked Load Increase,100,5,False,0.2138657399202258,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,2,Reduced Load,166,5,False,-0.08323961479946185,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,2,Stable Load,893,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,2,Increased Load,77,6,False,0.0784535564624574,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,2,Marked Load Increase,107,6,False,-0.0779762928832679,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,3,Reduced Load,153,6,False,-0.021945731858069955,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,3,Stable Load,960,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,3,Increased Load,79,6,False,0.060452863711065286,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,3,Marked Load Increase,46,5,False,-0.050521342172245555,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,4,Reduced Load,175,7,False,-0.08205937894703665,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,4,Stable Load,884,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,4,Increased Load,110,7,False,0.10577620167122229,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,4,Marked Load Increase,78,7,False,-0.09092709503207441,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,5,Reduced Load,165,5,False,-0.13416134134462626,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,5,Stable Load,869,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,5,Increased Load,131,5,False,0.03888720033818647,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.5,5,Marked Load Increase,103,5,False,-0.019479438108543513,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,0,Reduced Load,422,28,False,-0.0837537716484736,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,0,Stable Load,4847,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,0,Increased Load,531,30,False,0.07185052662274195,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,0,Marked Load Increase,434,28,False,-0.008992075493142753,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,1,Reduced Load,106,5,False,-0.04052177638290253,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,1,Stable Load,898,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,1,Increased Load,134,6,False,0.03901242483893719,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,1,Marked Load Increase,100,5,False,0.20880438764914375,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,2,Reduced Load,79,5,False,-0.019199458659527834,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,2,Stable Load,980,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,2,Increased Load,77,6,False,0.08310957642587587,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,2,Marked Load Increase,107,6,False,-0.07332027291984944,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,3,Reduced Load,69,6,False,-0.10290860698755437,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,3,Stable Load,1044,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,3,Increased Load,79,6,False,0.05781810202635973,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,3,Marked Load Increase,46,5,False,-0.05259946486262281,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,4,Reduced Load,81,7,False,-0.07006243562732184,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,4,Stable Load,978,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,4,Increased Load,110,7,False,0.12271795858164371,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,4,Marked Load Increase,78,7,False,-0.07398533812165299,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,5,Reduced Load,87,5,False,-0.18772214792570593,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,5,Stable Load,947,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,5,Increased Load,131,5,False,0.04336989377274314,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.7/1.3/1.5,5,Marked Load Increase,103,5,False,-0.01499674467398684,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,0,Reduced Load,1559,29,False,-0.06528816912111945,29,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,0,Stable Load,3710,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,0,Increased Load,531,30,False,0.058460481339857887,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,0,Marked Load Increase,434,28,False,-0.022726728905107962,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,1,Reduced Load,307,5,False,0.00012597329941250736,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,1,Stable Load,697,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,1,Increased Load,134,6,False,0.04508359038311105,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,1,Marked Load Increase,100,5,False,0.2160897863021524,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,2,Reduced Load,321,6,False,-0.09268224544209962,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,2,Stable Load,738,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,2,Increased Load,77,6,False,0.05820345838136065,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,2,Marked Load Increase,107,6,False,-0.09822639096436465,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,3,Reduced Load,292,6,False,-0.028054244737657275,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,3,Stable Load,821,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,3,Increased Load,79,6,False,0.055782907283869365,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,3,Marked Load Increase,46,5,False,-0.051615485963312044,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,4,Reduced Load,340,7,False,-0.12425163916217549,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,4,Stable Load,719,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,4,Increased Load,110,7,False,0.08376390964284701,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,4,Marked Load Increase,78,7,False,-0.11293938706044969,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,5,Reduced Load,299,5,False,-0.05996127115915142,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,5,Stable Load,735,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,5,Increased Load,131,5,False,0.042609467281152204,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.9/1.3/1.5,5,Marked Load Increase,103,5,False,-0.015757171165577778,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,0,Reduced Load,844,28,False,-0.03622901288996334,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,0,Stable Load,2968,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,0,Increased Load,1988,30,False,0.09680142201186416,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,0,Marked Load Increase,434,28,False,0.017894545012232945,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,1,Reduced Load,185,5,False,-0.017002234652732186,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,1,Stable Load,506,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,1,Increased Load,447,6,False,0.012929994369750583,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,1,Marked Load Increase,100,5,False,0.20503611915032752,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,2,Reduced Load,166,5,False,-0.03650663056728085,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,2,Stable Load,645,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,2,Increased Load,325,6,False,0.17006122294690554,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,2,Marked Load Increase,107,6,False,-0.018198806023117076,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,3,Reduced Load,153,6,False,0.001937077673192548,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,3,Stable Load,652,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,3,Increased Load,387,6,False,0.07629476139073905,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,3,Marked Load Increase,46,5,False,-0.033557100399499704,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,4,Reduced Load,175,7,False,-0.036937056300501654,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,4,Stable Load,625,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,4,Increased Load,369,7,False,0.14181100526205168,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,4,Marked Load Increase,78,7,False,-0.04580477238553942,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,5,Reduced Load,165,5,False,-0.0999862213509104,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,5,Stable Load,540,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,5,Increased Load,460,5,False,0.07112995025543833,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.1/1.5,5,Marked Load Increase,103,5,False,0.014695681885172363,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,0,Reduced Load,844,28,False,-0.051049419168321855,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,0,Stable Load,3843,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,0,Increased Load,1113,30,False,0.09603900566016096,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,0,Marked Load Increase,434,28,False,0.00011834956336752102,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,1,Reduced Load,185,5,False,-0.010580398134067526,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,1,Stable Load,697,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,1,Increased Load,256,6,False,0.022310716462979368,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,1,Marked Load Increase,100,5,False,0.21145795566899217,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,2,Reduced Load,166,5,False,-0.06355638864013943,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,2,Stable Load,786,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,2,Increased Load,184,6,False,0.17519605762131332,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,2,Marked Load Increase,107,6,False,-0.061573604417165896,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,3,Reduced Load,153,6,False,-0.0028322515286218763,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,3,Stable Load,848,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,3,Increased Load,191,6,False,0.07608474432762957,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,3,Marked Load Increase,46,5,False,-0.03083271479651568,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,4,Reduced Load,175,7,False,-0.06751172249375299,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,4,Stable Load,785,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,4,Increased Load,209,7,False,0.1244438834988868,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,4,Marked Load Increase,78,7,False,-0.07637943857879075,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,5,Reduced Load,165,5,False,-0.113824847242795,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,5,Stable Load,727,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,5,Increased Load,273,5,False,0.07370277496821753,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.2/1.5,5,Marked Load Increase,103,5,False,0.0008570559932877586,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,0,Reduced Load,844,28,False,-0.07055641524590442,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,0,Stable Load,4755,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,0,Increased Load,201,28,False,0.03129433298845378,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,0,Marked Load Increase,434,28,False,-0.01860306225624001,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,1,Reduced Load,185,5,False,-0.025063708507006233,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,1,Stable Load,912,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,1,Increased Load,41,5,False,-0.029980752247579366,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,1,Marked Load Increase,100,5,False,0.19697464529605346,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,2,Reduced Load,166,5,False,-0.08198877633904847,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,2,Stable Load,939,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,2,Increased Load,31,6,False,0.1373730120761667,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,2,Marked Load Increase,107,6,False,-0.07693392749959009,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,3,Reduced Load,153,6,False,-0.025271333990952716,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,3,Stable Load,1002,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,3,Increased Load,37,5,False,-0.09549598404229451,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,3,Marked Load Increase,46,5,False,-0.05336034190665249,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,4,Reduced Load,175,7,False,-0.08638401824165635,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,4,Stable Load,949,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,4,Increased Load,45,7,False,0.11102532195036215,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,4,Marked Load Increase,78,7,False,-0.09525173432669412,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,5,Reduced Load,165,5,False,-0.1368002142035479,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,5,Stable Load,953,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,5,Increased Load,47,5,False,-0.019558064196692017,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.4/1.5,5,Marked Load Increase,103,5,False,-0.02211831096746515,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,0,Reduced Load,844,28,False,-0.06549849621115308,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,0,Stable Load,4425,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,0,Increased Load,330,29,False,0.055299927505959155,29,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,0,Marked Load Increase,635,28,False,-0.011733267570208301,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,1,Reduced Load,185,5,False,-0.00817261388283388,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,1,Stable Load,819,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,1,Increased Load,93,6,False,0.06801336088292771,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,1,Marked Load Increase,141,5,False,0.12201655152691977,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,2,Reduced Load,166,5,False,-0.08323961479946185,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,2,Stable Load,893,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,2,Increased Load,46,5,False,-0.04540071770334917,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,2,Marked Load Increase,138,6,False,-0.03978574189193037,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,3,Reduced Load,153,6,False,-0.021945731858069955,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,3,Stable Load,960,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,3,Increased Load,42,6,False,0.10206533598370093,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,3,Marked Load Increase,83,5,False,-0.06926179289799039,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,4,Reduced Load,175,7,False,-0.08205937894703665,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,4,Stable Load,884,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,4,Increased Load,65,7,False,0.09212279158924083,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,4,Marked Load Increase,123,7,False,-0.03864656150028857,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,5,Reduced Load,165,5,False,-0.13416134134462626,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,5,Stable Load,869,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,5,Increased Load,84,5,False,0.03307395277302074,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.4,5,Marked Load Increase,150,5,False,-0.01661298065137542,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,0,Reduced Load,844,28,False,-0.06549849621115308,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,0,Stable Load,4425,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,0,Increased Load,661,30,False,0.055983628930838726,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,0,Marked Load Increase,304,28,False,-0.028487901046090242,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,1,Reduced Load,185,5,False,-0.00817261388283388,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,1,Stable Load,819,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,1,Increased Load,165,6,False,0.05428139499881213,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,1,Marked Load Increase,69,5,False,0.20482647852802333,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,2,Reduced Load,166,5,False,-0.08323961479946185,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,2,Stable Load,893,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,2,Increased Load,105,6,False,0.017478379530330528,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,2,Marked Load Increase,79,6,False,-0.02993919457735239,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,3,Reduced Load,153,6,False,-0.021945731858069955,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,3,Stable Load,960,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,3,Increased Load,96,6,False,0.06688015079851566,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,3,Marked Load Increase,29,5,False,-0.15130056295146632,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,4,Reduced Load,175,7,False,-0.08205937894703665,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,4,Stable Load,884,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,4,Increased Load,137,7,False,0.09001656448301373,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,4,Marked Load Increase,51,7,False,-0.11934867345365285,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,5,Reduced Load,165,5,False,-0.13416134134462626,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,5,Stable Load,869,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,5,Increased Load,158,5,False,0.04351067291562316,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.6,5,Marked Load Increase,76,5,False,-0.010042985106725499,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,0,Reduced Load,844,28,False,-0.06549849621115308,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,0,Stable Load,4425,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,0,Increased Load,735,30,False,0.05062723832325797,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,0,Marked Load Increase,230,27,False,-0.03725008634918515,27,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,1,Reduced Load,185,5,False,-0.00817261388283388,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,1,Stable Load,819,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,1,Increased Load,180,6,False,0.06690751988279109,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,1,Marked Load Increase,54,5,False,0.23552747343954455,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,2,Reduced Load,166,5,False,-0.08323961479946185,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,2,Stable Load,893,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,2,Increased Load,120,6,False,0.0037294303900840355,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,2,Marked Load Increase,64,6,False,-0.012588147878479653,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,3,Reduced Load,153,6,False,-0.021945731858069955,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,3,Stable Load,960,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,3,Increased Load,106,6,False,0.04426619068455554,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,3,Marked Load Increase,19,5,False,-0.03591095256185595,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,4,Reduced Load,175,7,False,-0.08205937894703665,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,4,Stable Load,884,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,4,Increased Load,153,7,False,0.08009113891372507,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,4,Marked Load Increase,35,7,False,-0.1477298161205097,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,5,Reduced Load,165,5,False,-0.13416134134462626,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,5,Stable Load,869,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,5,Increased Load,176,5,False,0.053752066311415894,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.7,5,Marked Load Increase,58,4,False,-0.22354933392549903,4,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,0,Reduced Load,844,28,False,-0.06549849621115308,28,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,0,Stable Load,4425,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,0,Increased Load,783,30,False,0.04862331181118561,30,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,0,Marked Load Increase,182,26,False,-0.03618046150037453,26,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,1,Reduced Load,185,5,False,-0.00817261388283388,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,1,Stable Load,819,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,1,Increased Load,190,6,False,0.07583470227812317,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,1,Marked Load Increase,44,5,False,0.21738419858574334,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,2,Reduced Load,166,5,False,-0.08323961479946185,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,2,Stable Load,893,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,2,Increased Load,133,6,False,-0.007591197229355122,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,2,Marked Load Increase,51,6,False,0.023301546163388382,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,3,Reduced Load,153,6,False,-0.021945731858069955,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,3,Stable Load,960,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,3,Increased Load,110,6,False,0.045446094791288916,6,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,3,Marked Load Increase,15,4,False,-0.09910011801730934,4,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,4,Reduced Load,175,7,False,-0.08205937894703665,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,4,Stable Load,884,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,4,Increased Load,164,7,False,0.08046992788250781,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,4,Marked Load Increase,24,7,False,-0.13695884106382042,7,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,5,Reduced Load,165,5,False,-0.13416134134462626,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,5,Stable Load,869,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,5,Increased Load,186,5,False,0.04265445202353435,5,SoccerMon,Development,srpe,nested_group_cv
+outer_3_inner,0.8/1.3/1.8,5,Marked Load Increase,48,4,False,-0.20307747735070114,4,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,0,Reduced Load,852,28,False,-0.02530082518962795,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,0,Stable Load,4365,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,0,Increased Load,555,30,False,0.04344671928131386,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,0,Marked Load Increase,462,28,False,0.00604522541797695,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,1,Reduced Load,177,6,False,-0.004146732417169859,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,1,Stable Load,851,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,1,Increased Load,130,7,False,0.17023480773440408,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,1,Marked Load Increase,90,7,False,0.0949346876863849,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,2,Reduced Load,169,5,False,-0.04759026415011132,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,2,Stable Load,887,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,2,Increased Load,84,5,False,0.015414109024790078,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,2,Marked Load Increase,100,5,False,0.011696084130294705,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,3,Reduced Load,154,6,False,0.00898450538829428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,3,Stable Load,927,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,3,Increased Load,100,6,False,0.02078345248980022,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,3,Marked Load Increase,73,5,False,0.0029195175838090393,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,4,Reduced Load,171,6,False,0.04241748849277349,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,4,Stable Load,890,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,4,Increased Load,105,7,False,-0.038724356072636405,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,4,Marked Load Increase,75,6,False,-0.06309068060801797,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,5,Reduced Load,181,5,False,-0.1508006706684827,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,5,Stable Load,810,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,5,Increased Load,136,5,False,0.03621143134885809,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.5,5,Marked Load Increase,124,5,False,-0.03796208540475012,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,0,Reduced Load,437,28,False,-0.04019240181795025,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,0,Stable Load,4780,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,0,Increased Load,555,30,False,0.04296332387357087,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,0,Marked Load Increase,462,28,False,0.005720800218836142,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,1,Reduced Load,100,6,False,-0.013462427026722143,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,1,Stable Load,928,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,1,Increased Load,130,7,False,0.1677659199441137,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,1,Marked Load Increase,90,7,False,0.09246579989609449,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,2,Reduced Load,85,5,False,0.07039650093643184,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,2,Stable Load,971,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,2,Increased Load,84,5,False,0.023216340195899576,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,2,Marked Load Increase,100,5,False,0.019498315301404202,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,3,Reduced Load,67,6,False,-0.11399563724125132,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,3,Stable Load,1014,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,3,Increased Load,100,6,False,0.013378969670560625,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,3,Marked Load Increase,73,5,False,-0.004882270468009065,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,4,Reduced Load,85,6,False,0.05702935907383999,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,4,Stable Load,976,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,4,Increased Load,105,7,False,-0.04091875164754244,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,4,Marked Load Increase,75,6,False,-0.06565080877874167,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,5,Reduced Load,100,5,False,-0.2109595048839931,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,5,Stable Load,891,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,5,Increased Load,136,5,False,0.040922803825653185,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.7/1.3/1.5,5,Marked Load Increase,124,5,False,-0.03325071292795503,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,0,Reduced Load,1589,29,False,-0.04641434641787594,29,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,0,Stable Load,3628,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,0,Increased Load,555,30,False,0.032113278060413405,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,0,Marked Load Increase,462,28,False,-0.005292425189850577,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,1,Reduced Load,325,7,False,-0.05777722766968228,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,1,Stable Load,703,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,1,Increased Load,130,7,False,0.1495931898797132,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,1,Marked Load Increase,90,7,False,0.07429306983169402,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,2,Reduced Load,319,5,False,-0.04707440303990129,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,2,Stable Load,737,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,2,Increased Load,84,5,False,0.009412244798141334,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,2,Marked Load Increase,100,5,False,0.005694219903645959,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,3,Reduced Load,312,6,False,-0.02701698761357929,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,3,Stable Load,769,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,3,Increased Load,100,6,False,0.007021281573350062,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,3,Marked Load Increase,73,5,False,-0.009085283594362536,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,4,Reduced Load,332,6,False,-0.03258488074471607,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,4,Stable Load,729,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,4,Increased Load,105,7,False,-0.053987318756936443,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,4,Marked Load Increase,75,6,False,-0.08089747040636801,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,5,Reduced Load,301,5,False,-0.06971844541626951,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,5,Stable Load,690,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,5,Increased Load,136,5,False,0.04099366610443154,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.9/1.3/1.5,5,Marked Load Increase,124,5,False,-0.03317985064917668,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,0,Reduced Load,852,28,False,0.007408931352419633,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,0,Stable Load,2909,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,0,Increased Load,2011,30,False,0.0969284405706217,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,0,Marked Load Increase,462,28,False,0.04113085166274433,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,1,Reduced Load,177,6,False,0.029404719251926965,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,1,Stable Load,554,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,1,Increased Load,427,7,False,0.13527183483496888,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,1,Marked Load Increase,90,7,False,0.1415502176884679,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,2,Reduced Load,169,5,False,-0.024571565632215984,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,2,Stable Load,634,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,2,Increased Load,337,5,False,0.10678775325057233,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,2,Marked Load Increase,100,5,False,0.034714782648190036,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,3,Reduced Load,154,6,False,0.03585470274299155,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,3,Stable Load,627,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,3,Increased Load,400,6,False,0.05430221150125961,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,3,Marked Load Increase,73,5,False,0.023468624744676612,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,4,Reduced Load,171,6,False,0.08346425943523461,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,4,Stable Load,614,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,4,Increased Load,381,7,False,0.10107537043641233,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,4,Marked Load Increase,75,6,False,-0.022043909665556843,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,5,Reduced Load,181,5,False,-0.11240683651041783,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,5,Stable Load,480,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,5,Increased Load,466,5,False,0.0787341489917126,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.1/1.5,5,Marked Load Increase,124,5,False,0.0004317487533147535,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,0,Reduced Load,852,28,False,-0.010811748916505002,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,0,Stable Load,3779,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,0,Increased Load,1141,30,False,0.08693073530152755,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,0,Marked Load Increase,462,28,False,0.019954382223312788,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,1,Reduced Load,177,6,False,0.014954413276587752,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,1,Stable Load,733,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,1,Increased Load,248,7,False,0.18800762052732806,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,1,Marked Load Increase,90,7,False,0.11130709828103427,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,2,Reduced Load,169,5,False,-0.03662998171373255,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,2,Stable Load,776,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,2,Increased Load,195,5,False,0.08796735187765874,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,2,Marked Load Increase,100,5,False,0.02265636656667347,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,3,Reduced Load,154,6,False,0.020786742050219614,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,3,Stable Load,826,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,3,Increased Load,201,6,False,0.04192834830100319,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,3,Marked Load Increase,73,5,False,0.013834652558511618,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,4,Reduced Load,171,6,False,0.0522834731571958,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,4,Stable Load,784,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,4,Increased Load,211,7,False,0.03152101344980952,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,4,Marked Load Increase,75,6,False,-0.053224695943595655,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,5,Reduced Load,181,5,False,-0.12954536639949926,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,5,Stable Load,660,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,5,Increased Load,286,5,False,0.07596295440231007,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.2/1.5,5,Marked Load Increase,124,5,False,-0.01670678113576667,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,0,Reduced Load,852,28,False,-0.03001915956097772,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,0,Stable Load,4717,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,0,Increased Load,203,27,False,0.01620867533008646,27,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,0,Marked Load Increase,462,28,False,0.0015325558368151082,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,1,Reduced Load,177,6,False,-0.014783913636137477,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,1,Stable Load,941,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,1,Increased Load,40,7,False,0.1699057392385943,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,1,Marked Load Increase,90,7,False,0.08581710378441265,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,2,Reduced Load,169,5,False,-0.06001667436694662,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,2,Stable Load,940,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,2,Increased Load,31,5,False,0.03688465152843703,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,2,Marked Load Increase,100,5,False,-0.0007303260865406003,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,3,Reduced Load,154,6,False,0.007954773450895939,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,3,Stable Load,984,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,3,Increased Load,43,5,False,-0.15508361551261354,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,3,Marked Load Increase,73,5,False,0.0028355620839834116,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,4,Reduced Load,171,6,False,0.04424365989591476,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,4,Stable Load,959,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,4,Increased Load,36,5,False,-0.017767299088843558,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,4,Marked Load Increase,75,6,False,-0.061264509204876694,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,5,Reduced Load,181,5,False,-0.15298804282733647,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,5,Stable Load,893,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,5,Increased Load,53,5,False,-0.014374925078545075,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.4/1.5,5,Marked Load Increase,124,5,False,-0.040149457563603885,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,0,Reduced Load,852,28,False,-0.02530082518962795,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,0,Stable Load,4365,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,0,Increased Load,352,29,False,0.03705662537257461,29,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,0,Marked Load Increase,665,28,False,-0.003403890480030266,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,1,Reduced Load,177,6,False,-0.004146732417169859,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,1,Stable Load,851,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,1,Increased Load,90,6,False,0.09884450112897647,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,1,Marked Load Increase,130,7,False,0.10203002582163892,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,2,Reduced Load,169,5,False,-0.04759026415011132,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,2,Stable Load,887,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,2,Increased Load,53,5,False,0.008646901344269774,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,2,Marked Load Increase,131,5,False,0.0042213954439692,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,3,Reduced Load,154,6,False,0.00898450538829428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,3,Stable Load,927,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,3,Increased Load,57,6,False,0.09574802686453802,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,3,Marked Load Increase,116,5,False,-0.0681208443839723,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,4,Reduced Load,171,6,False,0.04241748849277349,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,4,Stable Load,890,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,4,Increased Load,69,7,False,-0.038050280774500934,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,4,Marked Load Increase,111,6,False,-0.05813135471540868,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,5,Reduced Load,181,5,False,-0.1508006706684827,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,5,Stable Load,810,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,5,Increased Load,83,5,False,0.02604088530874691,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.4,5,Marked Load Increase,177,5,False,-0.028246748239970466,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,0,Reduced Load,852,28,False,-0.02530082518962795,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,0,Stable Load,4365,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,0,Increased Load,682,30,False,0.02566882453268972,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,0,Marked Load Increase,335,28,False,0.020074138374015078,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,1,Reduced Load,177,6,False,-0.004146732417169859,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,1,Stable Load,851,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,1,Increased Load,156,7,False,0.13911444730953246,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,1,Marked Load Increase,64,7,False,0.16633870383830024,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,2,Reduced Load,169,5,False,-0.04759026415011132,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,2,Stable Load,887,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,2,Increased Load,111,5,False,-0.02298557189279595,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,2,Marked Load Increase,73,5,False,0.07073963317384369,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,3,Reduced Load,154,6,False,0.00898450538829428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,3,Stable Load,927,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,3,Increased Load,121,6,False,0.00709061945713052,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,3,Marked Load Increase,52,5,False,-0.08554800056112848,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,4,Reduced Load,171,6,False,0.04241748849277349,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,4,Stable Load,890,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,4,Increased Load,124,7,False,-0.048886666610886795,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,4,Marked Load Increase,56,6,False,-0.058731821076744684,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,5,Reduced Load,181,5,False,-0.1508006706684827,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,5,Stable Load,810,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,5,Increased Load,170,5,False,0.04217088276227372,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.6,5,Marked Load Increase,90,5,False,-0.03517245779975751,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,0,Reduced Load,852,28,False,-0.02530082518962795,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,0,Stable Load,4365,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,0,Increased Load,758,30,False,0.028290073107797416,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,0,Marked Load Increase,259,27,False,-0.0003191196149735797,27,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,1,Reduced Load,177,6,False,-0.004146732417169859,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,1,Stable Load,851,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,1,Increased Load,169,7,False,0.14048587426271034,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,1,Marked Load Increase,51,7,False,0.17916337916297564,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,2,Reduced Load,169,5,False,-0.04759026415011132,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,2,Stable Load,887,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,2,Increased Load,126,5,False,-0.034254842262058015,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,2,Marked Load Increase,58,5,False,0.08598608263081946,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,3,Reduced Load,154,6,False,0.00898450538829428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,3,Stable Load,927,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,3,Increased Load,127,6,False,0.010792151664760294,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,3,Marked Load Increase,46,5,False,-0.08568634048207713,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,4,Reduced Load,171,6,False,0.04241748849277349,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,4,Stable Load,890,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,4,Increased Load,143,7,False,-0.038214964440190534,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,4,Marked Load Increase,37,6,False,-0.04379675614167966,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,5,Reduced Load,181,5,False,-0.1508006706684827,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,5,Stable Load,810,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,5,Increased Load,193,5,False,0.04786542515960246,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.7,5,Marked Load Increase,67,4,False,-0.25036951440968747,4,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,0,Reduced Load,852,28,False,-0.02530082518962795,28,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,0,Stable Load,4365,30,False,0.0,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,0,Increased Load,812,30,False,0.028822440383167627,30,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,0,Marked Load Increase,205,27,False,0.004107005742374765,27,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,1,Reduced Load,177,6,False,-0.004146732417169859,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,1,Stable Load,851,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,1,Increased Load,185,7,False,0.1608415962944174,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,1,Marked Load Increase,35,7,False,0.10654433154392796,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,2,Reduced Load,169,5,False,-0.04759026415011132,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,2,Stable Load,887,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,2,Increased Load,139,5,False,-0.03244277000855948,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,2,Marked Load Increase,45,5,False,0.11617614111035168,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,3,Reduced Load,154,6,False,0.00898450538829428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,3,Stable Load,927,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,3,Increased Load,134,6,False,-7.664068446315102e-05,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,3,Marked Load Increase,39,5,False,-0.07039648540961334,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,4,Reduced Load,171,6,False,0.04241748849277349,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,4,Stable Load,890,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,4,Increased Load,152,7,False,-0.042267697184035606,7,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,4,Marked Load Increase,28,6,False,0.017049804704881193,6,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,5,Reduced Load,181,5,False,-0.1508006706684827,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,5,Stable Load,810,5,False,0.0,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,5,Increased Load,202,5,False,0.03946592237438651,5,SoccerMon,Development,srpe,nested_group_cv
+outer_4_inner,0.8/1.3/1.8,5,Marked Load Increase,58,4,False,-0.241529568124089,4,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,0,Reduced Load,874,30,False,-0.033566816167693934,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,0,Stable Load,4350,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,0,Increased Load,551,32,False,0.06345615880108743,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,0,Marked Load Increase,456,30,False,0.008505984079975123,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,1,Reduced Load,198,6,False,-0.019846378700895118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,1,Stable Load,820,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,1,Increased Load,128,6,False,0.10470808504833189,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,1,Marked Load Increase,97,6,False,0.1257636226479871,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,2,Reduced Load,199,6,False,-0.09586960252526182,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,2,Stable Load,871,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,2,Increased Load,104,7,False,0.11335646044915215,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,2,Marked Load Increase,77,7,False,0.015428403068800238,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,3,Reduced Load,148,6,False,-0.01797778347948305,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,3,Stable Load,922,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,3,Increased Load,114,7,False,-0.027100439887764654,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,3,Marked Load Increase,58,6,False,-0.017703591545307134,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,4,Reduced Load,146,6,False,0.02233654202814428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,4,Stable Load,959,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,4,Increased Load,70,6,False,0.09048646520063075,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,4,Marked Load Increase,78,5,False,-0.08172463724316037,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,5,Reduced Load,183,6,False,-0.056476858160973954,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,5,Stable Load,778,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,5,Increased Load,135,6,False,0.04260627270188492,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.5,5,Marked Load Increase,146,6,False,-0.015426049913770981,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,0,Reduced Load,482,30,False,-0.0776301751378757,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,0,Stable Load,4742,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,0,Increased Load,551,32,False,0.06372568059635463,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,0,Marked Load Increase,456,30,False,0.008974072550138363,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,1,Reduced Load,116,6,False,-0.07762983342414993,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,1,Stable Load,902,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,1,Increased Load,128,6,False,0.09811129636109743,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,1,Marked Load Increase,97,6,False,0.11916683396075263,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,2,Reduced Load,111,6,False,-0.09671598807898592,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,2,Stable Load,959,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,2,Increased Load,104,7,False,0.12873502489756808,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,2,Marked Load Increase,77,7,False,0.03080696751721617,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,3,Reduced Load,65,6,False,-0.040963930639446845,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,3,Stable Load,1005,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,3,Increased Load,114,7,False,-0.027643107761660155,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,3,Marked Load Increase,58,6,False,-0.018336704064851883,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,4,Reduced Load,68,6,False,-0.07161130506768439,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,4,Stable Load,1037,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,4,Increased Load,70,6,False,0.08424186953549014,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,4,Marked Load Increase,78,5,False,-0.08813456071005969,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,5,Reduced Load,122,6,False,-0.10122981847911146,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,5,Stable Load,839,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,5,Increased Load,135,6,False,0.039576560625411185,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.7/1.3/1.5,5,Marked Load Increase,146,6,False,-0.018455761990244717,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,0,Reduced Load,1568,31,False,-0.05651464151117807,31,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,0,Stable Load,3656,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,0,Increased Load,551,32,False,0.05126380278616016,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,0,Marked Load Increase,456,30,False,-0.0037475616823525295,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,1,Reduced Load,337,6,False,-0.08476882000250037,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,1,Stable Load,681,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,1,Increased Load,128,6,False,0.0807761175206511,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,1,Marked Load Increase,97,6,False,0.1018316551203063,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,2,Reduced Load,341,7,False,-0.09045569160523392,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,2,Stable Load,729,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,2,Increased Load,104,7,False,0.10013447659645802,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,2,Marked Load Increase,77,7,False,0.0022064192161061085,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,3,Reduced Load,288,6,False,-0.04467096544914173,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,3,Stable Load,782,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,3,Increased Load,114,7,False,-0.035801213399622105,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,3,Marked Load Increase,58,6,False,-0.027854493975807488,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,4,Reduced Load,313,6,False,-0.02216041279267696,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,4,Stable Load,792,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,4,Increased Load,70,6,False,0.07301984707964393,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,4,Marked Load Increase,78,5,False,-0.09817477506677594,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,5,Reduced Load,289,6,False,-0.0348604760239947,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,5,Stable Load,672,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,5,Increased Load,135,6,False,0.044555509862917266,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.9/1.3/1.5,5,Marked Load Increase,146,6,False,-0.013476812752738635,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,0,Reduced Load,874,30,False,-0.0087873643396209,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,0,Stable Load,2851,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,0,Increased Load,2050,32,False,0.08088985243682253,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,0,Marked Load Increase,456,30,False,0.035502914297253295,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,1,Reduced Load,198,6,False,0.00908690811212091,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,1,Stable Load,512,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,1,Increased Load,436,6,False,0.09356280018747236,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,1,Marked Load Increase,97,6,False,0.15469690946100312,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,2,Reduced Load,199,6,False,-0.03928532131444188,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,2,Stable Load,585,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,2,Increased Load,390,7,False,0.179179404127732,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,2,Marked Load Increase,77,7,False,0.08178635839236018,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,3,Reduced Load,148,6,False,-0.009533898319693757,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,3,Stable Load,590,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,3,Increased Load,446,7,False,0.006453487774584321,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,3,Marked Load Increase,58,6,False,-0.009259706385517838,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,4,Reduced Load,146,6,False,0.0597991295283166,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,4,Stable Load,688,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,4,Increased Load,341,6,False,0.10391135054249008,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,4,Marked Load Increase,78,5,False,-0.048464661907722736,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,5,Reduced Load,183,6,False,-0.06400363970440637,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,5,Stable Load,476,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,5,Increased Load,437,6,False,0.017366688380388684,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.1/1.5,5,Marked Load Increase,146,6,False,-0.022952831457203393,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,0,Reduced Load,874,30,False,-0.019315958923507726,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,0,Stable Load,3765,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,0,Increased Load,1136,32,False,0.08824079167195328,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,0,Marked Load Increase,456,30,False,0.02221558315422669,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,1,Reduced Load,198,6,False,-0.00824940349464994,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,1,Stable Load,697,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,1,Increased Load,251,6,False,0.08887729621967029,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,1,Marked Load Increase,97,6,False,0.13736059785423227,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,2,Reduced Load,199,6,False,-0.07307933819993284,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,2,Stable Load,749,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,2,Increased Load,226,7,False,0.18558521945360726,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,2,Marked Load Increase,77,7,False,0.034962915347653646,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,3,Reduced Load,148,6,False,-0.0022442975943953356,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,3,Stable Load,805,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,3,Increased Load,231,7,False,0.025751326499619104,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,3,Marked Load Increase,58,6,False,-0.001970105660219416,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,4,Reduced Load,146,6,False,0.035129054361399494,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,4,Stable Load,864,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,4,Increased Load,165,6,False,0.07563541602479185,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,4,Marked Load Increase,78,5,False,-0.06962117146286192,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,5,Reduced Load,183,6,False,-0.04813580968996001,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,5,Stable Load,650,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,5,Increased Load,263,6,False,0.05954553972719127,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.2/1.5,5,Marked Load Increase,146,6,False,-0.007085001442757033,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,0,Reduced Load,874,30,False,-0.0403553959703435,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,0,Stable Load,4695,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,0,Increased Load,206,29,False,0.012421125864936076,29,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,0,Marked Load Increase,456,30,False,0.0019093580815009521,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,1,Reduced Load,198,6,False,-0.033768605818089346,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,1,Stable Load,899,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,1,Increased Load,49,6,False,0.053798866164734095,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,1,Marked Load Increase,97,6,False,0.11184139553079286,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,2,Reduced Load,199,6,False,-0.09757832270544076,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,2,Stable Load,937,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,2,Increased Load,38,7,False,0.08738919041612052,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,2,Marked Load Increase,77,7,False,0.013963785771504002,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,3,Reduced Load,148,6,False,-0.018963089796771488,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,3,Stable Load,987,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,3,Increased Load,49,6,False,-0.0798499590236567,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,3,Marked Load Increase,58,6,False,-0.01868889786259557,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,4,Reduced Load,146,6,False,0.01896944128040312,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,4,Stable Load,1009,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,4,Increased Load,20,5,False,-0.010908681288062726,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,4,Marked Load Increase,78,5,False,-0.08461343531539738,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,5,Reduced Load,183,6,False,-0.07043640281181902,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,5,Stable Load,863,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,5,Increased Load,50,5,False,-0.008132343847169654,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.4/1.5,5,Marked Load Increase,146,6,False,-0.029385594564616053,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,0,Reduced Load,874,30,False,-0.033566816167693934,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,0,Stable Load,4350,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,0,Increased Load,345,31,False,0.07253325996812517,31,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,0,Marked Load Increase,662,30,False,0.002737036440911537,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,1,Reduced Load,198,6,False,-0.019846378700895118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,1,Stable Load,820,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,1,Increased Load,79,6,False,0.1407081587500186,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,1,Marked Load Increase,146,6,False,0.09775275363261149,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,2,Reduced Load,199,6,False,-0.09586960252526182,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,2,Stable Load,871,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,2,Increased Load,66,6,False,-0.009024390968882154,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,2,Marked Load Increase,115,7,False,0.03437534966353014,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,3,Reduced Load,148,6,False,-0.01797778347948305,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,3,Stable Load,922,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,3,Increased Load,65,7,False,0.01068970811109482,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,3,Marked Load Increase,107,6,False,-0.04551792726405468,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,4,Reduced Load,146,6,False,0.02233654202814428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,4,Stable Load,959,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,4,Increased Load,50,6,False,0.16227879324295888,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,4,Marked Load Increase,98,5,False,-0.09361512131106373,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,5,Reduced Load,183,6,False,-0.056476858160973954,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,5,Stable Load,778,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,5,Increased Load,85,6,False,0.06832128934827408,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.4,5,Marked Load Increase,196,6,False,-0.000641617678897847,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,0,Reduced Load,874,30,False,-0.033566816167693934,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,0,Stable Load,4350,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,0,Increased Load,665,32,False,0.050315629504937634,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,0,Marked Load Increase,342,30,False,-0.006952341414787903,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,1,Reduced Load,198,6,False,-0.019846378700895118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,1,Stable Load,820,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,1,Increased Load,159,6,False,0.07386411288932648,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,1,Marked Load Increase,66,6,False,0.21315611849636543,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,2,Reduced Load,199,6,False,-0.09586960252526182,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,2,Stable Load,871,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,2,Increased Load,121,7,False,0.11904836091670143,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,2,Marked Load Increase,60,7,False,-0.04430945759270572,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,3,Reduced Load,148,6,False,-0.01797778347948305,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,3,Stable Load,922,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,3,Increased Load,131,7,False,-0.020384772963386335,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,3,Marked Load Increase,41,6,False,-0.08487715871887436,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,4,Reduced Load,146,6,False,0.02233654202814428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,4,Stable Load,959,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,4,Increased Load,89,6,False,0.041721033101865444,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,4,Marked Load Increase,59,5,False,-0.10278178797773041,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,5,Reduced Load,183,6,False,-0.056476858160973954,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,5,Stable Load,778,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,5,Increased Load,165,6,False,0.03765735875627452,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.6,5,Marked Load Increase,116,6,False,-0.025694809678498576,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,0,Reduced Load,874,30,False,-0.033566816167693934,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,0,Stable Load,4350,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,0,Increased Load,736,32,False,0.05027650043703952,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,0,Marked Load Increase,271,30,False,-0.0060024542247797035,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,1,Reduced Load,198,6,False,-0.019846378700895118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,1,Stable Load,820,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,1,Increased Load,179,6,False,0.07074102173804826,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,1,Marked Load Increase,46,6,False,0.25917237076261773,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,2,Reduced Load,199,6,False,-0.09586960252526182,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,2,Stable Load,871,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,2,Increased Load,135,7,False,0.12831995259430817,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,2,Marked Load Increase,46,7,False,-0.0939693215382839,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,3,Reduced Load,148,6,False,-0.01797778347948305,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,3,Stable Load,922,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,3,Increased Load,139,7,False,-0.029315205674306836,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,3,Marked Load Increase,33,6,False,-0.055385816727532365,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,4,Reduced Load,146,6,False,0.02233654202814428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,4,Stable Load,959,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,4,Increased Load,98,6,False,0.032031879662712,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,4,Marked Load Increase,50,5,False,-0.03259545257400376,5,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,5,Reduced Load,183,6,False,-0.056476858160973954,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,5,Stable Load,778,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,5,Increased Load,185,6,False,0.0498628961901156,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.7,5,Marked Load Increase,96,6,False,-0.09700507288598288,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,0,Reduced Load,874,30,False,-0.033566816167693934,30,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,0,Stable Load,4350,32,False,0.0,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,0,Increased Load,788,32,False,0.051890312982957945,32,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,0,Marked Load Increase,219,29,False,-0.023788619289627125,29,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,1,Reduced Load,198,6,False,-0.019846378700895118,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,1,Stable Load,820,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,1,Increased Load,194,6,False,0.09239059296944048,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,1,Marked Load Increase,31,6,False,0.1869501485403954,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,2,Reduced Load,199,6,False,-0.09586960252526182,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,2,Stable Load,871,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,2,Increased Load,140,7,False,0.13333728519784765,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,2,Marked Load Increase,41,7,False,-0.10695118094871477,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,3,Reduced Load,148,6,False,-0.01797778347948305,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,3,Stable Load,922,7,False,0.0,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,3,Increased Load,145,7,False,-0.029504329275228485,7,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,3,Marked Load Increase,27,6,False,-0.04447311831483399,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,4,Reduced Load,146,6,False,0.02233654202814428,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,4,Stable Load,959,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,4,Increased Load,110,6,False,0.014948014188041814,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,4,Marked Load Increase,38,4,False,-0.053224376572866605,4,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,5,Reduced Load,183,6,False,-0.056476858160973954,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,5,Stable Load,778,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,5,Increased Load,199,6,False,0.048271280175237706,6,SoccerMon,Development,srpe,nested_group_cv
+outer_5_inner,0.8/1.3/1.8,5,Marked Load Increase,82,6,False,-0.09719606130334757,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,0,Reduced Load,1078,36,False,-0.04755599778346339,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,0,Stable Load,5458,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,0,Increased Load,682,38,False,0.05111196420288696,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,0,Marked Load Increase,571,36,False,0.005336093734823454,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,1,Reduced Load,203,7,False,-0.004154941579913173,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,1,Stable Load,1109,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,1,Increased Load,160,8,False,-0.01817412072770591,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,1,Marked Load Increase,85,7,False,0.004986265742980667,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,2,Reduced Load,211,7,False,-0.013752721826275849,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,2,Stable Load,1115,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,2,Increased Load,113,8,False,0.20282144891201376,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,2,Marked Load Increase,125,7,False,-0.05423991419035566,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,3,Reduced Load,234,8,False,0.01524274671345055,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,3,Stable Load,1033,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,3,Increased Load,151,8,False,-0.010679325638744186,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,3,Marked Load Increase,137,8,False,0.07214024984757361,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,4,Reduced Load,226,8,False,-0.1254491018618874,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,4,Stable Load,1093,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,4,Increased Load,127,8,False,0.07985663265878606,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,4,Marked Load Increase,109,8,False,0.002854132843786217,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,5,Reduced Load,204,6,False,-0.11750190586231064,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,5,Stable Load,1108,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,5,Increased Load,131,6,False,-0.014723740320848888,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.5,5,Marked Load Increase,115,6,False,-0.01051335799093489,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,0,Reduced Load,565,36,False,-0.06880961142614424,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,0,Stable Load,5971,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,0,Increased Load,682,38,False,0.053432173198688565,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,0,Marked Load Increase,571,36,False,0.007935702026401457,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,1,Reduced Load,104,7,False,-0.017659591059713074,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,1,Stable Load,1208,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,1,Increased Load,160,8,False,-0.020871791160905928,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,1,Marked Load Increase,85,7,False,0.0019032138193235046,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,2,Reduced Load,107,7,False,-0.10306985015653744,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,2,Stable Load,1219,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,2,Increased Load,113,8,False,0.19872080751995613,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,2,Marked Load Increase,125,7,False,-0.0581523676875148,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,3,Reduced Load,143,8,False,-0.016505050647991515,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,3,Stable Load,1124,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,3,Increased Load,151,8,False,-0.01563665214151161,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,3,Marked Load Increase,137,8,False,0.06718292334480619,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,4,Reduced Load,128,8,False,-0.1689698450548232,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,4,Stable Load,1191,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,4,Increased Load,127,8,False,0.0926903581678799,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,4,Marked Load Increase,109,8,False,0.015687858352880057,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,5,Reduced Load,83,6,False,-0.024706792867486893,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,5,Stable Load,1229,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,5,Increased Load,131,6,False,-0.0014665329221970798,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.7/1.3/1.5,5,Marked Load Increase,115,6,False,0.0027438494077169175,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,0,Reduced Load,1970,37,False,-0.060799051793742176,37,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,0,Stable Load,4566,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,0,Increased Load,682,38,False,0.03972639706268364,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,0,Marked Load Increase,571,36,False,-0.0060556432573955175,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,1,Reduced Load,371,7,False,-0.010991477966774419,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,1,Stable Load,941,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,1,Increased Load,160,8,False,-0.018680334338919635,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,1,Marked Load Increase,85,7,False,0.004407735901593554,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,2,Reduced Load,405,8,False,-0.05190708237163055,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,2,Stable Load,921,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,2,Increased Load,113,8,False,0.185986371139083,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,2,Marked Load Increase,125,7,False,-0.07025871455829893,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,3,Reduced Load,411,8,False,-0.04452600148199953,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,3,Stable Load,856,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,3,Increased Load,151,8,False,-0.03052641897671976,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,3,Marked Load Increase,137,8,False,0.05229315650959804,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,4,Reduced Load,381,8,False,-0.11294360878125731,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,4,Stable Load,938,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,4,Increased Load,127,8,False,0.06827559332119704,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,4,Marked Load Increase,109,8,False,-0.00872690649380281,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,5,Reduced Load,402,6,False,-0.08293517158699008,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,5,Stable Load,910,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,5,Increased Load,131,6,False,-0.02180643346252446,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.9/1.3/1.5,5,Marked Load Increase,115,6,False,-0.017596051132610462,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,0,Reduced Load,1078,36,False,-0.019322365549346424,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,0,Stable Load,3620,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,0,Increased Load,2520,38,False,0.08658872426568405,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,0,Marked Load Increase,571,36,False,0.03541762462661137,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,1,Reduced Load,203,7,False,0.028187702838766895,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,1,Stable Load,697,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,1,Increased Load,572,8,False,0.07871274348240087,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,1,Marked Load Increase,85,7,False,0.03732891016166073,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,2,Reduced Load,211,7,False,0.01761616949167477,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,2,Stable Load,791,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,2,Increased Load,437,8,False,0.14874077042521272,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,2,Marked Load Increase,125,7,False,-0.013367544061525865,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,3,Reduced Load,234,8,False,0.039850900142812784,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,3,Stable Load,652,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,3,Increased Load,532,8,False,0.04829110771750866,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,3,Marked Load Increase,137,8,False,0.09674840327693585,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,4,Reduced Load,226,8,False,-0.11288190470552761,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,4,Stable Load,711,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,4,Increased Load,509,8,False,0.047814788122167884,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,4,Marked Load Increase,109,8,False,0.015421330000146005,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,5,Reduced Load,204,6,False,-0.07199737159797404,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,5,Stable Load,769,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,5,Increased Load,470,6,False,0.11698270735294547,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.1/1.5,5,Marked Load Increase,115,6,False,0.034991176273401724,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,0,Reduced Load,1078,36,False,-0.03310519849809306,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,0,Stable Load,4728,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,0,Increased Load,1412,38,False,0.08457330776493044,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,0,Marked Load Increase,571,36,False,0.019335844545248244,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,1,Reduced Load,203,7,False,0.010665176225107764,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,1,Stable Load,938,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,1,Increased Load,331,8,False,0.0454734486587805,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,1,Marked Load Increase,85,7,False,0.019806383548001603,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,2,Reduced Load,211,7,False,-0.00038191654191965796,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,2,Stable Load,993,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,2,Increased Load,235,8,False,0.19017982286852536,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,2,Marked Load Increase,125,7,False,-0.043188786777147915,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,3,Reduced Load,234,8,False,0.029699573847707716,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,3,Stable Load,885,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,3,Increased Load,299,8,False,0.041576940657815975,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,3,Marked Load Increase,137,8,False,0.08659707698183078,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,4,Reduced Load,226,8,False,-0.11113227203365128,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,4,Stable Load,949,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,4,Increased Load,271,8,False,0.0757329545026913,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,4,Marked Load Increase,109,8,False,0.01717096267202234,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,5,Reduced Load,204,6,False,-0.10205139637101975,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,5,Stable Load,963,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,5,Increased Load,276,6,False,0.06501339359414193,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.2/1.5,5,Marked Load Increase,115,6,False,0.004937151500356007,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,0,Reduced Load,1078,36,False,-0.05268474724396591,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,0,Stable Load,5884,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,0,Increased Load,256,35,False,0.013375141104759652,35,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,0,Marked Load Increase,571,36,False,0.000367305777800432,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,1,Reduced Load,203,7,False,-0.013643954875341853,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,1,Stable Load,1209,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,1,Increased Load,60,7,False,-0.06535785882772734,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,1,Marked Load Increase,85,7,False,-0.004502747552448013,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,2,Reduced Load,211,7,False,-0.01970978400143813,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,2,Stable Load,1190,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,2,Increased Load,38,7,False,0.1707619060190146,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,2,Marked Load Increase,125,7,False,-0.059374317204766235,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,3,Reduced Load,234,8,False,0.009866090762818913,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,3,Stable Load,1129,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,3,Increased Load,55,7,False,-0.058301626430016844,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,3,Marked Load Increase,137,8,False,0.06676359389694198,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,4,Reduced Load,226,8,False,-0.13201430413442455,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,4,Stable Load,1167,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,4,Increased Load,53,8,False,0.0038119630942816674,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,4,Marked Load Increase,109,8,False,-0.003711069428750935,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,5,Reduced Load,204,6,False,-0.11433150361207793,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,5,Stable Load,1189,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,5,Increased Load,50,6,False,0.017986214763906938,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.4/1.5,5,Marked Load Increase,115,6,False,-0.007342955740702169,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,0,Reduced Load,1078,36,False,-0.04755599778346339,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,0,Stable Load,5458,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,0,Increased Load,426,37,False,0.05223168795244446,37,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,0,Marked Load Increase,827,36,False,-0.0025618899352105964,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,1,Reduced Load,203,7,False,-0.004154941579913173,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,1,Stable Load,1109,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,1,Increased Load,100,8,False,-0.001368966713719666,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,1,Marked Load Increase,145,7,False,-0.017557308796392248,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,2,Reduced Load,211,7,False,-0.013752721826275849,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,2,Stable Load,1115,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,2,Increased Load,75,7,False,0.1532397025311752,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,2,Marked Load Increase,163,7,False,-0.004910299324203583,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,3,Reduced Load,234,8,False,0.01524274671345055,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,3,Stable Load,1033,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,3,Increased Load,96,8,False,0.041109319570953706,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,3,Marked Load Increase,192,8,False,0.02953793178728137,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,4,Reduced Load,226,8,False,-0.1254491018618874,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,4,Stable Load,1093,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,4,Increased Load,74,8,False,0.10724128980447267,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,4,Marked Load Increase,162,8,False,0.0003851119716582474,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,5,Reduced Load,204,6,False,-0.11750190586231064,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,5,Stable Load,1108,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,5,Increased Load,81,6,False,-0.052659767461905815,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.4,5,Marked Load Increase,165,6,False,-0.029056521815821263,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,0,Reduced Load,1078,36,False,-0.04755599778346339,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,0,Stable Load,5458,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,0,Increased Load,840,38,False,0.036775528511786094,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,0,Marked Load Increase,413,36,False,0.0026826402469117827,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,1,Reduced Load,203,7,False,-0.004154941579913173,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,1,Stable Load,1109,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,1,Increased Load,187,8,False,-0.01000102208825715,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,1,Marked Load Increase,58,7,False,-0.04266962645072666,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,2,Reduced Load,211,7,False,-0.013752721826275849,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,2,Stable Load,1115,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,2,Increased Load,141,8,False,0.16809271973427148,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,2,Marked Load Increase,97,7,False,-0.0483740442691862,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,3,Reduced Load,234,8,False,0.01524274671345055,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,3,Stable Load,1033,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,3,Increased Load,179,8,False,-0.03525484805966128,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,3,Marked Load Increase,109,8,False,0.11177953477241886,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,4,Reduced Load,226,8,False,-0.1254491018618874,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,4,Stable Load,1093,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,4,Increased Load,158,8,False,0.07842566843339749,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,4,Marked Load Increase,78,8,False,-0.058187603197949744,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,5,Reduced Load,204,6,False,-0.11750190586231064,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,5,Stable Load,1108,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,5,Increased Load,175,6,False,-0.0354383434516888,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.6,5,Marked Load Increase,71,6,False,0.05085754855541021,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,0,Reduced Load,1078,36,False,-0.04755599778346339,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,0,Stable Load,5458,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,0,Increased Load,935,38,False,0.03397244725166428,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,0,Marked Load Increase,318,35,False,-0.0011904900614213279,35,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,1,Reduced Load,203,7,False,-0.004154941579913173,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,1,Stable Load,1109,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,1,Increased Load,201,8,False,0.0009250334874449928,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,1,Marked Load Increase,44,7,False,-0.08571148434220863,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,2,Reduced Load,211,7,False,-0.013752721826275849,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,2,Stable Load,1115,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,2,Increased Load,158,8,False,0.17338263723636005,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,2,Marked Load Increase,80,7,False,-0.07301821329724621,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,3,Reduced Load,234,8,False,0.01524274671345055,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,3,Stable Load,1033,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,3,Increased Load,200,8,False,-0.028483019266812015,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,3,Marked Load Increase,88,8,False,0.12051064740978157,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,4,Reduced Load,226,8,False,-0.1254491018618874,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,4,Stable Load,1093,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,4,Increased Load,177,8,False,0.05528135029116504,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,4,Marked Load Increase,59,8,False,-0.004131365318182478,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,5,Reduced Load,204,6,False,-0.11750190586231064,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,5,Stable Load,1108,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,5,Increased Load,199,6,False,-0.05298250307033695,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.7,5,Marked Load Increase,47,5,False,0.02768129491872893,5,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,0,Reduced Load,1078,36,False,-0.04755599778346339,36,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,0,Stable Load,5458,38,False,0.0,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,0,Increased Load,1000,38,False,0.034557197017848325,38,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,0,Marked Load Increase,253,34,False,-0.005271801840685875,34,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,1,Reduced Load,203,7,False,-0.004154941579913173,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,1,Stable Load,1109,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,1,Increased Load,210,8,False,0.0025009938070079674,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,1,Marked Load Increase,35,7,False,-0.07922652193619355,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,2,Reduced Load,211,7,False,-0.013752721826275849,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,2,Stable Load,1115,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,2,Increased Load,173,8,False,0.16718845718408937,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,2,Marked Load Increase,65,7,False,-0.08665780352068733,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,3,Reduced Load,234,8,False,0.01524274671345055,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,3,Stable Load,1033,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,3,Increased Load,217,8,False,-0.018190733457166486,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,3,Marked Load Increase,71,8,False,0.09518134205330225,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,4,Reduced Load,226,8,False,-0.1254491018618874,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,4,Stable Load,1093,8,False,0.0,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,4,Increased Load,188,8,False,0.05606253439790093,8,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,4,Marked Load Increase,48,7,False,-0.04144720251820549,7,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,5,Reduced Load,204,6,False,-0.11750190586231064,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,5,Stable Load,1108,6,False,0.0,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,5,Increased Load,212,6,False,-0.05788608812940299,6,SoccerMon,Development,srpe,nested_group_cv
+full_development,0.8/1.3/1.8,5,Marked Load Increase,34,5,False,0.10212573936317337,5,SoccerMon,Development,srpe,nested_group_cv

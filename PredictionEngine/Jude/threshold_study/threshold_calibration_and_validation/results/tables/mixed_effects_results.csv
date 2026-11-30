@@ -1,0 +1,8 @@
+dataset,split,load_type,configuration,model,outcome,n,users,feature,estimate,lower,upper,converged,intercept_variance,warning
+SoccerMon,Development,srpe,development_fit,M6,next_fatigue,7789,38,intercept,2.359341216572121,2.2449718128912144,2.4737106202530272,True,0.06846893381093459,
+SoccerMon,Development,srpe,development_fit,M6,next_fatigue,7789,38,fatigue,0.18759650319819468,0.1649287861933437,0.21026422020304567,True,0.06846893381093459,
+SoccerMon,Development,srpe,development_fit,M6,next_fatigue,7789,38,ratio,0.06705739849792974,0.03164826257154721,0.10246653442431228,True,0.06846893381093459,
+SoccerMon,Development,srpe,development_fit,M7,next_fatigue,7789,38,intercept,2.3464662907761635,2.2276298005736903,2.4653027809786368,True,0.0705776105422919,
+SoccerMon,Development,srpe,development_fit,M7,next_fatigue,7789,38,fatigue,0.18491082878215445,0.16226277526438512,0.20755888229992378,True,0.0705776105422919,
+SoccerMon,Development,srpe,development_fit,M7,next_fatigue,7789,38,strain,0.00037479603854929315,0.0002486074009123995,0.0005009846761861868,True,0.0705776105422919,
+SoccerMon,Development,srpe,development_fit,M7,next_fatigue,7789,38,tolerance,-0.00012573703008612866,-0.00029365099321532645,4.217693304306913e-05,True,0.0705776105422919,

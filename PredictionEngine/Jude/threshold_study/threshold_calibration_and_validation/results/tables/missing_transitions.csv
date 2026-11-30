@@ -1,0 +1,2676 @@
+dataset,load_type,split,configuration,gate,rate,original,current,count,n,users
+SoccerMon,srpe,Development,own,4,0.05,0,0,393091,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,0,1,32208,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,0,2,9,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,0,6,2892,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,1,0,59686,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,1,1,816270,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,1,2,42915,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,1,3,2582,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,1,6,947,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,2,0,471,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,2,1,19722,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,2,2,83294,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,2,3,17683,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,2,6,230,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,3,0,151,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,3,1,3154,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,3,2,7164,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,3,3,143320,1628600,40
+SoccerMon,srpe,Development,own,4,0.05,3,6,2811,1628600,40
+SoccerMon,srpe,Development,common,4,0.05,0,0,334226,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,0,1,31568,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,0,2,6,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,1,0,58733,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,1,1,799677,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,1,2,42206,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,1,3,2184,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,2,0,396,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,2,1,19533,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,2,2,79964,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,2,3,17207,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,3,0,107,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,3,1,2683,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,3,2,6853,1496100,38
+SoccerMon,srpe,Development,common,4,0.05,3,3,100757,1496100,38
+SoccerMon,srpe,Development,own,6,0.05,0,0,363045,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,0,1,31811,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,0,2,6,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,0,6,5138,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,1,0,59213,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,1,1,808935,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,1,2,42518,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,1,3,2238,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,1,6,1396,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,2,0,405,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,2,1,19581,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,2,2,81015,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,2,3,17321,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,2,6,178,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,3,0,114,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,3,1,2846,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,3,2,7017,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,3,3,117949,1563700,39
+SoccerMon,srpe,Development,own,6,0.05,3,6,2974,1563700,39
+SoccerMon,srpe,Development,common,6,0.05,0,0,334192,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,0,1,31566,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,0,2,6,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,0,6,36,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,1,0,58728,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,1,1,799673,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,1,2,42198,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,1,3,2177,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,1,6,24,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,2,0,395,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,2,1,19532,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,2,2,79962,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,2,3,17203,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,2,6,8,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,3,0,105,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,3,1,2679,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,3,2,6853,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,3,3,100729,1496100,38
+SoccerMon,srpe,Development,common,6,0.05,3,6,34,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,0,0,329416,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,0,1,31260,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,0,2,4,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,0,6,5120,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,1,0,58154,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,1,1,798498,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,1,2,41681,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,1,3,2005,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,1,6,2462,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,2,0,334,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,2,1,19265,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,2,2,79835,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,2,3,16730,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,2,6,936,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,3,0,51,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,3,1,2449,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,3,2,6588,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,3,3,96120,1496100,38
+SoccerMon,srpe,Development,own,8,0.05,3,6,5192,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,0,0,329416,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,0,1,31260,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,0,2,4,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,0,6,5120,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,1,0,58154,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,1,1,798498,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,1,2,41681,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,1,3,2005,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,1,6,2462,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,2,0,334,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,2,1,19265,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,2,2,79835,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,2,3,16730,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,2,6,936,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,3,0,51,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,3,1,2449,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,3,2,6588,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,3,3,96120,1496100,38
+SoccerMon,srpe,Development,common,8,0.05,3,6,5192,1496100,38
+SoccerMon,srpe,Development,own,4,0.1,0,0,370452,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,0,1,51711,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,0,2,36,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,0,3,11,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,0,6,5990,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,1,0,102837,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,1,1,735403,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,1,2,72346,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,1,3,9784,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,1,6,2030,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,2,0,1442,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,2,1,30200,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,2,2,59651,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,2,3,29730,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,2,6,377,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,3,0,486,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,3,1,6203,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,3,2,10965,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,3,3,132979,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,3,6,5966,1628600,40
+SoccerMon,srpe,Development,own,4,0.1,3,7,1,1628600,40
+SoccerMon,srpe,Development,common,4,0.1,0,0,315307,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,0,1,50449,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,0,2,32,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,0,3,11,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,0,6,1,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,1,0,101042,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,1,1,721669,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,1,2,71125,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,1,3,8964,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,2,0,1243,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,2,1,29871,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,2,2,57060,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,2,3,28925,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,2,6,1,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,3,0,367,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,3,1,5421,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,3,2,10395,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,3,3,94214,1496100,38
+SoccerMon,srpe,Development,common,4,0.1,3,6,3,1496100,38
+SoccerMon,srpe,Development,own,6,0.1,0,0,338540,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,0,1,50793,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,0,2,25,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,0,3,10,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,0,6,10632,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,1,0,101667,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,1,1,728747,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,1,2,71640,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,1,3,9014,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,1,6,3232,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,2,0,1271,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,2,1,29922,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,2,2,57768,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,2,3,29038,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,2,6,501,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,3,0,346,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,3,1,5592,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,3,2,10617,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,3,3,107796,1563700,39
+SoccerMon,srpe,Development,own,6,0.1,3,6,6549,1563700,39
+SoccerMon,srpe,Development,common,6,0.1,0,0,314841,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,0,1,50395,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,0,2,25,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,0,3,10,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,0,6,529,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,1,0,100950,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,1,1,721609,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,1,2,71107,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,1,3,8900,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,1,6,234,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,2,0,1231,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,2,1,29854,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,2,2,57052,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,2,3,28874,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,2,6,89,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,3,0,338,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,3,1,5366,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,3,2,10376,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,3,3,93764,1496100,38
+SoccerMon,srpe,Development,common,6,0.1,3,6,556,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,0,0,304670,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,0,1,49652,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,0,2,19,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,0,3,5,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,0,6,11454,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,1,0,99637,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,1,1,719211,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,1,2,70213,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,1,3,8304,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,1,6,5435,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,2,0,1103,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,2,1,29365,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,2,2,56837,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,2,3,27877,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,2,6,1918,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,3,0,188,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,3,1,4784,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,3,2,9753,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,3,3,84588,1496100,38
+SoccerMon,srpe,Development,own,8,0.1,3,6,11087,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,0,0,304670,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,0,1,49652,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,0,2,19,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,0,3,5,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,0,6,11454,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,1,0,99637,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,1,1,719211,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,1,2,70213,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,1,3,8304,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,1,6,5435,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,2,0,1103,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,2,1,29365,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,2,2,56837,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,2,3,27877,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,2,6,1918,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,3,0,188,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,3,1,4784,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,3,2,9753,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,3,3,84588,1496100,38
+SoccerMon,srpe,Development,common,8,0.1,3,6,11087,1496100,38
+SoccerMon,srpe,Development,own,4,0.2,0,0,341605,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,0,1,71488,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,0,2,644,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,0,3,181,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,0,5,23,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,0,6,14259,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,1,0,165061,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,1,1,612380,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,1,2,104225,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,1,3,36261,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,1,5,10,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,1,6,4463,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,2,0,4424,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,2,1,37652,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,2,2,37016,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,2,3,41111,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,2,5,5,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,2,6,1192,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,0,1779,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,1,11018,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,2,13058,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,3,117972,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,5,26,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,6,12743,1628600,40
+SoccerMon,srpe,Development,own,4,0.2,3,7,4,1628600,40
+SoccerMon,srpe,Development,common,4,0.2,0,0,295412,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,0,1,69496,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,0,2,584,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,0,3,165,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,0,6,143,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,1,0,162502,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,1,1,602982,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,1,2,102590,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,1,3,34643,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,1,6,83,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,2,0,4217,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,2,1,37156,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,2,2,35610,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,2,3,40081,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,2,6,36,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,3,0,1534,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,3,1,9883,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,3,2,12295,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,3,3,86541,1496100,38
+SoccerMon,srpe,Development,common,4,0.2,3,6,147,1496100,38
+SoccerMon,srpe,Development,own,6,0.2,0,0,305944,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,0,1,69501,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,0,2,520,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,0,3,115,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,0,6,23920,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,1,0,162319,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,1,1,606330,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,1,2,102935,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,1,3,34227,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,1,6,8489,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,2,0,4116,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,2,1,37085,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,2,2,35914,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,2,3,39926,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,2,6,1459,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,3,0,1314,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,3,1,9699,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,3,2,12310,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,3,3,91921,1563700,39
+SoccerMon,srpe,Development,own,6,0.2,3,6,15656,1563700,39
+SoccerMon,srpe,Development,common,6,0.2,0,0,291756,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,0,1,69107,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,0,2,520,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,0,3,115,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,0,6,4302,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,1,0,161715,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,1,1,602418,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,1,2,102400,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,1,3,34121,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,1,6,2146,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,2,0,4090,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,2,1,36993,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,2,2,35545,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,2,3,39754,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,2,6,718,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,3,0,1304,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,3,1,9512,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,3,2,12076,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,3,3,83560,1496100,38
+SoccerMon,srpe,Development,common,6,0.2,3,6,3948,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,0,0,269629,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,0,1,66862,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,0,2,374,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,0,3,68,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,0,6,28867,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,1,0,158260,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,1,1,597573,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,1,2,100575,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,1,3,32282,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,1,6,14110,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,2,0,3700,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,2,1,35807,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,2,2,34961,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,2,3,37867,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,2,6,4765,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,3,0,806,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,3,1,7988,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,3,2,10807,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,3,3,67058,1496100,38
+SoccerMon,srpe,Development,own,8,0.2,3,6,23741,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,0,0,269629,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,0,1,66862,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,0,2,374,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,0,3,68,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,0,6,28867,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,1,0,158260,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,1,1,597573,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,1,2,100575,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,1,3,32282,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,1,6,14110,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,2,0,3700,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,2,1,35807,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,2,2,34961,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,2,3,37867,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,2,6,4765,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,3,0,806,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,3,1,7988,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,3,2,10807,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,3,3,67058,1496100,38
+SoccerMon,srpe,Development,common,8,0.2,3,6,23741,1496100,38
+SoccerMon,srpe,Development,own,4,0.3,0,0,320062,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,0,1,79993,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,0,2,2390,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,0,3,942,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,0,5,107,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,0,6,24704,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,0,7,2,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,0,211318,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,1,515120,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,2,116955,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,3,71281,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,5,54,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,6,7671,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,1,7,1,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,2,0,8489,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,2,1,38327,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,2,2,27457,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,2,3,45083,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,2,5,7,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,2,6,2037,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,0,3713,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,1,14310,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,2,12499,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,3,105053,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,5,135,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,6,20881,1628600,40
+SoccerMon,srpe,Development,own,4,0.3,3,7,9,1628600,40
+SoccerMon,srpe,Development,common,4,0.3,0,0,283395,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,0,1,77857,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,0,2,2335,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,0,3,901,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,0,6,1310,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,0,7,2,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,0,208571,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,1,508781,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,2,115503,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,3,69402,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,5,2,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,6,540,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,1,7,1,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,2,0,8253,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,2,1,37884,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,2,2,26656,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,2,3,44126,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,2,6,181,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,3,0,3354,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,3,1,13048,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,3,2,11706,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,3,3,81193,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,3,6,1094,1496100,38
+SoccerMon,srpe,Development,common,4,0.3,3,7,5,1496100,38
+SoccerMon,srpe,Development,own,6,0.3,0,0,279405,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,0,1,76741,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,0,2,2129,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,0,3,689,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,0,5,19,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,0,6,41017,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,1,0,206609,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,1,1,508987,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,1,2,115232,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,1,3,67802,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,1,5,8,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,1,6,15662,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,2,0,7829,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,2,1,37386,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,2,2,26639,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,2,3,43248,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,2,6,3398,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,3,0,2543,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,3,1,12073,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,3,2,11277,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,3,3,77112,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,3,5,13,1563700,39
+SoccerMon,srpe,Development,own,6,0.3,3,6,27882,1563700,39
+SoccerMon,srpe,Development,common,6,0.3,0,0,272262,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,0,1,76510,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,0,2,2129,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,0,3,689,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,0,6,14210,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,1,0,206193,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,1,1,507022,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,1,2,114875,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,1,3,67737,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,1,5,2,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,1,6,6971,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,2,0,7810,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,2,1,37337,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,2,2,26488,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,2,3,43131,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,2,6,2334,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,3,0,2533,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,3,1,11928,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,3,2,11127,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,3,3,72885,1496100,38
+SoccerMon,srpe,Development,common,6,0.3,3,6,11927,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,0,0,237792,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,0,1,72182,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,0,2,1723,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,0,3,409,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,0,6,53694,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,1,0,198594,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,1,1,498386,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,1,2,111769,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,1,3,63129,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,1,5,2,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,1,6,30920,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,2,0,6729,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,2,1,35241,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,2,2,25538,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,2,3,39867,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,2,6,9725,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,3,0,1542,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,3,1,9358,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,3,2,9226,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,3,3,51735,1496100,38
+SoccerMon,srpe,Development,own,8,0.3,3,6,38539,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,0,0,237792,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,0,1,72182,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,0,2,1723,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,0,3,409,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,0,6,53694,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,1,0,198594,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,1,1,498386,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,1,2,111769,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,1,3,63129,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,1,5,2,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,1,6,30920,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,2,0,6729,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,2,1,35241,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,2,2,25538,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,2,3,39867,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,2,6,9725,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,3,0,1542,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,3,1,9358,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,3,2,9226,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,3,3,51735,1496100,38
+SoccerMon,srpe,Development,common,8,0.3,3,6,38539,1496100,38
+PMData,srpe,External,own,4,0.05,0,0,36985,114400,13
+PMData,srpe,External,own,4,0.05,0,1,2484,114400,13
+PMData,srpe,External,own,4,0.05,0,2,3,114400,13
+PMData,srpe,External,own,4,0.05,0,6,406,114400,13
+PMData,srpe,External,own,4,0.05,0,7,22,114400,13
+PMData,srpe,External,own,4,0.05,1,0,3520,114400,13
+PMData,srpe,External,own,4,0.05,1,1,40103,114400,13
+PMData,srpe,External,own,4,0.05,1,2,3312,114400,13
+PMData,srpe,External,own,4,0.05,1,3,313,114400,13
+PMData,srpe,External,own,4,0.05,1,6,37,114400,13
+PMData,srpe,External,own,4,0.05,1,7,15,114400,13
+PMData,srpe,External,own,4,0.05,2,0,119,114400,13
+PMData,srpe,External,own,4,0.05,2,1,1427,114400,13
+PMData,srpe,External,own,4,0.05,2,2,7391,114400,13
+PMData,srpe,External,own,4,0.05,2,3,1493,114400,13
+PMData,srpe,External,own,4,0.05,2,6,68,114400,13
+PMData,srpe,External,own,4,0.05,2,7,2,114400,13
+PMData,srpe,External,own,4,0.05,3,0,85,114400,13
+PMData,srpe,External,own,4,0.05,3,1,448,114400,13
+PMData,srpe,External,own,4,0.05,3,2,669,114400,13
+PMData,srpe,External,own,4,0.05,3,3,15280,114400,13
+PMData,srpe,External,own,4,0.05,3,6,196,114400,13
+PMData,srpe,External,own,4,0.05,3,7,22,114400,13
+PMData,srpe,External,common,4,0.05,0,0,24655,88400,11
+PMData,srpe,External,common,4,0.05,0,1,2245,88400,11
+PMData,srpe,External,common,4,0.05,1,0,3157,88400,11
+PMData,srpe,External,common,4,0.05,1,1,35953,88400,11
+PMData,srpe,External,common,4,0.05,1,2,2921,88400,11
+PMData,srpe,External,common,4,0.05,1,3,169,88400,11
+PMData,srpe,External,common,4,0.05,2,0,64,88400,11
+PMData,srpe,External,common,4,0.05,2,1,1378,88400,11
+PMData,srpe,External,common,4,0.05,2,2,6493,88400,11
+PMData,srpe,External,common,4,0.05,2,3,1365,88400,11
+PMData,srpe,External,common,4,0.05,3,0,25,88400,11
+PMData,srpe,External,common,4,0.05,3,1,275,88400,11
+PMData,srpe,External,common,4,0.05,3,2,554,88400,11
+PMData,srpe,External,common,4,0.05,3,3,9146,88400,11
+PMData,srpe,External,own,6,0.05,0,0,30165,103300,11
+PMData,srpe,External,own,6,0.05,0,1,2357,103300,11
+PMData,srpe,External,own,6,0.05,0,6,1178,103300,11
+PMData,srpe,External,own,6,0.05,1,0,3384,103300,11
+PMData,srpe,External,own,6,0.05,1,1,39114,103300,11
+PMData,srpe,External,own,6,0.05,1,2,3116,103300,11
+PMData,srpe,External,own,6,0.05,1,3,202,103300,11
+PMData,srpe,External,own,6,0.05,1,6,584,103300,11
+PMData,srpe,External,own,6,0.05,2,0,74,103300,11
+PMData,srpe,External,own,6,0.05,2,1,1402,103300,11
+PMData,srpe,External,own,6,0.05,2,2,6847,103300,11
+PMData,srpe,External,own,6,0.05,2,3,1406,103300,11
+PMData,srpe,External,own,6,0.05,2,6,71,103300,11
+PMData,srpe,External,own,6,0.05,3,0,46,103300,11
+PMData,srpe,External,own,6,0.05,3,1,360,103300,11
+PMData,srpe,External,own,6,0.05,3,2,585,103300,11
+PMData,srpe,External,own,6,0.05,3,3,11935,103300,11
+PMData,srpe,External,own,6,0.05,3,6,474,103300,11
+PMData,srpe,External,common,6,0.05,0,0,24655,88400,11
+PMData,srpe,External,common,6,0.05,0,1,2245,88400,11
+PMData,srpe,External,common,6,0.05,1,0,3157,88400,11
+PMData,srpe,External,common,6,0.05,1,1,35953,88400,11
+PMData,srpe,External,common,6,0.05,1,2,2921,88400,11
+PMData,srpe,External,common,6,0.05,1,3,169,88400,11
+PMData,srpe,External,common,6,0.05,2,0,64,88400,11
+PMData,srpe,External,common,6,0.05,2,1,1378,88400,11
+PMData,srpe,External,common,6,0.05,2,2,6493,88400,11
+PMData,srpe,External,common,6,0.05,2,3,1365,88400,11
+PMData,srpe,External,common,6,0.05,3,0,25,88400,11
+PMData,srpe,External,common,6,0.05,3,1,275,88400,11
+PMData,srpe,External,common,6,0.05,3,2,554,88400,11
+PMData,srpe,External,common,6,0.05,3,3,9146,88400,11
+PMData,srpe,External,own,8,0.05,0,0,23776,88400,11
+PMData,srpe,External,own,8,0.05,0,1,2067,88400,11
+PMData,srpe,External,own,8,0.05,0,6,1057,88400,11
+PMData,srpe,External,own,8,0.05,1,0,2865,88400,11
+PMData,srpe,External,own,8,0.05,1,1,35349,88400,11
+PMData,srpe,External,own,8,0.05,1,2,2587,88400,11
+PMData,srpe,External,own,8,0.05,1,3,134,88400,11
+PMData,srpe,External,own,8,0.05,1,6,1265,88400,11
+PMData,srpe,External,own,8,0.05,2,0,49,88400,11
+PMData,srpe,External,own,8,0.05,2,1,1267,88400,11
+PMData,srpe,External,own,8,0.05,2,2,6414,88400,11
+PMData,srpe,External,own,8,0.05,2,3,1135,88400,11
+PMData,srpe,External,own,8,0.05,2,6,435,88400,11
+PMData,srpe,External,own,8,0.05,3,0,6,88400,11
+PMData,srpe,External,own,8,0.05,3,1,175,88400,11
+PMData,srpe,External,own,8,0.05,3,2,437,88400,11
+PMData,srpe,External,own,8,0.05,3,3,8127,88400,11
+PMData,srpe,External,own,8,0.05,3,6,1255,88400,11
+PMData,srpe,External,common,8,0.05,0,0,23776,88400,11
+PMData,srpe,External,common,8,0.05,0,1,2067,88400,11
+PMData,srpe,External,common,8,0.05,0,6,1057,88400,11
+PMData,srpe,External,common,8,0.05,1,0,2865,88400,11
+PMData,srpe,External,common,8,0.05,1,1,35349,88400,11
+PMData,srpe,External,common,8,0.05,1,2,2587,88400,11
+PMData,srpe,External,common,8,0.05,1,3,134,88400,11
+PMData,srpe,External,common,8,0.05,1,6,1265,88400,11
+PMData,srpe,External,common,8,0.05,2,0,49,88400,11
+PMData,srpe,External,common,8,0.05,2,1,1267,88400,11
+PMData,srpe,External,common,8,0.05,2,2,6414,88400,11
+PMData,srpe,External,common,8,0.05,2,3,1135,88400,11
+PMData,srpe,External,common,8,0.05,2,6,435,88400,11
+PMData,srpe,External,common,8,0.05,3,0,6,88400,11
+PMData,srpe,External,common,8,0.05,3,1,175,88400,11
+PMData,srpe,External,common,8,0.05,3,2,437,88400,11
+PMData,srpe,External,common,8,0.05,3,3,8127,88400,11
+PMData,srpe,External,common,8,0.05,3,6,1255,88400,11
+PMData,srpe,External,own,4,0.1,0,0,34314,114400,13
+PMData,srpe,External,own,4,0.1,0,1,4292,114400,13
+PMData,srpe,External,own,4,0.1,0,2,14,114400,13
+PMData,srpe,External,own,4,0.1,0,6,1237,114400,13
+PMData,srpe,External,own,4,0.1,0,7,43,114400,13
+PMData,srpe,External,own,4,0.1,1,0,5855,114400,13
+PMData,srpe,External,own,4,0.1,1,1,34718,114400,13
+PMData,srpe,External,own,4,0.1,1,2,5339,114400,13
+PMData,srpe,External,own,4,0.1,1,3,973,114400,13
+PMData,srpe,External,own,4,0.1,1,6,367,114400,13
+PMData,srpe,External,own,4,0.1,1,7,48,114400,13
+PMData,srpe,External,own,4,0.1,2,0,224,114400,13
+PMData,srpe,External,own,4,0.1,2,1,2407,114400,13
+PMData,srpe,External,own,4,0.1,2,2,5034,114400,13
+PMData,srpe,External,own,4,0.1,2,3,2665,114400,13
+PMData,srpe,External,own,4,0.1,2,6,165,114400,13
+PMData,srpe,External,own,4,0.1,2,7,5,114400,13
+PMData,srpe,External,own,4,0.1,3,0,180,114400,13
+PMData,srpe,External,own,4,0.1,3,1,773,114400,13
+PMData,srpe,External,own,4,0.1,3,2,1099,114400,13
+PMData,srpe,External,own,4,0.1,3,3,13946,114400,13
+PMData,srpe,External,own,4,0.1,3,6,664,114400,13
+PMData,srpe,External,own,4,0.1,3,7,38,114400,13
+PMData,srpe,External,common,4,0.1,0,0,23080,88400,11
+PMData,srpe,External,common,4,0.1,0,1,3812,88400,11
+PMData,srpe,External,common,4,0.1,0,2,8,88400,11
+PMData,srpe,External,common,4,0.1,1,0,5322,88400,11
+PMData,srpe,External,common,4,0.1,1,1,31384,88400,11
+PMData,srpe,External,common,4,0.1,1,2,4780,88400,11
+PMData,srpe,External,common,4,0.1,1,3,712,88400,11
+PMData,srpe,External,common,4,0.1,1,7,2,88400,11
+PMData,srpe,External,common,4,0.1,2,0,150,88400,11
+PMData,srpe,External,common,4,0.1,2,1,2325,88400,11
+PMData,srpe,External,common,4,0.1,2,2,4349,88400,11
+PMData,srpe,External,common,4,0.1,2,3,2475,88400,11
+PMData,srpe,External,common,4,0.1,2,7,1,88400,11
+PMData,srpe,External,common,4,0.1,3,0,93,88400,11
+PMData,srpe,External,common,4,0.1,3,1,504,88400,11
+PMData,srpe,External,common,4,0.1,3,2,913,88400,11
+PMData,srpe,External,common,4,0.1,3,3,8490,88400,11
+PMData,srpe,External,own,6,0.1,0,0,27234,103300,11
+PMData,srpe,External,own,6,0.1,0,1,3978,103300,11
+PMData,srpe,External,own,6,0.1,0,2,1,103300,11
+PMData,srpe,External,own,6,0.1,0,6,2487,103300,11
+PMData,srpe,External,own,6,0.1,1,0,5539,103300,11
+PMData,srpe,External,own,6,0.1,1,1,33867,103300,11
+PMData,srpe,External,own,6,0.1,1,2,5043,103300,11
+PMData,srpe,External,own,6,0.1,1,3,721,103300,11
+PMData,srpe,External,own,6,0.1,1,6,1230,103300,11
+PMData,srpe,External,own,6,0.1,2,0,161,103300,11
+PMData,srpe,External,own,6,0.1,2,1,2343,103300,11
+PMData,srpe,External,own,6,0.1,2,2,4608,103300,11
+PMData,srpe,External,own,6,0.1,2,3,2517,103300,11
+PMData,srpe,External,own,6,0.1,2,6,171,103300,11
+PMData,srpe,External,own,6,0.1,3,0,120,103300,11
+PMData,srpe,External,own,6,0.1,3,1,615,103300,11
+PMData,srpe,External,own,6,0.1,3,2,951,103300,11
+PMData,srpe,External,own,6,0.1,3,3,10689,103300,11
+PMData,srpe,External,own,6,0.1,3,6,1025,103300,11
+PMData,srpe,External,common,6,0.1,0,0,23044,88400,11
+PMData,srpe,External,common,6,0.1,0,1,3789,88400,11
+PMData,srpe,External,common,6,0.1,0,2,1,88400,11
+PMData,srpe,External,common,6,0.1,0,6,66,88400,11
+PMData,srpe,External,common,6,0.1,1,0,5299,88400,11
+PMData,srpe,External,common,6,0.1,1,1,31366,88400,11
+PMData,srpe,External,common,6,0.1,1,2,4772,88400,11
+PMData,srpe,External,common,6,0.1,1,3,698,88400,11
+PMData,srpe,External,common,6,0.1,1,6,65,88400,11
+PMData,srpe,External,common,6,0.1,2,0,147,88400,11
+PMData,srpe,External,common,6,0.1,2,1,2316,88400,11
+PMData,srpe,External,common,6,0.1,2,2,4346,88400,11
+PMData,srpe,External,common,6,0.1,2,3,2465,88400,11
+PMData,srpe,External,common,6,0.1,2,6,26,88400,11
+PMData,srpe,External,common,6,0.1,3,0,88,88400,11
+PMData,srpe,External,common,6,0.1,3,1,494,88400,11
+PMData,srpe,External,common,6,0.1,3,2,913,88400,11
+PMData,srpe,External,common,6,0.1,3,3,8445,88400,11
+PMData,srpe,External,common,6,0.1,3,6,60,88400,11
+PMData,srpe,External,own,8,0.1,0,0,21088,88400,11
+PMData,srpe,External,own,8,0.1,0,1,3389,88400,11
+PMData,srpe,External,own,8,0.1,0,2,1,88400,11
+PMData,srpe,External,own,8,0.1,0,6,2422,88400,11
+PMData,srpe,External,own,8,0.1,1,0,4811,88400,11
+PMData,srpe,External,own,8,0.1,1,1,30180,88400,11
+PMData,srpe,External,own,8,0.1,1,2,4282,88400,11
+PMData,srpe,External,own,8,0.1,1,3,555,88400,11
+PMData,srpe,External,own,8,0.1,1,6,2372,88400,11
+PMData,srpe,External,own,8,0.1,2,0,90,88400,11
+PMData,srpe,External,own,8,0.1,2,1,2017,88400,11
+PMData,srpe,External,own,8,0.1,2,2,4219,88400,11
+PMData,srpe,External,own,8,0.1,2,3,2004,88400,11
+PMData,srpe,External,own,8,0.1,2,6,970,88400,11
+PMData,srpe,External,own,8,0.1,3,0,10,88400,11
+PMData,srpe,External,own,8,0.1,3,1,330,88400,11
+PMData,srpe,External,own,8,0.1,3,2,686,88400,11
+PMData,srpe,External,own,8,0.1,3,3,6693,88400,11
+PMData,srpe,External,own,8,0.1,3,6,2281,88400,11
+PMData,srpe,External,common,8,0.1,0,0,21088,88400,11
+PMData,srpe,External,common,8,0.1,0,1,3389,88400,11
+PMData,srpe,External,common,8,0.1,0,2,1,88400,11
+PMData,srpe,External,common,8,0.1,0,6,2422,88400,11
+PMData,srpe,External,common,8,0.1,1,0,4811,88400,11
+PMData,srpe,External,common,8,0.1,1,1,30180,88400,11
+PMData,srpe,External,common,8,0.1,1,2,4282,88400,11
+PMData,srpe,External,common,8,0.1,1,3,555,88400,11
+PMData,srpe,External,common,8,0.1,1,6,2372,88400,11
+PMData,srpe,External,common,8,0.1,2,0,90,88400,11
+PMData,srpe,External,common,8,0.1,2,1,2017,88400,11
+PMData,srpe,External,common,8,0.1,2,2,4219,88400,11
+PMData,srpe,External,common,8,0.1,2,3,2004,88400,11
+PMData,srpe,External,common,8,0.1,2,6,970,88400,11
+PMData,srpe,External,common,8,0.1,3,0,10,88400,11
+PMData,srpe,External,common,8,0.1,3,1,330,88400,11
+PMData,srpe,External,common,8,0.1,3,2,686,88400,11
+PMData,srpe,External,common,8,0.1,3,3,6693,88400,11
+PMData,srpe,External,common,8,0.1,3,6,2281,88400,11
+PMData,srpe,External,own,4,0.2,0,0,30615,114400,13
+PMData,srpe,External,own,4,0.2,0,1,6259,114400,13
+PMData,srpe,External,own,4,0.2,0,2,95,114400,13
+PMData,srpe,External,own,4,0.2,0,3,26,114400,13
+PMData,srpe,External,own,4,0.2,0,5,4,114400,13
+PMData,srpe,External,own,4,0.2,0,6,2811,114400,13
+PMData,srpe,External,own,4,0.2,0,7,90,114400,13
+PMData,srpe,External,own,4,0.2,1,0,9155,114400,13
+PMData,srpe,External,own,4,0.2,1,1,27908,114400,13
+PMData,srpe,External,own,4,0.2,1,2,6467,114400,13
+PMData,srpe,External,own,4,0.2,1,3,2885,114400,13
+PMData,srpe,External,own,4,0.2,1,6,732,114400,13
+PMData,srpe,External,own,4,0.2,1,7,153,114400,13
+PMData,srpe,External,own,4,0.2,2,0,556,114400,13
+PMData,srpe,External,own,4,0.2,2,1,2954,114400,13
+PMData,srpe,External,own,4,0.2,2,2,3050,114400,13
+PMData,srpe,External,own,4,0.2,2,3,3613,114400,13
+PMData,srpe,External,own,4,0.2,2,6,305,114400,13
+PMData,srpe,External,own,4,0.2,2,7,22,114400,13
+PMData,srpe,External,own,4,0.2,3,0,391,114400,13
+PMData,srpe,External,own,4,0.2,3,1,1175,114400,13
+PMData,srpe,External,own,4,0.2,3,2,1288,114400,13
+PMData,srpe,External,own,4,0.2,3,3,12246,114400,13
+PMData,srpe,External,own,4,0.2,3,5,2,114400,13
+PMData,srpe,External,own,4,0.2,3,6,1476,114400,13
+PMData,srpe,External,own,4,0.2,3,7,122,114400,13
+PMData,srpe,External,common,4,0.2,0,0,21297,88400,11
+PMData,srpe,External,common,4,0.2,0,1,5512,88400,11
+PMData,srpe,External,common,4,0.2,0,2,58,88400,11
+PMData,srpe,External,common,4,0.2,0,3,17,88400,11
+PMData,srpe,External,common,4,0.2,0,6,14,88400,11
+PMData,srpe,External,common,4,0.2,0,7,2,88400,11
+PMData,srpe,External,common,4,0.2,1,0,8340,88400,11
+PMData,srpe,External,common,4,0.2,1,1,25733,88400,11
+PMData,srpe,External,common,4,0.2,1,2,5811,88400,11
+PMData,srpe,External,common,4,0.2,1,3,2297,88400,11
+PMData,srpe,External,common,4,0.2,1,6,2,88400,11
+PMData,srpe,External,common,4,0.2,1,7,17,88400,11
+PMData,srpe,External,common,4,0.2,2,0,450,88400,11
+PMData,srpe,External,common,4,0.2,2,1,2844,88400,11
+PMData,srpe,External,common,4,0.2,2,2,2656,88400,11
+PMData,srpe,External,common,4,0.2,2,3,3342,88400,11
+PMData,srpe,External,common,4,0.2,2,6,2,88400,11
+PMData,srpe,External,common,4,0.2,2,7,6,88400,11
+PMData,srpe,External,common,4,0.2,3,0,246,88400,11
+PMData,srpe,External,common,4,0.2,3,1,839,88400,11
+PMData,srpe,External,common,4,0.2,3,2,1052,88400,11
+PMData,srpe,External,common,4,0.2,3,3,7847,88400,11
+PMData,srpe,External,common,4,0.2,3,6,6,88400,11
+PMData,srpe,External,common,4,0.2,3,7,10,88400,11
+PMData,srpe,External,own,6,0.2,0,0,23260,103300,11
+PMData,srpe,External,own,6,0.2,0,1,5477,103300,11
+PMData,srpe,External,own,6,0.2,0,2,37,103300,11
+PMData,srpe,External,own,6,0.2,0,3,9,103300,11
+PMData,srpe,External,own,6,0.2,0,6,4917,103300,11
+PMData,srpe,External,own,6,0.2,1,0,8345,103300,11
+PMData,srpe,External,own,6,0.2,1,1,26875,103300,11
+PMData,srpe,External,own,6,0.2,1,2,5951,103300,11
+PMData,srpe,External,own,6,0.2,1,3,2234,103300,11
+PMData,srpe,External,own,6,0.2,1,6,2995,103300,11
+PMData,srpe,External,own,6,0.2,2,0,423,103300,11
+PMData,srpe,External,own,6,0.2,2,1,2802,103300,11
+PMData,srpe,External,own,6,0.2,2,2,2746,103300,11
+PMData,srpe,External,own,6,0.2,2,3,3270,103300,11
+PMData,srpe,External,own,6,0.2,2,6,559,103300,11
+PMData,srpe,External,own,6,0.2,3,0,205,103300,11
+PMData,srpe,External,own,6,0.2,3,1,856,103300,11
+PMData,srpe,External,own,6,0.2,3,2,1059,103300,11
+PMData,srpe,External,own,6,0.2,3,3,8745,103300,11
+PMData,srpe,External,own,6,0.2,3,6,2535,103300,11
+PMData,srpe,External,common,6,0.2,0,0,20877,88400,11
+PMData,srpe,External,common,6,0.2,0,1,5311,88400,11
+PMData,srpe,External,common,6,0.2,0,2,37,88400,11
+PMData,srpe,External,common,6,0.2,0,3,9,88400,11
+PMData,srpe,External,common,6,0.2,0,6,666,88400,11
+PMData,srpe,External,common,6,0.2,1,0,8123,88400,11
+PMData,srpe,External,common,6,0.2,1,1,25543,88400,11
+PMData,srpe,External,common,6,0.2,1,2,5741,88400,11
+PMData,srpe,External,common,6,0.2,1,3,2172,88400,11
+PMData,srpe,External,common,6,0.2,1,6,621,88400,11
+PMData,srpe,External,common,6,0.2,2,0,409,88400,11
+PMData,srpe,External,common,6,0.2,2,1,2777,88400,11
+PMData,srpe,External,common,6,0.2,2,2,2626,88400,11
+PMData,srpe,External,common,6,0.2,2,3,3211,88400,11
+PMData,srpe,External,common,6,0.2,2,6,277,88400,11
+PMData,srpe,External,common,6,0.2,3,0,163,88400,11
+PMData,srpe,External,common,6,0.2,3,1,772,88400,11
+PMData,srpe,External,common,6,0.2,3,2,1034,88400,11
+PMData,srpe,External,common,6,0.2,3,3,7421,88400,11
+PMData,srpe,External,common,6,0.2,3,6,610,88400,11
+PMData,srpe,External,own,8,0.2,0,0,17650,88400,11
+PMData,srpe,External,own,8,0.2,0,1,4640,88400,11
+PMData,srpe,External,own,8,0.2,0,2,21,88400,11
+PMData,srpe,External,own,8,0.2,0,6,4589,88400,11
+PMData,srpe,External,own,8,0.2,1,0,7044,88400,11
+PMData,srpe,External,own,8,0.2,1,1,24054,88400,11
+PMData,srpe,External,own,8,0.2,1,2,5037,88400,11
+PMData,srpe,External,own,8,0.2,1,3,1816,88400,11
+PMData,srpe,External,own,8,0.2,1,6,4249,88400,11
+PMData,srpe,External,own,8,0.2,2,0,286,88400,11
+PMData,srpe,External,own,8,0.2,2,1,2371,88400,11
+PMData,srpe,External,own,8,0.2,2,2,2439,88400,11
+PMData,srpe,External,own,8,0.2,2,3,2601,88400,11
+PMData,srpe,External,own,8,0.2,2,6,1603,88400,11
+PMData,srpe,External,own,8,0.2,3,0,53,88400,11
+PMData,srpe,External,own,8,0.2,3,1,500,88400,11
+PMData,srpe,External,own,8,0.2,3,2,769,88400,11
+PMData,srpe,External,own,8,0.2,3,3,5228,88400,11
+PMData,srpe,External,own,8,0.2,3,6,3450,88400,11
+PMData,srpe,External,common,8,0.2,0,0,17650,88400,11
+PMData,srpe,External,common,8,0.2,0,1,4640,88400,11
+PMData,srpe,External,common,8,0.2,0,2,21,88400,11
+PMData,srpe,External,common,8,0.2,0,6,4589,88400,11
+PMData,srpe,External,common,8,0.2,1,0,7044,88400,11
+PMData,srpe,External,common,8,0.2,1,1,24054,88400,11
+PMData,srpe,External,common,8,0.2,1,2,5037,88400,11
+PMData,srpe,External,common,8,0.2,1,3,1816,88400,11
+PMData,srpe,External,common,8,0.2,1,6,4249,88400,11
+PMData,srpe,External,common,8,0.2,2,0,286,88400,11
+PMData,srpe,External,common,8,0.2,2,1,2371,88400,11
+PMData,srpe,External,common,8,0.2,2,2,2439,88400,11
+PMData,srpe,External,common,8,0.2,2,3,2601,88400,11
+PMData,srpe,External,common,8,0.2,2,6,1603,88400,11
+PMData,srpe,External,common,8,0.2,3,0,53,88400,11
+PMData,srpe,External,common,8,0.2,3,1,500,88400,11
+PMData,srpe,External,common,8,0.2,3,2,769,88400,11
+PMData,srpe,External,common,8,0.2,3,3,5228,88400,11
+PMData,srpe,External,common,8,0.2,3,6,3450,88400,11
+PMData,srpe,External,own,4,0.3,0,0,27627,114400,13
+PMData,srpe,External,own,4,0.3,0,1,6864,114400,13
+PMData,srpe,External,own,4,0.3,0,2,264,114400,13
+PMData,srpe,External,own,4,0.3,0,3,68,114400,13
+PMData,srpe,External,own,4,0.3,0,5,2,114400,13
+PMData,srpe,External,own,4,0.3,0,6,4939,114400,13
+PMData,srpe,External,own,4,0.3,0,7,136,114400,13
+PMData,srpe,External,own,4,0.3,1,0,11376,114400,13
+PMData,srpe,External,own,4,0.3,1,1,22338,114400,13
+PMData,srpe,External,own,4,0.3,1,2,6601,114400,13
+PMData,srpe,External,own,4,0.3,1,3,5332,114400,13
+PMData,srpe,External,own,4,0.3,1,5,1,114400,13
+PMData,srpe,External,own,4,0.3,1,6,1414,114400,13
+PMData,srpe,External,own,4,0.3,1,7,238,114400,13
+PMData,srpe,External,own,4,0.3,2,0,871,114400,13
+PMData,srpe,External,own,4,0.3,2,1,2994,114400,13
+PMData,srpe,External,own,4,0.3,2,2,2060,114400,13
+PMData,srpe,External,own,4,0.3,2,3,4012,114400,13
+PMData,srpe,External,own,4,0.3,2,6,526,114400,13
+PMData,srpe,External,own,4,0.3,2,7,37,114400,13
+PMData,srpe,External,own,4,0.3,3,0,648,114400,13
+PMData,srpe,External,own,4,0.3,3,1,1518,114400,13
+PMData,srpe,External,own,4,0.3,3,2,1227,114400,13
+PMData,srpe,External,own,4,0.3,3,3,10473,114400,13
+PMData,srpe,External,own,4,0.3,3,5,7,114400,13
+PMData,srpe,External,own,4,0.3,3,6,2687,114400,13
+PMData,srpe,External,own,4,0.3,3,7,140,114400,13
+PMData,srpe,External,common,4,0.3,0,0,20272,88400,11
+PMData,srpe,External,common,4,0.3,0,1,6164,88400,11
+PMData,srpe,External,common,4,0.3,0,2,215,88400,11
+PMData,srpe,External,common,4,0.3,0,3,56,88400,11
+PMData,srpe,External,common,4,0.3,0,6,146,88400,11
+PMData,srpe,External,common,4,0.3,0,7,47,88400,11
+PMData,srpe,External,common,4,0.3,1,0,10480,88400,11
+PMData,srpe,External,common,4,0.3,1,1,20829,88400,11
+PMData,srpe,External,common,4,0.3,1,2,6074,88400,11
+PMData,srpe,External,common,4,0.3,1,3,4631,88400,11
+PMData,srpe,External,common,4,0.3,1,6,124,88400,11
+PMData,srpe,External,common,4,0.3,1,7,62,88400,11
+PMData,srpe,External,common,4,0.3,2,0,785,88400,11
+PMData,srpe,External,common,4,0.3,2,1,2891,88400,11
+PMData,srpe,External,common,4,0.3,2,2,1838,88400,11
+PMData,srpe,External,common,4,0.3,2,3,3713,88400,11
+PMData,srpe,External,common,4,0.3,2,6,50,88400,11
+PMData,srpe,External,common,4,0.3,2,7,23,88400,11
+PMData,srpe,External,common,4,0.3,3,0,475,88400,11
+PMData,srpe,External,common,4,0.3,3,1,1139,88400,11
+PMData,srpe,External,common,4,0.3,3,2,1007,88400,11
+PMData,srpe,External,common,4,0.3,3,3,7217,88400,11
+PMData,srpe,External,common,4,0.3,3,6,154,88400,11
+PMData,srpe,External,common,4,0.3,3,7,8,88400,11
+PMData,srpe,External,own,6,0.3,0,0,20390,103300,11
+PMData,srpe,External,own,6,0.3,0,1,5845,103300,11
+PMData,srpe,External,own,6,0.3,0,2,163,103300,11
+PMData,srpe,External,own,6,0.3,0,3,36,103300,11
+PMData,srpe,External,own,6,0.3,0,6,7266,103300,11
+PMData,srpe,External,own,6,0.3,1,0,9865,103300,11
+PMData,srpe,External,own,6,0.3,1,1,21038,103300,11
+PMData,srpe,External,own,6,0.3,1,2,6032,103300,11
+PMData,srpe,External,own,6,0.3,1,3,4160,103300,11
+PMData,srpe,External,own,6,0.3,1,6,5305,103300,11
+PMData,srpe,External,own,6,0.3,2,0,632,103300,11
+PMData,srpe,External,own,6,0.3,2,1,2707,103300,11
+PMData,srpe,External,own,6,0.3,2,2,1821,103300,11
+PMData,srpe,External,own,6,0.3,2,3,3465,103300,11
+PMData,srpe,External,own,6,0.3,2,6,1175,103300,11
+PMData,srpe,External,own,6,0.3,3,0,284,103300,11
+PMData,srpe,External,own,6,0.3,3,1,1014,103300,11
+PMData,srpe,External,own,6,0.3,3,2,916,103300,11
+PMData,srpe,External,own,6,0.3,3,3,6831,103300,11
+PMData,srpe,External,own,6,0.3,3,6,4355,103300,11
+PMData,srpe,External,common,6,0.3,0,0,19016,88400,11
+PMData,srpe,External,common,6,0.3,0,1,5732,88400,11
+PMData,srpe,External,common,6,0.3,0,2,163,88400,11
+PMData,srpe,External,common,6,0.3,0,3,36,88400,11
+PMData,srpe,External,common,6,0.3,0,6,1953,88400,11
+PMData,srpe,External,common,6,0.3,1,0,9715,88400,11
+PMData,srpe,External,common,6,0.3,1,1,20318,88400,11
+PMData,srpe,External,common,6,0.3,1,2,5917,88400,11
+PMData,srpe,External,common,6,0.3,1,3,4153,88400,11
+PMData,srpe,External,common,6,0.3,1,6,2097,88400,11
+PMData,srpe,External,common,6,0.3,2,0,630,88400,11
+PMData,srpe,External,common,6,0.3,2,1,2697,88400,11
+PMData,srpe,External,common,6,0.3,2,2,1766,88400,11
+PMData,srpe,External,common,6,0.3,2,3,3423,88400,11
+PMData,srpe,External,common,6,0.3,2,6,784,88400,11
+PMData,srpe,External,common,6,0.3,3,0,271,88400,11
+PMData,srpe,External,common,6,0.3,3,1,952,88400,11
+PMData,srpe,External,common,6,0.3,3,2,900,88400,11
+PMData,srpe,External,common,6,0.3,3,3,6133,88400,11
+PMData,srpe,External,common,6,0.3,3,6,1744,88400,11
+PMData,srpe,External,own,8,0.3,0,0,15070,88400,11
+PMData,srpe,External,own,8,0.3,0,1,4690,88400,11
+PMData,srpe,External,own,8,0.3,0,2,115,88400,11
+PMData,srpe,External,own,8,0.3,0,3,16,88400,11
+PMData,srpe,External,own,8,0.3,0,6,7009,88400,11
+PMData,srpe,External,own,8,0.3,1,0,8205,88400,11
+PMData,srpe,External,own,8,0.3,1,1,18458,88400,11
+PMData,srpe,External,own,8,0.3,1,2,5058,88400,11
+PMData,srpe,External,own,8,0.3,1,3,3349,88400,11
+PMData,srpe,External,own,8,0.3,1,6,7130,88400,11
+PMData,srpe,External,own,8,0.3,2,0,477,88400,11
+PMData,srpe,External,own,8,0.3,2,1,2288,88400,11
+PMData,srpe,External,own,8,0.3,2,2,1572,88400,11
+PMData,srpe,External,own,8,0.3,2,3,2689,88400,11
+PMData,srpe,External,own,8,0.3,2,6,2274,88400,11
+PMData,srpe,External,own,8,0.3,3,0,134,88400,11
+PMData,srpe,External,own,8,0.3,3,1,696,88400,11
+PMData,srpe,External,own,8,0.3,3,2,677,88400,11
+PMData,srpe,External,own,8,0.3,3,3,4053,88400,11
+PMData,srpe,External,own,8,0.3,3,6,4440,88400,11
+PMData,srpe,External,common,8,0.3,0,0,15070,88400,11
+PMData,srpe,External,common,8,0.3,0,1,4690,88400,11
+PMData,srpe,External,common,8,0.3,0,2,115,88400,11
+PMData,srpe,External,common,8,0.3,0,3,16,88400,11
+PMData,srpe,External,common,8,0.3,0,6,7009,88400,11
+PMData,srpe,External,common,8,0.3,1,0,8205,88400,11
+PMData,srpe,External,common,8,0.3,1,1,18458,88400,11
+PMData,srpe,External,common,8,0.3,1,2,5058,88400,11
+PMData,srpe,External,common,8,0.3,1,3,3349,88400,11
+PMData,srpe,External,common,8,0.3,1,6,7130,88400,11
+PMData,srpe,External,common,8,0.3,2,0,477,88400,11
+PMData,srpe,External,common,8,0.3,2,1,2288,88400,11
+PMData,srpe,External,common,8,0.3,2,2,1572,88400,11
+PMData,srpe,External,common,8,0.3,2,3,2689,88400,11
+PMData,srpe,External,common,8,0.3,2,6,2274,88400,11
+PMData,srpe,External,common,8,0.3,3,0,134,88400,11
+PMData,srpe,External,common,8,0.3,3,1,696,88400,11
+PMData,srpe,External,common,8,0.3,3,2,677,88400,11
+PMData,srpe,External,common,8,0.3,3,3,4053,88400,11
+PMData,srpe,External,common,8,0.3,3,6,4440,88400,11
+Fit20,exercise,Proxy sample,own,4,0.05,0,0,123264,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,0,1,10959,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,0,6,8577,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,1,0,7814,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,1,1,538869,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,1,2,5460,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,1,3,2114,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,1,6,107843,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,2,0,783,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,2,1,2083,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,2,2,24984,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,2,3,5037,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,2,6,513,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,3,0,35,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,3,1,2949,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,3,2,47,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,3,3,62970,912400,56
+Fit20,exercise,Proxy sample,own,4,0.05,3,6,8099,912400,56
+Fit20,exercise,Proxy sample,common,4,0.05,0,0,1347,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,0,1,153,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,1,0,2384,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,1,1,24748,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,1,2,594,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,1,3,74,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,2,0,21,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,2,1,103,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,2,2,1161,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,2,3,215,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,3,0,1,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,3,1,47,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,3,2,8,31200,24
+Fit20,exercise,Proxy sample,common,4,0.05,3,3,344,31200,24
+Fit20,exercise,Proxy sample,own,6,0.05,0,0,47012,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,0,1,238,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,0,6,11550,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,1,0,4853,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,1,1,57063,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,1,2,4427,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,1,3,191,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,1,6,4566,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,2,0,21,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,2,1,125,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,2,2,18915,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,2,3,283,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,2,6,6456,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,3,0,1,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,3,1,74,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,3,2,24,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,3,3,1866,158100,40
+Fit20,exercise,Proxy sample,own,6,0.05,3,6,435,158100,40
+Fit20,exercise,Proxy sample,common,6,0.05,0,0,1347,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,0,1,153,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,1,0,2377,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,1,1,24735,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,1,2,590,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,1,3,68,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,1,6,30,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,2,0,21,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,2,1,103,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,2,2,1161,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,2,3,215,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,3,0,1,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,3,1,47,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,3,2,8,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,3,3,343,31200,24
+Fit20,exercise,Proxy sample,common,6,0.05,3,6,1,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,0,0,1035,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,0,6,465,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,1,0,27,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,1,1,19026,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,1,2,24,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,1,6,8723,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,2,1,14,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,2,2,1102,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,2,3,7,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,2,6,377,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,3,1,9,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,3,3,270,31200,24
+Fit20,exercise,Proxy sample,own,8,0.05,3,6,121,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,0,0,1035,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,0,6,465,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,1,0,27,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,1,1,19026,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,1,2,24,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,1,6,8723,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,2,1,14,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,2,2,1102,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,2,3,7,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,2,6,377,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,3,1,9,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,3,3,270,31200,24
+Fit20,exercise,Proxy sample,common,8,0.05,3,6,121,31200,24
+Fit20,exercise,Proxy sample,own,4,0.1,0,0,106740,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,0,1,18272,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,0,2,15,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,0,6,17773,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,1,0,13624,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,1,1,439861,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,1,2,8779,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,1,3,4603,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,1,5,13,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,1,6,195220,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,2,0,1271,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,2,1,4262,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,2,2,17632,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,2,3,8949,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,2,6,1286,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,3,0,61,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,3,1,4805,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,3,2,86,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,3,3,52674,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,3,5,4,912400,56
+Fit20,exercise,Proxy sample,own,4,0.1,3,6,16470,912400,56
+Fit20,exercise,Proxy sample,common,4,0.1,0,0,1262,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,0,1,235,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,0,2,3,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,1,0,4826,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,1,1,21258,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,1,2,1355,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,1,3,361,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,2,0,38,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,2,1,277,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,2,2,748,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,2,3,437,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,3,0,9,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,3,1,73,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,3,2,18,31200,24
+Fit20,exercise,Proxy sample,common,4,0.1,3,3,300,31200,24
+Fit20,exercise,Proxy sample,own,6,0.1,0,0,36957,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,0,1,297,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,0,6,21546,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,1,0,7985,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,1,1,44995,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,1,2,7260,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,1,3,309,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,1,6,10551,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,2,0,37,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,2,1,316,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,2,2,13007,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,2,3,507,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,2,6,11933,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,3,0,8,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,3,1,153,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,3,2,39,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,3,3,1414,158100,40
+Fit20,exercise,Proxy sample,own,6,0.1,3,6,786,158100,40
+Fit20,exercise,Proxy sample,common,6,0.1,0,0,1254,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,0,1,225,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,0,6,21,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,1,0,4610,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,1,1,21066,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,1,2,1336,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,1,3,159,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,1,6,629,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,2,0,37,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,2,1,271,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,2,2,741,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,2,3,428,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,2,6,23,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,3,0,8,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,3,1,70,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,3,2,18,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,3,3,295,31200,24
+Fit20,exercise,Proxy sample,common,6,0.1,3,6,9,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,0,0,617,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,0,6,883,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,1,0,38,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,1,1,11331,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,1,2,28,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,1,6,16403,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,2,1,47,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,2,2,623,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,2,3,44,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,2,6,786,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,3,1,13,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,3,3,176,31200,24
+Fit20,exercise,Proxy sample,own,8,0.1,3,6,211,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,0,0,617,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,0,6,883,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,1,0,38,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,1,1,11331,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,1,2,28,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,1,6,16403,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,2,1,47,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,2,2,623,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,2,3,44,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,2,6,786,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,3,1,13,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,3,3,176,31200,24
+Fit20,exercise,Proxy sample,common,8,0.1,3,6,211,31200,24
+Fit20,exercise,Proxy sample,own,4,0.2,0,0,77083,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,0,1,26630,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,0,2,47,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,0,3,12,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,0,5,57,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,0,6,38971,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,1,0,21098,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,1,1,277729,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,1,2,10996,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,1,3,10068,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,1,5,605,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,1,6,341604,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,2,0,1877,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,2,1,6531,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,2,2,9028,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,2,3,11271,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,2,5,3,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,2,6,4690,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,3,0,104,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,3,1,5856,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,3,2,131,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,3,3,36350,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,3,5,48,912400,56
+Fit20,exercise,Proxy sample,own,4,0.2,3,6,31611,912400,56
+Fit20,exercise,Proxy sample,common,4,0.2,0,0,1141,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,0,1,318,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,0,2,21,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,0,3,3,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,0,6,17,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,1,0,8432,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,1,1,13977,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,1,2,3678,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,1,3,1536,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,1,6,177,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,2,0,123,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,2,1,410,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,2,2,371,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,2,3,595,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,2,6,1,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,3,0,22,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,3,1,71,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,3,2,62,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,3,3,244,31200,24
+Fit20,exercise,Proxy sample,common,4,0.2,3,6,1,31200,24
+Fit20,exercise,Proxy sample,own,6,0.2,0,0,20501,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,0,1,304,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,0,6,37995,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,1,0,10251,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,1,1,24075,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,1,2,8937,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,1,3,420,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,1,6,27417,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,2,0,89,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,2,1,352,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,2,2,6382,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,2,3,563,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,2,6,18414,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,3,0,18,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,3,1,95,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,3,2,56,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,3,3,819,158100,40
+Fit20,exercise,Proxy sample,own,6,0.2,3,6,1412,158100,40
+Fit20,exercise,Proxy sample,common,6,0.2,0,0,988,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,0,1,231,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,0,6,281,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,1,0,6937,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,1,1,12407,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,1,2,3591,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,1,3,292,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,1,6,4573,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,2,0,89,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,2,1,330,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,2,2,346,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,2,3,486,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,2,6,249,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,3,0,18,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,3,1,57,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,3,2,40,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,3,3,211,31200,24
+Fit20,exercise,Proxy sample,common,6,0.2,3,6,74,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,0,0,200,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,0,6,1300,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,1,0,27,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,1,1,3842,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,1,2,18,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,1,6,23913,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,2,1,17,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,2,2,206,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,2,3,11,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,2,6,1266,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,3,1,11,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,3,3,78,31200,24
+Fit20,exercise,Proxy sample,own,8,0.2,3,6,311,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,0,0,200,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,0,6,1300,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,1,0,27,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,1,1,3842,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,1,2,18,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,1,6,23913,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,2,1,17,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,2,2,206,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,2,3,11,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,2,6,1266,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,3,1,11,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,3,3,78,31200,24
+Fit20,exercise,Proxy sample,common,8,0.2,3,6,311,31200,24
+Fit20,exercise,Proxy sample,own,4,0.3,0,0,52341,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,0,1,27254,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,0,2,63,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,0,3,21,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,0,5,403,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,0,6,62718,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,1,0,20638,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,1,1,170532,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,1,2,8793,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,1,3,13565,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,1,5,3737,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,1,6,444835,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,2,0,1702,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,2,1,7142,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,2,2,3857,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,2,3,10356,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,2,5,31,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,2,6,10312,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,3,0,117,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,3,1,5243,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,3,2,92,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,3,3,22787,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,3,5,254,912400,56
+Fit20,exercise,Proxy sample,own,4,0.3,3,6,45607,912400,56
+Fit20,exercise,Proxy sample,common,4,0.3,0,0,1032,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,0,1,358,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,0,2,27,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,0,3,15,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,0,6,68,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,1,0,9059,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,1,1,10284,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,1,2,3746,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,1,3,3585,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,1,5,7,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,1,6,1119,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,2,0,170,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,2,1,390,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,2,2,213,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,2,3,685,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,2,6,42,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,3,0,23,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,3,1,71,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,3,2,32,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,3,3,254,31200,24
+Fit20,exercise,Proxy sample,common,4,0.3,3,6,20,31200,24
+Fit20,exercise,Proxy sample,own,6,0.3,0,0,9677,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,0,1,243,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,0,5,28,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,0,6,48852,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,1,0,6941,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,1,1,11208,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,1,2,6847,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,1,3,330,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,1,5,20,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,1,6,45754,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,2,0,65,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,2,1,259,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,2,2,2549,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,2,3,385,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,2,5,20,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,2,6,22522,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,3,0,13,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,3,1,48,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,3,2,32,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,3,3,394,158100,40
+Fit20,exercise,Proxy sample,own,6,0.3,3,6,1913,158100,40
+Fit20,exercise,Proxy sample,common,6,0.3,0,0,663,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,0,1,189,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,0,6,648,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,1,0,4925,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,1,1,6335,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,1,2,3366,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,1,3,234,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,1,5,7,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,1,6,12933,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,2,0,65,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,2,1,236,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,2,2,192,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,2,3,345,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,2,6,662,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,3,0,13,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,3,1,30,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,3,2,23,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,3,3,151,31200,24
+Fit20,exercise,Proxy sample,common,6,0.3,3,6,183,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,0,0,70,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,0,6,1430,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,1,0,15,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,1,1,1185,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,1,2,10,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,1,5,7,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,1,6,26583,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,2,1,4,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,2,2,67,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,2,3,1,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,2,6,1428,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,3,1,3,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,3,3,33,31200,24
+Fit20,exercise,Proxy sample,own,8,0.3,3,6,364,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,0,0,70,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,0,6,1430,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,1,0,15,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,1,1,1185,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,1,2,10,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,1,5,7,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,1,6,26583,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,2,1,4,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,2,2,67,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,2,3,1,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,2,6,1428,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,3,1,3,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,3,3,33,31200,24
+Fit20,exercise,Proxy sample,common,8,0.3,3,6,364,31200,24
+Fit20,sessions,Proxy sample,own,4,0.05,0,0,82301,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,0,1,7348,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,0,6,6151,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,1,0,6508,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,1,1,472950,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,1,2,4429,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,1,3,490,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,1,6,83623,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,2,0,36,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,2,1,2949,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,2,2,22876,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,2,3,5019,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,2,6,20,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,3,1,3348,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,3,2,36,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,3,3,65957,771600,56
+Fit20,sessions,Proxy sample,own,4,0.05,3,6,7559,771600,56
+Fit20,sessions,Proxy sample,common,4,0.05,0,0,897,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,0,1,3,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,1,0,1864,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,1,1,21326,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,1,2,475,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,1,3,35,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,2,0,4,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,2,1,101,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,2,2,960,25800,24
+Fit20,sessions,Proxy sample,common,4,0.05,2,3,135,25800,24
+Fit20,sessions,Proxy sample,own,6,0.05,0,0,41191,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,0,6,10309,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,1,0,3517,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,1,1,37169,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,1,2,4429,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,1,6,985,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,2,0,4,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,2,1,99,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,2,2,22876,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,2,3,133,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,2,6,7788,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,3,2,36,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,3,3,898,129600,40
+Fit20,sessions,Proxy sample,own,6,0.05,3,6,166,129600,40
+Fit20,sessions,Proxy sample,common,6,0.05,0,0,897,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,0,6,3,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,1,0,1858,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,1,1,21301,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,1,2,475,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,1,6,66,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,2,0,4,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,2,1,99,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,2,2,960,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,2,3,133,25800,24
+Fit20,sessions,Proxy sample,common,6,0.05,2,6,4,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,0,0,687,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,0,6,213,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,1,0,22,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,1,1,16810,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,1,6,6868,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,2,1,24,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,2,2,944,25800,24
+Fit20,sessions,Proxy sample,own,8,0.05,2,6,232,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,0,0,687,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,0,6,213,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,1,0,22,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,1,1,16810,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,1,6,6868,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,2,1,24,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,2,2,944,25800,24
+Fit20,sessions,Proxy sample,common,8,0.05,2,6,232,25800,24
+Fit20,sessions,Proxy sample,own,4,0.1,0,0,69980,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,0,1,13404,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,0,6,12416,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,1,0,11978,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,1,1,379422,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,1,2,8220,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,1,3,1603,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,1,5,18,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,1,6,166759,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,2,0,215,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,2,1,5489,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,2,2,15750,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,2,3,9017,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,2,6,429,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,3,1,5276,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,3,2,86,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,3,3,55223,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,3,5,3,771600,56
+Fit20,sessions,Proxy sample,own,4,0.1,3,6,16312,771600,56
+Fit20,sessions,Proxy sample,common,4,0.1,0,0,880,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,0,1,20,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,1,0,4278,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,1,1,17683,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,1,2,1471,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,1,3,254,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,1,6,14,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,2,0,24,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,2,1,232,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,2,2,606,25800,24
+Fit20,sessions,Proxy sample,common,4,0.1,2,3,338,25800,24
+Fit20,sessions,Proxy sample,own,6,0.1,0,0,31937,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,0,6,19563,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,1,0,6956,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,1,1,27275,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,1,2,8220,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,1,6,3649,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,2,0,21,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,2,1,225,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,2,2,15750,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,2,3,318,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,2,6,14586,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,3,2,86,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,3,3,598,129600,40
+Fit20,sessions,Proxy sample,own,6,0.1,3,6,416,129600,40
+Fit20,sessions,Proxy sample,common,6,0.1,0,0,870,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,0,6,30,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,1,0,4214,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,1,1,17362,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,1,2,1471,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,1,6,653,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,2,0,21,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,2,1,225,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,2,2,606,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,2,3,318,25800,24
+Fit20,sessions,Proxy sample,common,6,0.1,2,6,30,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,0,0,360,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,0,6,540,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,1,0,30,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,1,1,8839,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,1,6,14831,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,2,1,56,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,2,2,548,25800,24
+Fit20,sessions,Proxy sample,own,8,0.1,2,6,596,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,0,0,360,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,0,6,540,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,1,0,30,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,1,1,8839,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,1,6,14831,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,2,1,56,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,2,2,548,25800,24
+Fit20,sessions,Proxy sample,common,8,0.1,2,6,596,25800,24
+Fit20,sessions,Proxy sample,own,4,0.2,0,0,49882,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,0,1,20559,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,0,5,23,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,0,6,25336,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,1,0,16057,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,1,1,246432,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,1,2,10792,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,1,3,5071,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,1,5,460,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,1,6,289188,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,2,0,552,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,2,1,8358,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,2,2,8149,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,2,3,11251,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,2,6,2590,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,3,0,3,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,3,1,6286,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,3,2,55,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,3,3,38317,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,3,5,41,771600,56
+Fit20,sessions,Proxy sample,own,4,0.2,3,6,32198,771600,56
+Fit20,sessions,Proxy sample,common,4,0.2,0,0,821,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,0,1,71,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,0,6,8,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,1,0,6706,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,1,1,10809,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,1,2,4829,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,1,3,1154,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,1,6,202,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,2,0,72,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,2,1,278,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,2,2,393,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,2,3,452,25800,24
+Fit20,sessions,Proxy sample,common,4,0.2,2,6,5,25800,24
+Fit20,sessions,Proxy sample,own,6,0.2,0,0,17772,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,0,6,33728,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,1,0,8811,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,1,1,13037,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,1,2,10792,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,1,6,13460,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,2,0,57,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,2,1,218,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,2,2,8149,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,2,3,365,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,2,6,22111,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,3,2,55,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,3,3,334,129600,40
+Fit20,sessions,Proxy sample,own,6,0.2,3,6,711,129600,40
+Fit20,sessions,Proxy sample,common,6,0.2,0,0,776,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,0,6,124,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,1,0,6201,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,1,1,8845,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,1,2,4829,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,1,6,3825,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,2,0,57,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,2,1,218,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,2,2,393,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,2,3,365,25800,24
+Fit20,sessions,Proxy sample,common,6,0.2,2,6,167,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,0,0,84,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,0,6,816,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,1,0,20,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,1,1,2989,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,1,6,20691,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,2,1,25,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,2,2,194,25800,24
+Fit20,sessions,Proxy sample,own,8,0.2,2,6,981,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,0,0,84,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,0,6,816,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,1,0,20,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,1,1,2989,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,1,6,20691,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,2,1,25,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,2,2,194,25800,24
+Fit20,sessions,Proxy sample,common,8,0.2,2,6,981,25800,24
+Fit20,sessions,Proxy sample,own,4,0.3,0,0,33553,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,0,1,21155,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,0,5,250,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,0,6,40842,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,1,0,13459,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,1,1,150985,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,1,2,8125,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,1,3,8143,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,1,5,3204,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,1,6,384084,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,2,0,767,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,2,1,8469,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,2,2,3354,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,2,3,10656,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,2,5,13,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,2,6,7641,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,3,0,1,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,3,1,5523,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,3,2,33,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,3,3,23534,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,3,5,363,771600,56
+Fit20,sessions,Proxy sample,own,4,0.3,3,6,47446,771600,56
+Fit20,sessions,Proxy sample,common,4,0.3,0,0,651,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,0,1,212,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,0,6,37,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,1,0,5890,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,1,1,9301,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,1,2,4351,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,1,3,3028,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,1,6,1130,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,2,0,82,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,2,1,224,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,2,2,304,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,2,3,550,25800,24
+Fit20,sessions,Proxy sample,common,4,0.3,2,6,40,25800,24
+Fit20,sessions,Proxy sample,own,6,0.3,0,0,8421,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,0,5,14,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,0,6,43065,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,1,0,6179,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,1,1,5388,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,1,2,8125,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,1,5,3,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,1,6,26405,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,2,0,59,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,2,1,93,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,2,2,3354,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,2,3,274,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,2,5,13,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,2,6,27107,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,3,2,33,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,3,3,168,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,3,5,5,129600,40
+Fit20,sessions,Proxy sample,own,6,0.3,3,6,894,129600,40
+Fit20,sessions,Proxy sample,common,6,0.3,0,0,484,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,0,6,416,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,1,0,4544,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,1,1,3865,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,1,2,4351,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,1,6,10940,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,2,0,59,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,2,1,93,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,2,2,304,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,2,3,274,25800,24
+Fit20,sessions,Proxy sample,common,6,0.3,2,6,470,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,0,0,25,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,0,6,875,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,1,0,13,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,1,1,913,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,1,6,22774,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,2,1,10,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,2,2,67,25800,24
+Fit20,sessions,Proxy sample,own,8,0.3,2,6,1123,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,0,0,25,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,0,6,875,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,1,0,13,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,1,1,913,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,1,6,22774,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,2,1,10,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,2,2,67,25800,24
+Fit20,sessions,Proxy sample,common,8,0.3,2,6,1123,25800,24
+Running,duration,Proxy sample,own,4,0.05,0,0,469516,1736600,65
+Running,duration,Proxy sample,own,4,0.05,0,1,32556,1736600,65
+Running,duration,Proxy sample,own,4,0.05,0,2,158,1736600,65
+Running,duration,Proxy sample,own,4,0.05,0,3,169,1736600,65
+Running,duration,Proxy sample,own,4,0.05,0,6,14501,1736600,65
+Running,duration,Proxy sample,own,4,0.05,1,0,50877,1736600,65
+Running,duration,Proxy sample,own,4,0.05,1,1,743602,1736600,65
+Running,duration,Proxy sample,own,4,0.05,1,2,41366,1736600,65
+Running,duration,Proxy sample,own,4,0.05,1,3,5058,1736600,65
+Running,duration,Proxy sample,own,4,0.05,1,6,11397,1736600,65
+Running,duration,Proxy sample,own,4,0.05,2,0,1801,1736600,65
+Running,duration,Proxy sample,own,4,0.05,2,1,18026,1736600,65
+Running,duration,Proxy sample,own,4,0.05,2,2,108454,1736600,65
+Running,duration,Proxy sample,own,4,0.05,2,3,22383,1736600,65
+Running,duration,Proxy sample,own,4,0.05,2,6,2236,1736600,65
+Running,duration,Proxy sample,own,4,0.05,3,0,1287,1736600,65
+Running,duration,Proxy sample,own,4,0.05,3,1,5926,1736600,65
+Running,duration,Proxy sample,own,4,0.05,3,2,6659,1736600,65
+Running,duration,Proxy sample,own,4,0.05,3,3,191535,1736600,65
+Running,duration,Proxy sample,own,4,0.05,3,6,9093,1736600,65
+Running,duration,Proxy sample,common,4,0.05,0,0,276929,1228800,32
+Running,duration,Proxy sample,common,4,0.05,0,1,26852,1228800,32
+Running,duration,Proxy sample,common,4,0.05,0,2,73,1228800,32
+Running,duration,Proxy sample,common,4,0.05,0,3,46,1228800,32
+Running,duration,Proxy sample,common,4,0.05,1,0,45794,1228800,32
+Running,duration,Proxy sample,common,4,0.05,1,1,631607,1228800,32
+Running,duration,Proxy sample,common,4,0.05,1,2,36044,1228800,32
+Running,duration,Proxy sample,common,4,0.05,1,3,3155,1228800,32
+Running,duration,Proxy sample,common,4,0.05,2,0,990,1228800,32
+Running,duration,Proxy sample,common,4,0.05,2,1,16659,1228800,32
+Running,duration,Proxy sample,common,4,0.05,2,2,80027,1228800,32
+Running,duration,Proxy sample,common,4,0.05,2,3,18624,1228800,32
+Running,duration,Proxy sample,common,4,0.05,3,0,499,1228800,32
+Running,duration,Proxy sample,common,4,0.05,3,1,3363,1228800,32
+Running,duration,Proxy sample,common,4,0.05,3,2,5504,1228800,32
+Running,duration,Proxy sample,common,4,0.05,3,3,82634,1228800,32
+Running,duration,Proxy sample,own,6,0.05,0,0,344751,1417300,49
+Running,duration,Proxy sample,own,6,0.05,0,1,27684,1417300,49
+Running,duration,Proxy sample,own,6,0.05,0,2,107,1417300,49
+Running,duration,Proxy sample,own,6,0.05,0,3,66,1417300,49
+Running,duration,Proxy sample,own,6,0.05,0,6,13292,1417300,49
+Running,duration,Proxy sample,own,6,0.05,1,0,47758,1417300,49
+Running,duration,Proxy sample,own,6,0.05,1,1,670256,1417300,49
+Running,duration,Proxy sample,own,6,0.05,1,2,38777,1417300,49
+Running,duration,Proxy sample,own,6,0.05,1,3,3403,1417300,49
+Running,duration,Proxy sample,own,6,0.05,1,6,6506,1417300,49
+Running,duration,Proxy sample,own,6,0.05,2,0,1169,1417300,49
+Running,duration,Proxy sample,own,6,0.05,2,1,17129,1417300,49
+Running,duration,Proxy sample,own,6,0.05,2,2,91704,1417300,49
+Running,duration,Proxy sample,own,6,0.05,2,3,19778,1417300,49
+Running,duration,Proxy sample,own,6,0.05,2,6,2720,1417300,49
+Running,duration,Proxy sample,own,6,0.05,3,0,637,1417300,49
+Running,duration,Proxy sample,own,6,0.05,3,1,3830,1417300,49
+Running,duration,Proxy sample,own,6,0.05,3,2,5952,1417300,49
+Running,duration,Proxy sample,own,6,0.05,3,3,115172,1417300,49
+Running,duration,Proxy sample,own,6,0.05,3,6,6609,1417300,49
+Running,duration,Proxy sample,common,6,0.05,0,0,276825,1228800,32
+Running,duration,Proxy sample,common,6,0.05,0,1,26837,1228800,32
+Running,duration,Proxy sample,common,6,0.05,0,2,71,1228800,32
+Running,duration,Proxy sample,common,6,0.05,0,3,46,1228800,32
+Running,duration,Proxy sample,common,6,0.05,0,6,121,1228800,32
+Running,duration,Proxy sample,common,6,0.05,1,0,45738,1228800,32
+Running,duration,Proxy sample,common,6,0.05,1,1,631564,1228800,32
+Running,duration,Proxy sample,common,6,0.05,1,2,36028,1228800,32
+Running,duration,Proxy sample,common,6,0.05,1,3,3131,1228800,32
+Running,duration,Proxy sample,common,6,0.05,1,6,139,1228800,32
+Running,duration,Proxy sample,common,6,0.05,2,0,985,1228800,32
+Running,duration,Proxy sample,common,6,0.05,2,1,16657,1228800,32
+Running,duration,Proxy sample,common,6,0.05,2,2,80020,1228800,32
+Running,duration,Proxy sample,common,6,0.05,2,3,18609,1228800,32
+Running,duration,Proxy sample,common,6,0.05,2,6,29,1228800,32
+Running,duration,Proxy sample,common,6,0.05,3,0,492,1228800,32
+Running,duration,Proxy sample,common,6,0.05,3,1,3350,1228800,32
+Running,duration,Proxy sample,common,6,0.05,3,2,5504,1228800,32
+Running,duration,Proxy sample,common,6,0.05,3,3,82564,1228800,32
+Running,duration,Proxy sample,common,6,0.05,3,6,90,1228800,32
+Running,duration,Proxy sample,own,8,0.05,0,0,266295,1228800,32
+Running,duration,Proxy sample,own,8,0.05,0,1,25542,1228800,32
+Running,duration,Proxy sample,own,8,0.05,0,2,44,1228800,32
+Running,duration,Proxy sample,own,8,0.05,0,3,23,1228800,32
+Running,duration,Proxy sample,own,8,0.05,0,6,11996,1228800,32
+Running,duration,Proxy sample,own,8,0.05,1,0,42096,1228800,32
+Running,duration,Proxy sample,own,8,0.05,1,1,623561,1228800,32
+Running,duration,Proxy sample,own,8,0.05,1,2,34253,1228800,32
+Running,duration,Proxy sample,own,8,0.05,1,3,2405,1228800,32
+Running,duration,Proxy sample,own,8,0.05,1,6,14285,1228800,32
+Running,duration,Proxy sample,own,8,0.05,2,0,817,1228800,32
+Running,duration,Proxy sample,own,8,0.05,2,1,15557,1228800,32
+Running,duration,Proxy sample,own,8,0.05,2,2,79622,1228800,32
+Running,duration,Proxy sample,own,8,0.05,2,3,16938,1228800,32
+Running,duration,Proxy sample,own,8,0.05,2,6,3366,1228800,32
+Running,duration,Proxy sample,own,8,0.05,3,0,323,1228800,32
+Running,duration,Proxy sample,own,8,0.05,3,1,2531,1228800,32
+Running,duration,Proxy sample,own,8,0.05,3,2,4873,1228800,32
+Running,duration,Proxy sample,own,8,0.05,3,3,77558,1228800,32
+Running,duration,Proxy sample,own,8,0.05,3,6,6715,1228800,32
+Running,duration,Proxy sample,common,8,0.05,0,0,266295,1228800,32
+Running,duration,Proxy sample,common,8,0.05,0,1,25542,1228800,32
+Running,duration,Proxy sample,common,8,0.05,0,2,44,1228800,32
+Running,duration,Proxy sample,common,8,0.05,0,3,23,1228800,32
+Running,duration,Proxy sample,common,8,0.05,0,6,11996,1228800,32
+Running,duration,Proxy sample,common,8,0.05,1,0,42096,1228800,32
+Running,duration,Proxy sample,common,8,0.05,1,1,623561,1228800,32
+Running,duration,Proxy sample,common,8,0.05,1,2,34253,1228800,32
+Running,duration,Proxy sample,common,8,0.05,1,3,2405,1228800,32
+Running,duration,Proxy sample,common,8,0.05,1,6,14285,1228800,32
+Running,duration,Proxy sample,common,8,0.05,2,0,817,1228800,32
+Running,duration,Proxy sample,common,8,0.05,2,1,15557,1228800,32
+Running,duration,Proxy sample,common,8,0.05,2,2,79622,1228800,32
+Running,duration,Proxy sample,common,8,0.05,2,3,16938,1228800,32
+Running,duration,Proxy sample,common,8,0.05,2,6,3366,1228800,32
+Running,duration,Proxy sample,common,8,0.05,3,0,323,1228800,32
+Running,duration,Proxy sample,common,8,0.05,3,1,2531,1228800,32
+Running,duration,Proxy sample,common,8,0.05,3,2,4873,1228800,32
+Running,duration,Proxy sample,common,8,0.05,3,3,77558,1228800,32
+Running,duration,Proxy sample,common,8,0.05,3,6,6715,1228800,32
+Running,duration,Proxy sample,own,4,0.1,0,0,431317,1736600,65
+Running,duration,Proxy sample,own,4,0.1,0,1,53861,1736600,65
+Running,duration,Proxy sample,own,4,0.1,0,2,438,1736600,65
+Running,duration,Proxy sample,own,4,0.1,0,3,414,1736600,65
+Running,duration,Proxy sample,own,4,0.1,0,5,2,1736600,65
+Running,duration,Proxy sample,own,4,0.1,0,6,30868,1736600,65
+Running,duration,Proxy sample,own,4,0.1,1,0,90865,1736600,65
+Running,duration,Proxy sample,own,4,0.1,1,1,653715,1736600,65
+Running,duration,Proxy sample,own,4,0.1,1,2,69903,1736600,65
+Running,duration,Proxy sample,own,4,0.1,1,3,15298,1736600,65
+Running,duration,Proxy sample,own,4,0.1,1,6,22519,1736600,65
+Running,duration,Proxy sample,own,4,0.1,2,0,4240,1736600,65
+Running,duration,Proxy sample,own,4,0.1,2,1,28618,1736600,65
+Running,duration,Proxy sample,own,4,0.1,2,2,78207,1736600,65
+Running,duration,Proxy sample,own,4,0.1,2,3,36737,1736600,65
+Running,duration,Proxy sample,own,4,0.1,2,5,3,1736600,65
+Running,duration,Proxy sample,own,4,0.1,2,6,5095,1736600,65
+Running,duration,Proxy sample,own,4,0.1,3,0,2533,1736600,65
+Running,duration,Proxy sample,own,4,0.1,3,1,10670,1736600,65
+Running,duration,Proxy sample,own,4,0.1,3,2,10577,1736600,65
+Running,duration,Proxy sample,own,4,0.1,3,3,172039,1736600,65
+Running,duration,Proxy sample,own,4,0.1,3,6,18681,1736600,65
+Running,duration,Proxy sample,common,4,0.1,0,0,260070,1228800,32
+Running,duration,Proxy sample,common,4,0.1,0,1,43332,1228800,32
+Running,duration,Proxy sample,common,4,0.1,0,2,296,1228800,32
+Running,duration,Proxy sample,common,4,0.1,0,3,193,1228800,32
+Running,duration,Proxy sample,common,4,0.1,0,6,9,1228800,32
+Running,duration,Proxy sample,common,4,0.1,1,0,81752,1228800,32
+Running,duration,Proxy sample,common,4,0.1,1,1,561865,1228800,32
+Running,duration,Proxy sample,common,4,0.1,1,2,61720,1228800,32
+Running,duration,Proxy sample,common,4,0.1,1,3,11253,1228800,32
+Running,duration,Proxy sample,common,4,0.1,1,6,10,1228800,32
+Running,duration,Proxy sample,common,4,0.1,2,0,2727,1228800,32
+Running,duration,Proxy sample,common,4,0.1,2,1,25842,1228800,32
+Running,duration,Proxy sample,common,4,0.1,2,2,57030,1228800,32
+Running,duration,Proxy sample,common,4,0.1,2,3,30700,1228800,32
+Running,duration,Proxy sample,common,4,0.1,2,6,1,1228800,32
+Running,duration,Proxy sample,common,4,0.1,3,0,1127,1228800,32
+Running,duration,Proxy sample,common,4,0.1,3,1,6400,1228800,32
+Running,duration,Proxy sample,common,4,0.1,3,2,8511,1228800,32
+Running,duration,Proxy sample,common,4,0.1,3,3,75960,1228800,32
+Running,duration,Proxy sample,common,4,0.1,3,6,2,1228800,32
+Running,duration,Proxy sample,own,6,0.1,0,0,312832,1417300,49
+Running,duration,Proxy sample,own,6,0.1,0,1,44398,1417300,49
+Running,duration,Proxy sample,own,6,0.1,0,2,282,1417300,49
+Running,duration,Proxy sample,own,6,0.1,0,3,184,1417300,49
+Running,duration,Proxy sample,own,6,0.1,0,6,28204,1417300,49
+Running,duration,Proxy sample,own,6,0.1,1,0,84213,1417300,49
+Running,duration,Proxy sample,own,6,0.1,1,1,590251,1417300,49
+Running,duration,Proxy sample,own,6,0.1,1,2,65397,1417300,49
+Running,duration,Proxy sample,own,6,0.1,1,3,11272,1417300,49
+Running,duration,Proxy sample,own,6,0.1,1,6,15567,1417300,49
+Running,duration,Proxy sample,own,6,0.1,2,0,2940,1417300,49
+Running,duration,Proxy sample,own,6,0.1,2,1,26504,1417300,49
+Running,duration,Proxy sample,own,6,0.1,2,2,65317,1417300,49
+Running,duration,Proxy sample,own,6,0.1,2,3,32178,1417300,49
+Running,duration,Proxy sample,own,6,0.1,2,6,5561,1417300,49
+Running,duration,Proxy sample,own,6,0.1,3,0,1241,1417300,49
+Running,duration,Proxy sample,own,6,0.1,3,1,6939,1417300,49
+Running,duration,Proxy sample,own,6,0.1,3,2,9229,1417300,49
+Running,duration,Proxy sample,own,6,0.1,3,3,101031,1417300,49
+Running,duration,Proxy sample,own,6,0.1,3,6,13760,1417300,49
+Running,duration,Proxy sample,common,6,0.1,0,0,259176,1228800,32
+Running,duration,Proxy sample,common,6,0.1,0,1,43091,1228800,32
+Running,duration,Proxy sample,common,6,0.1,0,2,258,1228800,32
+Running,duration,Proxy sample,common,6,0.1,0,3,165,1228800,32
+Running,duration,Proxy sample,common,6,0.1,0,6,1210,1228800,32
+Running,duration,Proxy sample,common,6,0.1,1,0,81309,1228800,32
+Running,duration,Proxy sample,common,6,0.1,1,1,561446,1228800,32
+Running,duration,Proxy sample,common,6,0.1,1,2,61596,1228800,32
+Running,duration,Proxy sample,common,6,0.1,1,3,10916,1228800,32
+Running,duration,Proxy sample,common,6,0.1,1,6,1333,1228800,32
+Running,duration,Proxy sample,common,6,0.1,2,0,2647,1228800,32
+Running,duration,Proxy sample,common,6,0.1,2,1,25771,1228800,32
+Running,duration,Proxy sample,common,6,0.1,2,2,56983,1228800,32
+Running,duration,Proxy sample,common,6,0.1,2,3,30549,1228800,32
+Running,duration,Proxy sample,common,6,0.1,2,6,350,1228800,32
+Running,duration,Proxy sample,common,6,0.1,3,0,1075,1228800,32
+Running,duration,Proxy sample,common,6,0.1,3,1,6313,1228800,32
+Running,duration,Proxy sample,common,6,0.1,3,2,8480,1228800,32
+Running,duration,Proxy sample,common,6,0.1,3,3,75486,1228800,32
+Running,duration,Proxy sample,common,6,0.1,3,6,646,1228800,32
+Running,duration,Proxy sample,own,8,0.1,0,0,238268,1228800,32
+Running,duration,Proxy sample,own,8,0.1,0,1,39890,1228800,32
+Running,duration,Proxy sample,own,8,0.1,0,2,158,1228800,32
+Running,duration,Proxy sample,own,8,0.1,0,3,100,1228800,32
+Running,duration,Proxy sample,own,8,0.1,0,6,25484,1228800,32
+Running,duration,Proxy sample,own,8,0.1,1,0,73120,1228800,32
+Running,duration,Proxy sample,own,8,0.1,1,1,546897,1228800,32
+Running,duration,Proxy sample,own,8,0.1,1,2,57631,1228800,32
+Running,duration,Proxy sample,own,8,0.1,1,3,8720,1228800,32
+Running,duration,Proxy sample,own,8,0.1,1,6,30232,1228800,32
+Running,duration,Proxy sample,own,8,0.1,2,0,2012,1228800,32
+Running,duration,Proxy sample,own,8,0.1,2,1,23542,1228800,32
+Running,duration,Proxy sample,own,8,0.1,2,2,56101,1228800,32
+Running,duration,Proxy sample,own,8,0.1,2,3,27013,1228800,32
+Running,duration,Proxy sample,own,8,0.1,2,6,7632,1228800,32
+Running,duration,Proxy sample,own,8,0.1,3,0,595,1228800,32
+Running,duration,Proxy sample,own,8,0.1,3,1,4612,1228800,32
+Running,duration,Proxy sample,own,8,0.1,3,2,7106,1228800,32
+Running,duration,Proxy sample,own,8,0.1,3,3,65775,1228800,32
+Running,duration,Proxy sample,own,8,0.1,3,6,13912,1228800,32
+Running,duration,Proxy sample,common,8,0.1,0,0,238268,1228800,32
+Running,duration,Proxy sample,common,8,0.1,0,1,39890,1228800,32
+Running,duration,Proxy sample,common,8,0.1,0,2,158,1228800,32
+Running,duration,Proxy sample,common,8,0.1,0,3,100,1228800,32
+Running,duration,Proxy sample,common,8,0.1,0,6,25484,1228800,32
+Running,duration,Proxy sample,common,8,0.1,1,0,73120,1228800,32
+Running,duration,Proxy sample,common,8,0.1,1,1,546897,1228800,32
+Running,duration,Proxy sample,common,8,0.1,1,2,57631,1228800,32
+Running,duration,Proxy sample,common,8,0.1,1,3,8720,1228800,32
+Running,duration,Proxy sample,common,8,0.1,1,6,30232,1228800,32
+Running,duration,Proxy sample,common,8,0.1,2,0,2012,1228800,32
+Running,duration,Proxy sample,common,8,0.1,2,1,23542,1228800,32
+Running,duration,Proxy sample,common,8,0.1,2,2,56101,1228800,32
+Running,duration,Proxy sample,common,8,0.1,2,3,27013,1228800,32
+Running,duration,Proxy sample,common,8,0.1,2,6,7632,1228800,32
+Running,duration,Proxy sample,common,8,0.1,3,0,595,1228800,32
+Running,duration,Proxy sample,common,8,0.1,3,1,4612,1228800,32
+Running,duration,Proxy sample,common,8,0.1,3,2,7106,1228800,32
+Running,duration,Proxy sample,common,8,0.1,3,3,65775,1228800,32
+Running,duration,Proxy sample,common,8,0.1,3,6,13912,1228800,32
+Running,duration,Proxy sample,own,4,0.2,0,0,373472,1736600,65
+Running,duration,Proxy sample,own,4,0.2,0,1,76387,1736600,65
+Running,duration,Proxy sample,own,4,0.2,0,2,1513,1736600,65
+Running,duration,Proxy sample,own,4,0.2,0,3,1043,1736600,65
+Running,duration,Proxy sample,own,4,0.2,0,5,50,1736600,65
+Running,duration,Proxy sample,own,4,0.2,0,6,64435,1736600,65
+Running,duration,Proxy sample,own,4,0.2,1,0,145305,1736600,65
+Running,duration,Proxy sample,own,4,0.2,1,1,519035,1736600,65
+Running,duration,Proxy sample,own,4,0.2,1,2,98494,1736600,65
+Running,duration,Proxy sample,own,4,0.2,1,3,44703,1736600,65
+Running,duration,Proxy sample,own,4,0.2,1,5,36,1736600,65
+Running,duration,Proxy sample,own,4,0.2,1,6,44727,1736600,65
+Running,duration,Proxy sample,own,4,0.2,2,0,8888,1736600,65
+Running,duration,Proxy sample,own,4,0.2,2,1,36880,1736600,65
+Running,duration,Proxy sample,own,4,0.2,2,2,46090,1736600,65
+Running,duration,Proxy sample,own,4,0.2,2,3,50584,1736600,65
+Running,duration,Proxy sample,own,4,0.2,2,5,13,1736600,65
+Running,duration,Proxy sample,own,4,0.2,2,6,10445,1736600,65
+Running,duration,Proxy sample,own,4,0.2,3,0,5270,1736600,65
+Running,duration,Proxy sample,own,4,0.2,3,1,16013,1736600,65
+Running,duration,Proxy sample,own,4,0.2,3,2,13158,1736600,65
+Running,duration,Proxy sample,own,4,0.2,3,3,140962,1736600,65
+Running,duration,Proxy sample,own,4,0.2,3,5,36,1736600,65
+Running,duration,Proxy sample,own,4,0.2,3,6,39061,1736600,65
+Running,duration,Proxy sample,common,4,0.2,0,0,240386,1228800,32
+Running,duration,Proxy sample,common,4,0.2,0,1,61242,1228800,32
+Running,duration,Proxy sample,common,4,0.2,0,2,1179,1228800,32
+Running,duration,Proxy sample,common,4,0.2,0,3,694,1228800,32
+Running,duration,Proxy sample,common,4,0.2,0,6,399,1228800,32
+Running,duration,Proxy sample,common,4,0.2,1,0,132775,1228800,32
+Running,duration,Proxy sample,common,4,0.2,1,1,457628,1228800,32
+Running,duration,Proxy sample,common,4,0.2,1,2,88590,1228800,32
+Running,duration,Proxy sample,common,4,0.2,1,3,37211,1228800,32
+Running,duration,Proxy sample,common,4,0.2,1,6,396,1228800,32
+Running,duration,Proxy sample,common,4,0.2,2,0,6880,1228800,32
+Running,duration,Proxy sample,common,4,0.2,2,1,33080,1228800,32
+Running,duration,Proxy sample,common,4,0.2,2,2,33923,1228800,32
+Running,duration,Proxy sample,common,4,0.2,2,3,42316,1228800,32
+Running,duration,Proxy sample,common,4,0.2,2,6,101,1228800,32
+Running,duration,Proxy sample,common,4,0.2,3,0,3062,1228800,32
+Running,duration,Proxy sample,common,4,0.2,3,1,10307,1228800,32
+Running,duration,Proxy sample,common,4,0.2,3,2,10464,1228800,32
+Running,duration,Proxy sample,common,4,0.2,3,3,67993,1228800,32
+Running,duration,Proxy sample,common,4,0.2,3,6,174,1228800,32
+Running,duration,Proxy sample,own,6,0.2,0,0,265368,1417300,49
+Running,duration,Proxy sample,own,6,0.2,0,1,60715,1417300,49
+Running,duration,Proxy sample,own,6,0.2,0,2,969,1417300,49
+Running,duration,Proxy sample,own,6,0.2,0,3,484,1417300,49
+Running,duration,Proxy sample,own,6,0.2,0,6,58364,1417300,49
+Running,duration,Proxy sample,own,6,0.2,1,0,131831,1417300,49
+Running,duration,Proxy sample,own,6,0.2,1,1,469714,1417300,49
+Running,duration,Proxy sample,own,6,0.2,1,2,91551,1417300,49
+Running,duration,Proxy sample,own,6,0.2,1,3,34705,1417300,49
+Running,duration,Proxy sample,own,6,0.2,1,6,38899,1417300,49
+Running,duration,Proxy sample,own,6,0.2,2,0,6558,1417300,49
+Running,duration,Proxy sample,own,6,0.2,2,1,33076,1417300,49
+Running,duration,Proxy sample,own,6,0.2,2,2,37628,1417300,49
+Running,duration,Proxy sample,own,6,0.2,2,3,42783,1417300,49
+Running,duration,Proxy sample,own,6,0.2,2,6,12455,1417300,49
+Running,duration,Proxy sample,own,6,0.2,3,0,2782,1417300,49
+Running,duration,Proxy sample,own,6,0.2,3,1,10077,1417300,49
+Running,duration,Proxy sample,own,6,0.2,3,2,10906,1417300,49
+Running,duration,Proxy sample,own,6,0.2,3,3,79317,1417300,49
+Running,duration,Proxy sample,own,6,0.2,3,6,29118,1417300,49
+Running,duration,Proxy sample,common,6,0.2,0,0,233649,1228800,32
+Running,duration,Proxy sample,common,6,0.2,0,1,59533,1228800,32
+Running,duration,Proxy sample,common,6,0.2,0,2,937,1228800,32
+Running,duration,Proxy sample,common,6,0.2,0,3,466,1228800,32
+Running,duration,Proxy sample,common,6,0.2,0,6,9315,1228800,32
+Running,duration,Proxy sample,common,6,0.2,1,0,129042,1228800,32
+Running,duration,Proxy sample,common,6,0.2,1,1,454418,1228800,32
+Running,duration,Proxy sample,common,6,0.2,1,2,87739,1228800,32
+Running,duration,Proxy sample,common,6,0.2,1,3,34386,1228800,32
+Running,duration,Proxy sample,common,6,0.2,1,6,11015,1228800,32
+Running,duration,Proxy sample,common,6,0.2,2,0,6322,1228800,32
+Running,duration,Proxy sample,common,6,0.2,2,1,32489,1228800,32
+Running,duration,Proxy sample,common,6,0.2,2,2,33575,1228800,32
+Running,duration,Proxy sample,common,6,0.2,2,3,41089,1228800,32
+Running,duration,Proxy sample,common,6,0.2,2,6,2825,1228800,32
+Running,duration,Proxy sample,common,6,0.2,3,0,2605,1228800,32
+Running,duration,Proxy sample,common,6,0.2,3,1,9502,1228800,32
+Running,duration,Proxy sample,common,6,0.2,3,2,10167,1228800,32
+Running,duration,Proxy sample,common,6,0.2,3,3,64633,1228800,32
+Running,duration,Proxy sample,common,6,0.2,3,6,5093,1228800,32
+Running,duration,Proxy sample,own,8,0.2,0,0,194558,1228800,32
+Running,duration,Proxy sample,own,8,0.2,0,1,51925,1228800,32
+Running,duration,Proxy sample,own,8,0.2,0,2,509,1228800,32
+Running,duration,Proxy sample,own,8,0.2,0,3,248,1228800,32
+Running,duration,Proxy sample,own,8,0.2,0,6,56660,1228800,32
+Running,duration,Proxy sample,own,8,0.2,1,0,111162,1228800,32
+Running,duration,Proxy sample,own,8,0.2,1,1,430446,1228800,32
+Running,duration,Proxy sample,own,8,0.2,1,2,79220,1228800,32
+Running,duration,Proxy sample,own,8,0.2,1,3,27446,1228800,32
+Running,duration,Proxy sample,own,8,0.2,1,6,68326,1228800,32
+Running,duration,Proxy sample,own,8,0.2,2,0,4413,1228800,32
+Running,duration,Proxy sample,own,8,0.2,2,1,28094,1228800,32
+Running,duration,Proxy sample,own,8,0.2,2,2,31315,1228800,32
+Running,duration,Proxy sample,own,8,0.2,2,3,34471,1228800,32
+Running,duration,Proxy sample,own,8,0.2,2,6,18007,1228800,32
+Running,duration,Proxy sample,own,8,0.2,3,0,1208,1228800,32
+Running,duration,Proxy sample,own,8,0.2,3,1,6547,1228800,32
+Running,duration,Proxy sample,own,8,0.2,3,2,7628,1228800,32
+Running,duration,Proxy sample,own,8,0.2,3,3,47219,1228800,32
+Running,duration,Proxy sample,own,8,0.2,3,6,29398,1228800,32
+Running,duration,Proxy sample,common,8,0.2,0,0,194558,1228800,32
+Running,duration,Proxy sample,common,8,0.2,0,1,51925,1228800,32
+Running,duration,Proxy sample,common,8,0.2,0,2,509,1228800,32
+Running,duration,Proxy sample,common,8,0.2,0,3,248,1228800,32
+Running,duration,Proxy sample,common,8,0.2,0,6,56660,1228800,32
+Running,duration,Proxy sample,common,8,0.2,1,0,111162,1228800,32
+Running,duration,Proxy sample,common,8,0.2,1,1,430446,1228800,32
+Running,duration,Proxy sample,common,8,0.2,1,2,79220,1228800,32
+Running,duration,Proxy sample,common,8,0.2,1,3,27446,1228800,32
+Running,duration,Proxy sample,common,8,0.2,1,6,68326,1228800,32
+Running,duration,Proxy sample,common,8,0.2,2,0,4413,1228800,32
+Running,duration,Proxy sample,common,8,0.2,2,1,28094,1228800,32
+Running,duration,Proxy sample,common,8,0.2,2,2,31315,1228800,32
+Running,duration,Proxy sample,common,8,0.2,2,3,34471,1228800,32
+Running,duration,Proxy sample,common,8,0.2,2,6,18007,1228800,32
+Running,duration,Proxy sample,common,8,0.2,3,0,1208,1228800,32
+Running,duration,Proxy sample,common,8,0.2,3,1,6547,1228800,32
+Running,duration,Proxy sample,common,8,0.2,3,2,7628,1228800,32
+Running,duration,Proxy sample,common,8,0.2,3,3,47219,1228800,32
+Running,duration,Proxy sample,common,8,0.2,3,6,29398,1228800,32
+Running,duration,Proxy sample,own,4,0.3,0,0,326081,1736600,65
+Running,duration,Proxy sample,own,4,0.3,0,1,83543,1736600,65
+Running,duration,Proxy sample,own,4,0.3,0,2,3664,1736600,65
+Running,duration,Proxy sample,own,4,0.3,0,3,2555,1736600,65
+Running,duration,Proxy sample,own,4,0.3,0,5,514,1736600,65
+Running,duration,Proxy sample,own,4,0.3,0,6,100543,1736600,65
+Running,duration,Proxy sample,own,4,0.3,1,0,184075,1736600,65
+Running,duration,Proxy sample,own,4,0.3,1,1,418192,1736600,65
+Running,duration,Proxy sample,own,4,0.3,1,2,103273,1736600,65
+Running,duration,Proxy sample,own,4,0.3,1,3,77899,1736600,65
+Running,duration,Proxy sample,own,4,0.3,1,5,416,1736600,65
+Running,duration,Proxy sample,own,4,0.3,1,6,68445,1736600,65
+Running,duration,Proxy sample,own,4,0.3,2,0,13308,1736600,65
+Running,duration,Proxy sample,own,4,0.3,2,1,37505,1736600,65
+Running,duration,Proxy sample,own,4,0.3,2,2,30705,1736600,65
+Running,duration,Proxy sample,own,4,0.3,2,3,54374,1736600,65
+Running,duration,Proxy sample,own,4,0.3,2,5,98,1736600,65
+Running,duration,Proxy sample,own,4,0.3,2,6,16910,1736600,65
+Running,duration,Proxy sample,own,4,0.3,3,0,7613,1736600,65
+Running,duration,Proxy sample,own,4,0.3,3,1,18472,1736600,65
+Running,duration,Proxy sample,own,4,0.3,3,2,12427,1736600,65
+Running,duration,Proxy sample,own,4,0.3,3,3,114589,1736600,65
+Running,duration,Proxy sample,own,4,0.3,3,5,318,1736600,65
+Running,duration,Proxy sample,own,4,0.3,3,6,61081,1736600,65
+Running,duration,Proxy sample,common,4,0.3,0,0,228205,1228800,32
+Running,duration,Proxy sample,common,4,0.3,0,1,67911,1228800,32
+Running,duration,Proxy sample,common,4,0.3,0,2,3277,1228800,32
+Running,duration,Proxy sample,common,4,0.3,0,3,2113,1228800,32
+Running,duration,Proxy sample,common,4,0.3,0,5,3,1228800,32
+Running,duration,Proxy sample,common,4,0.3,0,6,2391,1228800,32
+Running,duration,Proxy sample,common,4,0.3,1,0,171597,1228800,32
+Running,duration,Proxy sample,common,4,0.3,1,1,377967,1228800,32
+Running,duration,Proxy sample,common,4,0.3,1,2,95074,1228800,32
+Running,duration,Proxy sample,common,4,0.3,1,3,69006,1228800,32
+Running,duration,Proxy sample,common,4,0.3,1,6,2956,1228800,32
+Running,duration,Proxy sample,common,4,0.3,2,0,11236,1228800,32
+Running,duration,Proxy sample,common,4,0.3,2,1,33664,1228800,32
+Running,duration,Proxy sample,common,4,0.3,2,2,23983,1228800,32
+Running,duration,Proxy sample,common,4,0.3,2,3,46668,1228800,32
+Running,duration,Proxy sample,common,4,0.3,2,6,749,1228800,32
+Running,duration,Proxy sample,common,4,0.3,3,0,5300,1228800,32
+Running,duration,Proxy sample,common,4,0.3,3,1,12683,1228800,32
+Running,duration,Proxy sample,common,4,0.3,3,2,9916,1228800,32
+Running,duration,Proxy sample,common,4,0.3,3,3,62759,1228800,32
+Running,duration,Proxy sample,common,4,0.3,3,5,2,1228800,32
+Running,duration,Proxy sample,common,4,0.3,3,6,1340,1228800,32
+Running,duration,Proxy sample,own,6,0.3,0,0,225728,1417300,49
+Running,duration,Proxy sample,own,6,0.3,0,1,64170,1417300,49
+Running,duration,Proxy sample,own,6,0.3,0,2,2506,1417300,49
+Running,duration,Proxy sample,own,6,0.3,0,3,1258,1417300,49
+Running,duration,Proxy sample,own,6,0.3,0,5,34,1417300,49
+Running,duration,Proxy sample,own,6,0.3,0,6,92204,1417300,49
+Running,duration,Proxy sample,own,6,0.3,1,0,162716,1417300,49
+Running,duration,Proxy sample,own,6,0.3,1,1,375439,1417300,49
+Running,duration,Proxy sample,own,6,0.3,1,2,95316,1417300,49
+Running,duration,Proxy sample,own,6,0.3,1,3,61163,1417300,49
+Running,duration,Proxy sample,own,6,0.3,1,5,8,1417300,49
+Running,duration,Proxy sample,own,6,0.3,1,6,72058,1417300,49
+Running,duration,Proxy sample,own,6,0.3,2,0,9648,1417300,49
+Running,duration,Proxy sample,own,6,0.3,2,1,32278,1417300,49
+Running,duration,Proxy sample,own,6,0.3,2,2,24910,1417300,49
+Running,duration,Proxy sample,own,6,0.3,2,3,44130,1417300,49
+Running,duration,Proxy sample,own,6,0.3,2,5,6,1417300,49
+Running,duration,Proxy sample,own,6,0.3,2,6,21528,1417300,49
+Running,duration,Proxy sample,own,6,0.3,3,0,3913,1417300,49
+Running,duration,Proxy sample,own,6,0.3,3,1,11015,1417300,49
+Running,duration,Proxy sample,own,6,0.3,3,2,9692,1417300,49
+Running,duration,Proxy sample,own,6,0.3,3,3,61602,1417300,49
+Running,duration,Proxy sample,own,6,0.3,3,5,24,1417300,49
+Running,duration,Proxy sample,own,6,0.3,3,6,45954,1417300,49
+Running,duration,Proxy sample,common,6,0.3,0,0,209325,1228800,32
+Running,duration,Proxy sample,common,6,0.3,0,1,63368,1228800,32
+Running,duration,Proxy sample,common,6,0.3,0,2,2494,1228800,32
+Running,duration,Proxy sample,common,6,0.3,0,3,1237,1228800,32
+Running,duration,Proxy sample,common,6,0.3,0,5,3,1228800,32
+Running,duration,Proxy sample,common,6,0.3,0,6,27473,1228800,32
+Running,duration,Proxy sample,common,6,0.3,1,0,160965,1228800,32
+Running,duration,Proxy sample,common,6,0.3,1,1,368570,1228800,32
+Running,duration,Proxy sample,common,6,0.3,1,2,92794,1228800,32
+Running,duration,Proxy sample,common,6,0.3,1,3,60948,1228800,32
+Running,duration,Proxy sample,common,6,0.3,1,6,33323,1228800,32
+Running,duration,Proxy sample,common,6,0.3,2,0,9483,1228800,32
+Running,duration,Proxy sample,common,6,0.3,2,1,31828,1228800,32
+Running,duration,Proxy sample,common,6,0.3,2,2,23161,1228800,32
+Running,duration,Proxy sample,common,6,0.3,2,3,43054,1228800,32
+Running,duration,Proxy sample,common,6,0.3,2,6,8774,1228800,32
+Running,duration,Proxy sample,common,6,0.3,3,0,3810,1228800,32
+Running,duration,Proxy sample,common,6,0.3,3,1,10554,1228800,32
+Running,duration,Proxy sample,common,6,0.3,3,2,9205,1228800,32
+Running,duration,Proxy sample,common,6,0.3,3,3,54167,1228800,32
+Running,duration,Proxy sample,common,6,0.3,3,5,2,1228800,32
+Running,duration,Proxy sample,common,6,0.3,3,6,14262,1228800,32
+Running,duration,Proxy sample,own,8,0.3,0,0,157747,1228800,32
+Running,duration,Proxy sample,own,8,0.3,0,1,51588,1228800,32
+Running,duration,Proxy sample,own,8,0.3,0,2,1485,1228800,32
+Running,duration,Proxy sample,own,8,0.3,0,3,616,1228800,32
+Running,duration,Proxy sample,own,8,0.3,0,5,3,1228800,32
+Running,duration,Proxy sample,own,8,0.3,0,6,92461,1228800,32
+Running,duration,Proxy sample,own,8,0.3,1,0,132375,1228800,32
+Running,duration,Proxy sample,own,8,0.3,1,1,337813,1228800,32
+Running,duration,Proxy sample,own,8,0.3,1,2,80884,1228800,32
+Running,duration,Proxy sample,own,8,0.3,1,3,47577,1228800,32
+Running,duration,Proxy sample,own,8,0.3,1,6,117951,1228800,32
+Running,duration,Proxy sample,own,8,0.3,2,0,6018,1228800,32
+Running,duration,Proxy sample,own,8,0.3,2,1,26191,1228800,32
+Running,duration,Proxy sample,own,8,0.3,2,2,19851,1228800,32
+Running,duration,Proxy sample,own,8,0.3,2,3,33329,1228800,32
+Running,duration,Proxy sample,own,8,0.3,2,6,30911,1228800,32
+Running,duration,Proxy sample,own,8,0.3,3,0,1569,1228800,32
+Running,duration,Proxy sample,own,8,0.3,3,1,6592,1228800,32
+Running,duration,Proxy sample,own,8,0.3,3,2,6033,1228800,32
+Running,duration,Proxy sample,own,8,0.3,3,3,33508,1228800,32
+Running,duration,Proxy sample,own,8,0.3,3,5,2,1228800,32
+Running,duration,Proxy sample,own,8,0.3,3,6,44296,1228800,32
+Running,duration,Proxy sample,common,8,0.3,0,0,157747,1228800,32
+Running,duration,Proxy sample,common,8,0.3,0,1,51588,1228800,32
+Running,duration,Proxy sample,common,8,0.3,0,2,1485,1228800,32
+Running,duration,Proxy sample,common,8,0.3,0,3,616,1228800,32
+Running,duration,Proxy sample,common,8,0.3,0,5,3,1228800,32
+Running,duration,Proxy sample,common,8,0.3,0,6,92461,1228800,32
+Running,duration,Proxy sample,common,8,0.3,1,0,132375,1228800,32
+Running,duration,Proxy sample,common,8,0.3,1,1,337813,1228800,32
+Running,duration,Proxy sample,common,8,0.3,1,2,80884,1228800,32
+Running,duration,Proxy sample,common,8,0.3,1,3,47577,1228800,32
+Running,duration,Proxy sample,common,8,0.3,1,6,117951,1228800,32
+Running,duration,Proxy sample,common,8,0.3,2,0,6018,1228800,32
+Running,duration,Proxy sample,common,8,0.3,2,1,26191,1228800,32
+Running,duration,Proxy sample,common,8,0.3,2,2,19851,1228800,32
+Running,duration,Proxy sample,common,8,0.3,2,3,33329,1228800,32
+Running,duration,Proxy sample,common,8,0.3,2,6,30911,1228800,32
+Running,duration,Proxy sample,common,8,0.3,3,0,1569,1228800,32
+Running,duration,Proxy sample,common,8,0.3,3,1,6592,1228800,32
+Running,duration,Proxy sample,common,8,0.3,3,2,6033,1228800,32
+Running,duration,Proxy sample,common,8,0.3,3,3,33508,1228800,32
+Running,duration,Proxy sample,common,8,0.3,3,5,2,1228800,32
+Running,duration,Proxy sample,common,8,0.3,3,6,44296,1228800,32
+Running,distance,Proxy sample,own,4,0.05,0,0,459336,1736600,65
+Running,distance,Proxy sample,own,4,0.05,0,1,33253,1736600,65
+Running,distance,Proxy sample,own,4,0.05,0,2,74,1736600,65
+Running,distance,Proxy sample,own,4,0.05,0,3,95,1736600,65
+Running,distance,Proxy sample,own,4,0.05,0,6,14342,1736600,65
+Running,distance,Proxy sample,own,4,0.05,1,0,50900,1736600,65
+Running,distance,Proxy sample,own,4,0.05,1,1,761032,1736600,65
+Running,distance,Proxy sample,own,4,0.05,1,2,42667,1736600,65
+Running,distance,Proxy sample,own,4,0.05,1,3,5289,1736600,65
+Running,distance,Proxy sample,own,4,0.05,1,6,11912,1736600,65
+Running,distance,Proxy sample,own,4,0.05,2,0,1766,1736600,65
+Running,distance,Proxy sample,own,4,0.05,2,1,18468,1736600,65
+Running,distance,Proxy sample,own,4,0.05,2,2,106225,1736600,65
+Running,distance,Proxy sample,own,4,0.05,2,3,22254,1736600,65
+Running,distance,Proxy sample,own,4,0.05,2,6,1887,1736600,65
+Running,distance,Proxy sample,own,4,0.05,3,0,938,1736600,65
+Running,distance,Proxy sample,own,4,0.05,3,1,5782,1736600,65
+Running,distance,Proxy sample,own,4,0.05,3,2,6619,1736600,65
+Running,distance,Proxy sample,own,4,0.05,3,3,184675,1736600,65
+Running,distance,Proxy sample,own,4,0.05,3,6,9086,1736600,65
+Running,distance,Proxy sample,common,4,0.05,0,0,271729,1228800,32
+Running,distance,Proxy sample,common,4,0.05,0,1,26888,1228800,32
+Running,distance,Proxy sample,common,4,0.05,0,2,51,1228800,32
+Running,distance,Proxy sample,common,4,0.05,0,3,32,1228800,32
+Running,distance,Proxy sample,common,4,0.05,1,0,45647,1228800,32
+Running,distance,Proxy sample,common,4,0.05,1,1,642808,1228800,32
+Running,distance,Proxy sample,common,4,0.05,1,2,37356,1228800,32
+Running,distance,Proxy sample,common,4,0.05,1,3,3189,1228800,32
+Running,distance,Proxy sample,common,4,0.05,2,0,927,1228800,32
+Running,distance,Proxy sample,common,4,0.05,2,1,17171,1228800,32
+Running,distance,Proxy sample,common,4,0.05,2,2,79915,1228800,32
+Running,distance,Proxy sample,common,4,0.05,2,3,18387,1228800,32
+Running,distance,Proxy sample,common,4,0.05,3,0,280,1228800,32
+Running,distance,Proxy sample,common,4,0.05,3,1,3178,1228800,32
+Running,distance,Proxy sample,common,4,0.05,3,2,5386,1228800,32
+Running,distance,Proxy sample,common,4,0.05,3,3,75856,1228800,32
+Running,distance,Proxy sample,own,6,0.05,0,0,338409,1417300,49
+Running,distance,Proxy sample,own,6,0.05,0,1,27778,1417300,49
+Running,distance,Proxy sample,own,6,0.05,0,2,50,1417300,49
+Running,distance,Proxy sample,own,6,0.05,0,3,32,1417300,49
+Running,distance,Proxy sample,own,6,0.05,0,6,13231,1417300,49
+Running,distance,Proxy sample,own,6,0.05,1,0,47748,1417300,49
+Running,distance,Proxy sample,own,6,0.05,1,1,681222,1417300,49
+Running,distance,Proxy sample,own,6,0.05,1,2,40302,1417300,49
+Running,distance,Proxy sample,own,6,0.05,1,3,3448,1417300,49
+Running,distance,Proxy sample,own,6,0.05,1,6,6180,1417300,49
+Running,distance,Proxy sample,own,6,0.05,2,0,1164,1417300,49
+Running,distance,Proxy sample,own,6,0.05,2,1,17640,1417300,49
+Running,distance,Proxy sample,own,6,0.05,2,2,92920,1417300,49
+Running,distance,Proxy sample,own,6,0.05,2,3,19673,1417300,49
+Running,distance,Proxy sample,own,6,0.05,2,6,3103,1417300,49
+Running,distance,Proxy sample,own,6,0.05,3,0,372,1417300,49
+Running,distance,Proxy sample,own,6,0.05,3,1,3599,1417300,49
+Running,distance,Proxy sample,own,6,0.05,3,2,5891,1417300,49
+Running,distance,Proxy sample,own,6,0.05,3,3,107925,1417300,49
+Running,distance,Proxy sample,own,6,0.05,3,6,6613,1417300,49
+Running,distance,Proxy sample,common,6,0.05,0,0,271633,1228800,32
+Running,distance,Proxy sample,common,6,0.05,0,1,26867,1228800,32
+Running,distance,Proxy sample,common,6,0.05,0,2,50,1228800,32
+Running,distance,Proxy sample,common,6,0.05,0,3,32,1228800,32
+Running,distance,Proxy sample,common,6,0.05,0,6,118,1228800,32
+Running,distance,Proxy sample,common,6,0.05,1,0,45595,1228800,32
+Running,distance,Proxy sample,common,6,0.05,1,1,642759,1228800,32
+Running,distance,Proxy sample,common,6,0.05,1,2,37338,1228800,32
+Running,distance,Proxy sample,common,6,0.05,1,3,3161,1228800,32
+Running,distance,Proxy sample,common,6,0.05,1,6,147,1228800,32
+Running,distance,Proxy sample,common,6,0.05,2,0,923,1228800,32
+Running,distance,Proxy sample,common,6,0.05,2,1,17169,1228800,32
+Running,distance,Proxy sample,common,6,0.05,2,2,79913,1228800,32
+Running,distance,Proxy sample,common,6,0.05,2,3,18370,1228800,32
+Running,distance,Proxy sample,common,6,0.05,2,6,25,1228800,32
+Running,distance,Proxy sample,common,6,0.05,3,0,274,1228800,32
+Running,distance,Proxy sample,common,6,0.05,3,1,3161,1228800,32
+Running,distance,Proxy sample,common,6,0.05,3,2,5386,1228800,32
+Running,distance,Proxy sample,common,6,0.05,3,3,75790,1228800,32
+Running,distance,Proxy sample,common,6,0.05,3,6,89,1228800,32
+Running,distance,Proxy sample,own,8,0.05,0,0,261351,1228800,32
+Running,distance,Proxy sample,own,8,0.05,0,1,25353,1228800,32
+Running,distance,Proxy sample,own,8,0.05,0,2,22,1228800,32
+Running,distance,Proxy sample,own,8,0.05,0,3,5,1228800,32
+Running,distance,Proxy sample,own,8,0.05,0,6,11969,1228800,32
+Running,distance,Proxy sample,own,8,0.05,1,0,41878,1228800,32
+Running,distance,Proxy sample,own,8,0.05,1,1,634729,1228800,32
+Running,distance,Proxy sample,own,8,0.05,1,2,35735,1228800,32
+Running,distance,Proxy sample,own,8,0.05,1,3,2528,1228800,32
+Running,distance,Proxy sample,own,8,0.05,1,6,14130,1228800,32
+Running,distance,Proxy sample,own,8,0.05,2,0,731,1228800,32
+Running,distance,Proxy sample,own,8,0.05,2,1,15929,1228800,32
+Running,distance,Proxy sample,own,8,0.05,2,2,79500,1228800,32
+Running,distance,Proxy sample,own,8,0.05,2,3,16520,1228800,32
+Running,distance,Proxy sample,own,8,0.05,2,6,3720,1228800,32
+Running,distance,Proxy sample,own,8,0.05,3,0,156,1228800,32
+Running,distance,Proxy sample,own,8,0.05,3,1,2324,1228800,32
+Running,distance,Proxy sample,own,8,0.05,3,2,4688,1228800,32
+Running,distance,Proxy sample,own,8,0.05,3,3,70989,1228800,32
+Running,distance,Proxy sample,own,8,0.05,3,6,6543,1228800,32
+Running,distance,Proxy sample,common,8,0.05,0,0,261351,1228800,32
+Running,distance,Proxy sample,common,8,0.05,0,1,25353,1228800,32
+Running,distance,Proxy sample,common,8,0.05,0,2,22,1228800,32
+Running,distance,Proxy sample,common,8,0.05,0,3,5,1228800,32
+Running,distance,Proxy sample,common,8,0.05,0,6,11969,1228800,32
+Running,distance,Proxy sample,common,8,0.05,1,0,41878,1228800,32
+Running,distance,Proxy sample,common,8,0.05,1,1,634729,1228800,32
+Running,distance,Proxy sample,common,8,0.05,1,2,35735,1228800,32
+Running,distance,Proxy sample,common,8,0.05,1,3,2528,1228800,32
+Running,distance,Proxy sample,common,8,0.05,1,6,14130,1228800,32
+Running,distance,Proxy sample,common,8,0.05,2,0,731,1228800,32
+Running,distance,Proxy sample,common,8,0.05,2,1,15929,1228800,32
+Running,distance,Proxy sample,common,8,0.05,2,2,79500,1228800,32
+Running,distance,Proxy sample,common,8,0.05,2,3,16520,1228800,32
+Running,distance,Proxy sample,common,8,0.05,2,6,3720,1228800,32
+Running,distance,Proxy sample,common,8,0.05,3,0,156,1228800,32
+Running,distance,Proxy sample,common,8,0.05,3,1,2324,1228800,32
+Running,distance,Proxy sample,common,8,0.05,3,2,4688,1228800,32
+Running,distance,Proxy sample,common,8,0.05,3,3,70989,1228800,32
+Running,distance,Proxy sample,common,8,0.05,3,6,6543,1228800,32
+Running,distance,Proxy sample,own,4,0.1,0,0,421820,1736600,65
+Running,distance,Proxy sample,own,4,0.1,0,1,54597,1736600,65
+Running,distance,Proxy sample,own,4,0.1,0,2,347,1736600,65
+Running,distance,Proxy sample,own,4,0.1,0,3,226,1736600,65
+Running,distance,Proxy sample,own,4,0.1,0,5,2,1736600,65
+Running,distance,Proxy sample,own,4,0.1,0,6,30108,1736600,65
+Running,distance,Proxy sample,own,4,0.1,1,0,91206,1736600,65
+Running,distance,Proxy sample,own,4,0.1,1,1,669647,1736600,65
+Running,distance,Proxy sample,own,4,0.1,1,2,71285,1736600,65
+Running,distance,Proxy sample,own,4,0.1,1,3,15580,1736600,65
+Running,distance,Proxy sample,own,4,0.1,1,6,24082,1736600,65
+Running,distance,Proxy sample,own,4,0.1,2,0,3963,1736600,65
+Running,distance,Proxy sample,own,4,0.1,2,1,29129,1736600,65
+Running,distance,Proxy sample,own,4,0.1,2,2,76620,1736600,65
+Running,distance,Proxy sample,own,4,0.1,2,3,36640,1736600,65
+Running,distance,Proxy sample,own,4,0.1,2,5,3,1736600,65
+Running,distance,Proxy sample,own,4,0.1,2,6,4245,1736600,65
+Running,distance,Proxy sample,own,4,0.1,3,0,1988,1736600,65
+Running,distance,Proxy sample,own,4,0.1,3,1,10336,1736600,65
+Running,distance,Proxy sample,own,4,0.1,3,2,10430,1736600,65
+Running,distance,Proxy sample,own,4,0.1,3,3,165618,1736600,65
+Running,distance,Proxy sample,own,4,0.1,3,6,18728,1736600,65
+Running,distance,Proxy sample,common,4,0.1,0,0,255158,1228800,32
+Running,distance,Proxy sample,common,4,0.1,0,1,43146,1228800,32
+Running,distance,Proxy sample,common,4,0.1,0,2,264,1228800,32
+Running,distance,Proxy sample,common,4,0.1,0,3,123,1228800,32
+Running,distance,Proxy sample,common,4,0.1,0,6,9,1228800,32
+Running,distance,Proxy sample,common,4,0.1,1,0,81766,1228800,32
+Running,distance,Proxy sample,common,4,0.1,1,1,572742,1228800,32
+Running,distance,Proxy sample,common,4,0.1,1,2,63191,1228800,32
+Running,distance,Proxy sample,common,4,0.1,1,3,11291,1228800,32
+Running,distance,Proxy sample,common,4,0.1,1,6,10,1228800,32
+Running,distance,Proxy sample,common,4,0.1,2,0,2522,1228800,32
+Running,distance,Proxy sample,common,4,0.1,2,1,26526,1228800,32
+Running,distance,Proxy sample,common,4,0.1,2,2,56902,1228800,32
+Running,distance,Proxy sample,common,4,0.1,2,3,30449,1228800,32
+Running,distance,Proxy sample,common,4,0.1,2,6,1,1228800,32
+Running,distance,Proxy sample,common,4,0.1,3,0,777,1228800,32
+Running,distance,Proxy sample,common,4,0.1,3,1,5941,1228800,32
+Running,distance,Proxy sample,common,4,0.1,3,2,8241,1228800,32
+Running,distance,Proxy sample,common,4,0.1,3,3,69739,1228800,32
+Running,distance,Proxy sample,common,4,0.1,3,6,2,1228800,32
+Running,distance,Proxy sample,own,6,0.1,0,0,306965,1417300,49
+Running,distance,Proxy sample,own,6,0.1,0,1,44262,1417300,49
+Running,distance,Proxy sample,own,6,0.1,0,2,233,1417300,49
+Running,distance,Proxy sample,own,6,0.1,0,3,94,1417300,49
+Running,distance,Proxy sample,own,6,0.1,0,6,27946,1417300,49
+Running,distance,Proxy sample,own,6,0.1,1,0,84401,1417300,49
+Running,distance,Proxy sample,own,6,0.1,1,1,601065,1417300,49
+Running,distance,Proxy sample,own,6,0.1,1,2,67211,1417300,49
+Running,distance,Proxy sample,own,6,0.1,1,3,11218,1417300,49
+Running,distance,Proxy sample,own,6,0.1,1,6,15005,1417300,49
+Running,distance,Proxy sample,own,6,0.1,2,0,2697,1417300,49
+Running,distance,Proxy sample,own,6,0.1,2,1,27243,1417300,49
+Running,distance,Proxy sample,own,6,0.1,2,2,66135,1417300,49
+Running,distance,Proxy sample,own,6,0.1,2,3,32096,1417300,49
+Running,distance,Proxy sample,own,6,0.1,2,6,6329,1417300,49
+Running,distance,Proxy sample,own,6,0.1,3,0,866,1417300,49
+Running,distance,Proxy sample,own,6,0.1,3,1,6429,1417300,49
+Running,distance,Proxy sample,own,6,0.1,3,2,9016,1417300,49
+Running,distance,Proxy sample,own,6,0.1,3,3,94277,1417300,49
+Running,distance,Proxy sample,own,6,0.1,3,6,13812,1417300,49
+Running,distance,Proxy sample,common,6,0.1,0,0,254274,1228800,32
+Running,distance,Proxy sample,common,6,0.1,0,1,42888,1228800,32
+Running,distance,Proxy sample,common,6,0.1,0,2,233,1228800,32
+Running,distance,Proxy sample,common,6,0.1,0,3,94,1228800,32
+Running,distance,Proxy sample,common,6,0.1,0,6,1211,1228800,32
+Running,distance,Proxy sample,common,6,0.1,1,0,81321,1228800,32
+Running,distance,Proxy sample,common,6,0.1,1,1,572323,1228800,32
+Running,distance,Proxy sample,common,6,0.1,1,2,63083,1228800,32
+Running,distance,Proxy sample,common,6,0.1,1,3,10949,1228800,32
+Running,distance,Proxy sample,common,6,0.1,1,6,1324,1228800,32
+Running,distance,Proxy sample,common,6,0.1,2,0,2434,1228800,32
+Running,distance,Proxy sample,common,6,0.1,2,1,26456,1228800,32
+Running,distance,Proxy sample,common,6,0.1,2,2,56847,1228800,32
+Running,distance,Proxy sample,common,6,0.1,2,3,30290,1228800,32
+Running,distance,Proxy sample,common,6,0.1,2,6,373,1228800,32
+Running,distance,Proxy sample,common,6,0.1,3,0,734,1228800,32
+Running,distance,Proxy sample,common,6,0.1,3,1,5846,1228800,32
+Running,distance,Proxy sample,common,6,0.1,3,2,8215,1228800,32
+Running,distance,Proxy sample,common,6,0.1,3,3,69274,1228800,32
+Running,distance,Proxy sample,common,6,0.1,3,6,631,1228800,32
+Running,distance,Proxy sample,own,8,0.1,0,0,233857,1228800,32
+Running,distance,Proxy sample,own,8,0.1,0,1,39519,1228800,32
+Running,distance,Proxy sample,own,8,0.1,0,2,85,1228800,32
+Running,distance,Proxy sample,own,8,0.1,0,3,35,1228800,32
+Running,distance,Proxy sample,own,8,0.1,0,6,25204,1228800,32
+Running,distance,Proxy sample,own,8,0.1,1,0,72961,1228800,32
+Running,distance,Proxy sample,own,8,0.1,1,1,557343,1228800,32
+Running,distance,Proxy sample,own,8,0.1,1,2,59274,1228800,32
+Running,distance,Proxy sample,own,8,0.1,1,3,8899,1228800,32
+Running,distance,Proxy sample,own,8,0.1,1,6,30523,1228800,32
+Running,distance,Proxy sample,own,8,0.1,2,0,1757,1228800,32
+Running,distance,Proxy sample,own,8,0.1,2,1,24065,1228800,32
+Running,distance,Proxy sample,own,8,0.1,2,2,55917,1228800,32
+Running,distance,Proxy sample,own,8,0.1,2,3,26653,1228800,32
+Running,distance,Proxy sample,own,8,0.1,2,6,8008,1228800,32
+Running,distance,Proxy sample,own,8,0.1,3,0,374,1228800,32
+Running,distance,Proxy sample,own,8,0.1,3,1,4132,1228800,32
+Running,distance,Proxy sample,own,8,0.1,3,2,6794,1228800,32
+Running,distance,Proxy sample,own,8,0.1,3,3,59875,1228800,32
+Running,distance,Proxy sample,own,8,0.1,3,6,13525,1228800,32
+Running,distance,Proxy sample,common,8,0.1,0,0,233857,1228800,32
+Running,distance,Proxy sample,common,8,0.1,0,1,39519,1228800,32
+Running,distance,Proxy sample,common,8,0.1,0,2,85,1228800,32
+Running,distance,Proxy sample,common,8,0.1,0,3,35,1228800,32
+Running,distance,Proxy sample,common,8,0.1,0,6,25204,1228800,32
+Running,distance,Proxy sample,common,8,0.1,1,0,72961,1228800,32
+Running,distance,Proxy sample,common,8,0.1,1,1,557343,1228800,32
+Running,distance,Proxy sample,common,8,0.1,1,2,59274,1228800,32
+Running,distance,Proxy sample,common,8,0.1,1,3,8899,1228800,32
+Running,distance,Proxy sample,common,8,0.1,1,6,30523,1228800,32
+Running,distance,Proxy sample,common,8,0.1,2,0,1757,1228800,32
+Running,distance,Proxy sample,common,8,0.1,2,1,24065,1228800,32
+Running,distance,Proxy sample,common,8,0.1,2,2,55917,1228800,32
+Running,distance,Proxy sample,common,8,0.1,2,3,26653,1228800,32
+Running,distance,Proxy sample,common,8,0.1,2,6,8008,1228800,32
+Running,distance,Proxy sample,common,8,0.1,3,0,374,1228800,32
+Running,distance,Proxy sample,common,8,0.1,3,1,4132,1228800,32
+Running,distance,Proxy sample,common,8,0.1,3,2,6794,1228800,32
+Running,distance,Proxy sample,common,8,0.1,3,3,59875,1228800,32
+Running,distance,Proxy sample,common,8,0.1,3,6,13525,1228800,32
+Running,distance,Proxy sample,own,4,0.2,0,0,363735,1736600,65
+Running,distance,Proxy sample,own,4,0.2,0,1,78327,1736600,65
+Running,distance,Proxy sample,own,4,0.2,0,2,1406,1736600,65
+Running,distance,Proxy sample,own,4,0.2,0,3,728,1736600,65
+Running,distance,Proxy sample,own,4,0.2,0,5,51,1736600,65
+Running,distance,Proxy sample,own,4,0.2,0,6,62853,1736600,65
+Running,distance,Proxy sample,own,4,0.2,1,0,146673,1736600,65
+Running,distance,Proxy sample,own,4,0.2,1,1,531171,1736600,65
+Running,distance,Proxy sample,own,4,0.2,1,2,100339,1736600,65
+Running,distance,Proxy sample,own,4,0.2,1,3,45837,1736600,65
+Running,distance,Proxy sample,own,4,0.2,1,5,33,1736600,65
+Running,distance,Proxy sample,own,4,0.2,1,6,47747,1736600,65
+Running,distance,Proxy sample,own,4,0.2,2,0,8609,1736600,65
+Running,distance,Proxy sample,own,4,0.2,2,1,37526,1736600,65
+Running,distance,Proxy sample,own,4,0.2,2,2,45245,1736600,65
+Running,distance,Proxy sample,own,4,0.2,2,3,50359,1736600,65
+Running,distance,Proxy sample,own,4,0.2,2,5,15,1736600,65
+Running,distance,Proxy sample,own,4,0.2,2,6,8846,1736600,65
+Running,distance,Proxy sample,own,4,0.2,3,0,4226,1736600,65
+Running,distance,Proxy sample,own,4,0.2,3,1,15543,1736600,65
+Running,distance,Proxy sample,own,4,0.2,3,2,12971,1736600,65
+Running,distance,Proxy sample,own,4,0.2,3,3,135102,1736600,65
+Running,distance,Proxy sample,own,4,0.2,3,5,36,1736600,65
+Running,distance,Proxy sample,own,4,0.2,3,6,39222,1736600,65
+Running,distance,Proxy sample,common,4,0.2,0,0,235260,1228800,32
+Running,distance,Proxy sample,common,4,0.2,0,1,61383,1228800,32
+Running,distance,Proxy sample,common,4,0.2,0,2,1156,1228800,32
+Running,distance,Proxy sample,common,4,0.2,0,3,527,1228800,32
+Running,distance,Proxy sample,common,4,0.2,0,6,374,1228800,32
+Running,distance,Proxy sample,common,4,0.2,1,0,133760,1228800,32
+Running,distance,Proxy sample,common,4,0.2,1,1,466423,1228800,32
+Running,distance,Proxy sample,common,4,0.2,1,2,90403,1228800,32
+Running,distance,Proxy sample,common,4,0.2,1,3,37985,1228800,32
+Running,distance,Proxy sample,common,4,0.2,1,6,429,1228800,32
+Running,distance,Proxy sample,common,4,0.2,2,0,6535,1228800,32
+Running,distance,Proxy sample,common,4,0.2,2,1,33715,1228800,32
+Running,distance,Proxy sample,common,4,0.2,2,2,34014,1228800,32
+Running,distance,Proxy sample,common,4,0.2,2,3,42045,1228800,32
+Running,distance,Proxy sample,common,4,0.2,2,6,91,1228800,32
+Running,distance,Proxy sample,common,4,0.2,3,0,2352,1228800,32
+Running,distance,Proxy sample,common,4,0.2,3,1,9594,1228800,32
+Running,distance,Proxy sample,common,4,0.2,3,2,10161,1228800,32
+Running,distance,Proxy sample,common,4,0.2,3,3,62417,1228800,32
+Running,distance,Proxy sample,common,4,0.2,3,6,176,1228800,32
+Running,distance,Proxy sample,own,6,0.2,0,0,259711,1417300,49
+Running,distance,Proxy sample,own,6,0.2,0,1,60794,1417300,49
+Running,distance,Proxy sample,own,6,0.2,0,2,892,1417300,49
+Running,distance,Proxy sample,own,6,0.2,0,3,290,1417300,49
+Running,distance,Proxy sample,own,6,0.2,0,6,57813,1417300,49
+Running,distance,Proxy sample,own,6,0.2,1,0,132919,1417300,49
+Running,distance,Proxy sample,own,6,0.2,1,1,478569,1417300,49
+Running,distance,Proxy sample,own,6,0.2,1,2,93667,1417300,49
+Running,distance,Proxy sample,own,6,0.2,1,3,35398,1417300,49
+Running,distance,Proxy sample,own,6,0.2,1,6,38347,1417300,49
+Running,distance,Proxy sample,own,6,0.2,2,0,6246,1417300,49
+Running,distance,Proxy sample,own,6,0.2,2,1,33674,1417300,49
+Running,distance,Proxy sample,own,6,0.2,2,2,38207,1417300,49
+Running,distance,Proxy sample,own,6,0.2,2,3,42473,1417300,49
+Running,distance,Proxy sample,own,6,0.2,2,6,13900,1417300,49
+Running,distance,Proxy sample,own,6,0.2,3,0,2076,1417300,49
+Running,distance,Proxy sample,own,6,0.2,3,1,9367,1417300,49
+Running,distance,Proxy sample,own,6,0.2,3,2,10647,1417300,49
+Running,distance,Proxy sample,own,6,0.2,3,3,73534,1417300,49
+Running,distance,Proxy sample,own,6,0.2,3,6,28776,1417300,49
+Running,distance,Proxy sample,common,6,0.2,0,0,228733,1228800,32
+Running,distance,Proxy sample,common,6,0.2,0,1,59560,1228800,32
+Running,distance,Proxy sample,common,6,0.2,0,2,892,1228800,32
+Running,distance,Proxy sample,common,6,0.2,0,3,290,1228800,32
+Running,distance,Proxy sample,common,6,0.2,0,6,9225,1228800,32
+Running,distance,Proxy sample,common,6,0.2,1,0,129946,1228800,32
+Running,distance,Proxy sample,common,6,0.2,1,1,463251,1228800,32
+Running,distance,Proxy sample,common,6,0.2,1,2,89533,1228800,32
+Running,distance,Proxy sample,common,6,0.2,1,3,35095,1228800,32
+Running,distance,Proxy sample,common,6,0.2,1,6,11175,1228800,32
+Running,distance,Proxy sample,common,6,0.2,2,0,5970,1228800,32
+Running,distance,Proxy sample,common,6,0.2,2,1,33067,1228800,32
+Running,distance,Proxy sample,common,6,0.2,2,2,33665,1228800,32
+Running,distance,Proxy sample,common,6,0.2,2,3,40730,1228800,32
+Running,distance,Proxy sample,common,6,0.2,2,6,2968,1228800,32
+Running,distance,Proxy sample,common,6,0.2,3,0,1951,1228800,32
+Running,distance,Proxy sample,common,6,0.2,3,1,8831,1228800,32
+Running,distance,Proxy sample,common,6,0.2,3,2,9850,1228800,32
+Running,distance,Proxy sample,common,6,0.2,3,3,59188,1228800,32
+Running,distance,Proxy sample,common,6,0.2,3,6,4880,1228800,32
+Running,distance,Proxy sample,own,8,0.2,0,0,190607,1228800,32
+Running,distance,Proxy sample,own,8,0.2,0,1,51533,1228800,32
+Running,distance,Proxy sample,own,8,0.2,0,2,431,1228800,32
+Running,distance,Proxy sample,own,8,0.2,0,3,94,1228800,32
+Running,distance,Proxy sample,own,8,0.2,0,6,56035,1228800,32
+Running,distance,Proxy sample,own,8,0.2,1,0,111240,1228800,32
+Running,distance,Proxy sample,own,8,0.2,1,1,438809,1228800,32
+Running,distance,Proxy sample,own,8,0.2,1,2,80858,1228800,32
+Running,distance,Proxy sample,own,8,0.2,1,3,28244,1228800,32
+Running,distance,Proxy sample,own,8,0.2,1,6,69849,1228800,32
+Running,distance,Proxy sample,own,8,0.2,2,0,4114,1228800,32
+Running,distance,Proxy sample,own,8,0.2,2,1,28755,1228800,32
+Running,distance,Proxy sample,own,8,0.2,2,2,31398,1228800,32
+Running,distance,Proxy sample,own,8,0.2,2,3,33996,1228800,32
+Running,distance,Proxy sample,own,8,0.2,2,6,18137,1228800,32
+Running,distance,Proxy sample,own,8,0.2,3,0,815,1228800,32
+Running,distance,Proxy sample,own,8,0.2,3,1,5841,1228800,32
+Running,distance,Proxy sample,own,8,0.2,3,2,7197,1228800,32
+Running,distance,Proxy sample,own,8,0.2,3,3,42477,1228800,32
+Running,distance,Proxy sample,own,8,0.2,3,6,28370,1228800,32
+Running,distance,Proxy sample,common,8,0.2,0,0,190607,1228800,32
+Running,distance,Proxy sample,common,8,0.2,0,1,51533,1228800,32
+Running,distance,Proxy sample,common,8,0.2,0,2,431,1228800,32
+Running,distance,Proxy sample,common,8,0.2,0,3,94,1228800,32
+Running,distance,Proxy sample,common,8,0.2,0,6,56035,1228800,32
+Running,distance,Proxy sample,common,8,0.2,1,0,111240,1228800,32
+Running,distance,Proxy sample,common,8,0.2,1,1,438809,1228800,32
+Running,distance,Proxy sample,common,8,0.2,1,2,80858,1228800,32
+Running,distance,Proxy sample,common,8,0.2,1,3,28244,1228800,32
+Running,distance,Proxy sample,common,8,0.2,1,6,69849,1228800,32
+Running,distance,Proxy sample,common,8,0.2,2,0,4114,1228800,32
+Running,distance,Proxy sample,common,8,0.2,2,1,28755,1228800,32
+Running,distance,Proxy sample,common,8,0.2,2,2,31398,1228800,32
+Running,distance,Proxy sample,common,8,0.2,2,3,33996,1228800,32
+Running,distance,Proxy sample,common,8,0.2,2,6,18137,1228800,32
+Running,distance,Proxy sample,common,8,0.2,3,0,815,1228800,32
+Running,distance,Proxy sample,common,8,0.2,3,1,5841,1228800,32
+Running,distance,Proxy sample,common,8,0.2,3,2,7197,1228800,32
+Running,distance,Proxy sample,common,8,0.2,3,3,42477,1228800,32
+Running,distance,Proxy sample,common,8,0.2,3,6,28370,1228800,32
+Running,distance,Proxy sample,own,4,0.3,0,0,316814,1736600,65
+Running,distance,Proxy sample,own,4,0.3,0,1,85626,1736600,65
+Running,distance,Proxy sample,own,4,0.3,0,2,3674,1736600,65
+Running,distance,Proxy sample,own,4,0.3,0,3,2152,1736600,65
+Running,distance,Proxy sample,own,4,0.3,0,5,509,1736600,65
+Running,distance,Proxy sample,own,4,0.3,0,6,98325,1736600,65
+Running,distance,Proxy sample,own,4,0.3,1,0,186229,1736600,65
+Running,distance,Proxy sample,own,4,0.3,1,1,426957,1736600,65
+Running,distance,Proxy sample,own,4,0.3,1,2,105618,1736600,65
+Running,distance,Proxy sample,own,4,0.3,1,3,80026,1736600,65
+Running,distance,Proxy sample,own,4,0.3,1,5,445,1736600,65
+Running,distance,Proxy sample,own,4,0.3,1,6,72525,1736600,65
+Running,distance,Proxy sample,own,4,0.3,2,0,12968,1736600,65
+Running,distance,Proxy sample,own,4,0.3,2,1,38228,1736600,65
+Running,distance,Proxy sample,own,4,0.3,2,2,30108,1736600,65
+Running,distance,Proxy sample,own,4,0.3,2,3,54313,1736600,65
+Running,distance,Proxy sample,own,4,0.3,2,5,75,1736600,65
+Running,distance,Proxy sample,own,4,0.3,2,6,14908,1736600,65
+Running,distance,Proxy sample,own,4,0.3,3,0,6285,1736600,65
+Running,distance,Proxy sample,own,4,0.3,3,1,17929,1736600,65
+Running,distance,Proxy sample,own,4,0.3,3,2,12370,1736600,65
+Running,distance,Proxy sample,own,4,0.3,3,3,108978,1736600,65
+Running,distance,Proxy sample,own,4,0.3,3,5,317,1736600,65
+Running,distance,Proxy sample,own,4,0.3,3,6,61221,1736600,65
+Running,distance,Proxy sample,common,4,0.3,0,0,222953,1228800,32
+Running,distance,Proxy sample,common,4,0.3,0,1,68217,1228800,32
+Running,distance,Proxy sample,common,4,0.3,0,2,3285,1228800,32
+Running,distance,Proxy sample,common,4,0.3,0,3,1898,1228800,32
+Running,distance,Proxy sample,common,4,0.3,0,5,1,1228800,32
+Running,distance,Proxy sample,common,4,0.3,0,6,2346,1228800,32
+Running,distance,Proxy sample,common,4,0.3,1,0,173475,1228800,32
+Running,distance,Proxy sample,common,4,0.3,1,1,384374,1228800,32
+Running,distance,Proxy sample,common,4,0.3,1,2,97537,1228800,32
+Running,distance,Proxy sample,common,4,0.3,1,3,70632,1228800,32
+Running,distance,Proxy sample,common,4,0.3,1,5,2,1228800,32
+Running,distance,Proxy sample,common,4,0.3,1,6,2980,1228800,32
+Running,distance,Proxy sample,common,4,0.3,2,0,10980,1228800,32
+Running,distance,Proxy sample,common,4,0.3,2,1,34135,1228800,32
+Running,distance,Proxy sample,common,4,0.3,2,2,24034,1228800,32
+Running,distance,Proxy sample,common,4,0.3,2,3,46432,1228800,32
+Running,distance,Proxy sample,common,4,0.3,2,6,819,1228800,32
+Running,distance,Proxy sample,common,4,0.3,3,0,4261,1228800,32
+Running,distance,Proxy sample,common,4,0.3,3,1,11888,1228800,32
+Running,distance,Proxy sample,common,4,0.3,3,2,9710,1228800,32
+Running,distance,Proxy sample,common,4,0.3,3,3,57548,1228800,32
+Running,distance,Proxy sample,common,4,0.3,3,5,2,1228800,32
+Running,distance,Proxy sample,common,4,0.3,3,6,1291,1228800,32
+Running,distance,Proxy sample,own,6,0.3,0,0,220549,1417300,49
+Running,distance,Proxy sample,own,6,0.3,0,1,64064,1417300,49
+Running,distance,Proxy sample,own,6,0.3,0,2,2510,1417300,49
+Running,distance,Proxy sample,own,6,0.3,0,3,977,1417300,49
+Running,distance,Proxy sample,own,6,0.3,0,5,30,1417300,49
+Running,distance,Proxy sample,own,6,0.3,0,6,91370,1417300,49
+Running,distance,Proxy sample,own,6,0.3,1,0,164777,1417300,49
+Running,distance,Proxy sample,own,6,0.3,1,1,381660,1417300,49
+Running,distance,Proxy sample,own,6,0.3,1,2,97901,1417300,49
+Running,distance,Proxy sample,own,6,0.3,1,3,62576,1417300,49
+Running,distance,Proxy sample,own,6,0.3,1,5,13,1417300,49
+Running,distance,Proxy sample,own,6,0.3,1,6,71973,1417300,49
+Running,distance,Proxy sample,own,6,0.3,2,0,9439,1417300,49
+Running,distance,Proxy sample,own,6,0.3,2,1,32771,1417300,49
+Running,distance,Proxy sample,own,6,0.3,2,2,25173,1417300,49
+Running,distance,Proxy sample,own,6,0.3,2,3,43925,1417300,49
+Running,distance,Proxy sample,own,6,0.3,2,5,1,1417300,49
+Running,distance,Proxy sample,own,6,0.3,2,6,23191,1417300,49
+Running,distance,Proxy sample,own,6,0.3,3,0,3039,1417300,49
+Running,distance,Proxy sample,own,6,0.3,3,1,10183,1417300,49
+Running,distance,Proxy sample,own,6,0.3,3,2,9497,1417300,49
+Running,distance,Proxy sample,own,6,0.3,3,3,56443,1417300,49
+Running,distance,Proxy sample,own,6,0.3,3,5,28,1417300,49
+Running,distance,Proxy sample,own,6,0.3,3,6,45210,1417300,49
+Running,distance,Proxy sample,common,6,0.3,0,0,204625,1228800,32
+Running,distance,Proxy sample,common,6,0.3,0,1,63250,1228800,32
+Running,distance,Proxy sample,common,6,0.3,0,2,2510,1228800,32
+Running,distance,Proxy sample,common,6,0.3,0,3,977,1228800,32
+Running,distance,Proxy sample,common,6,0.3,0,5,1,1228800,32
+Running,distance,Proxy sample,common,6,0.3,0,6,27337,1228800,32
+Running,distance,Proxy sample,common,6,0.3,1,0,162869,1228800,32
+Running,distance,Proxy sample,common,6,0.3,1,1,374665,1228800,32
+Running,distance,Proxy sample,common,6,0.3,1,2,95244,1228800,32
+Running,distance,Proxy sample,common,6,0.3,1,3,62350,1228800,32
+Running,distance,Proxy sample,common,6,0.3,1,5,2,1228800,32
+Running,distance,Proxy sample,common,6,0.3,1,6,33870,1228800,32
+Running,distance,Proxy sample,common,6,0.3,2,0,9265,1228800,32
+Running,distance,Proxy sample,common,6,0.3,2,1,32295,1228800,32
+Running,distance,Proxy sample,common,6,0.3,2,2,23249,1228800,32
+Running,distance,Proxy sample,common,6,0.3,2,3,42766,1228800,32
+Running,distance,Proxy sample,common,6,0.3,2,6,8825,1228800,32
+Running,distance,Proxy sample,common,6,0.3,3,0,2950,1228800,32
+Running,distance,Proxy sample,common,6,0.3,3,1,9748,1228800,32
+Running,distance,Proxy sample,common,6,0.3,3,2,8974,1228800,32
+Running,distance,Proxy sample,common,6,0.3,3,3,49226,1228800,32
+Running,distance,Proxy sample,common,6,0.3,3,5,2,1228800,32
+Running,distance,Proxy sample,common,6,0.3,3,6,13800,1228800,32
+Running,distance,Proxy sample,own,8,0.3,0,0,153964,1228800,32
+Running,distance,Proxy sample,own,8,0.3,0,1,51125,1228800,32
+Running,distance,Proxy sample,own,8,0.3,0,2,1392,1228800,32
+Running,distance,Proxy sample,own,8,0.3,0,3,411,1228800,32
+Running,distance,Proxy sample,own,8,0.3,0,5,1,1228800,32
+Running,distance,Proxy sample,own,8,0.3,0,6,91807,1228800,32
+Running,distance,Proxy sample,own,8,0.3,1,0,133447,1228800,32
+Running,distance,Proxy sample,own,8,0.3,1,1,343648,1228800,32
+Running,distance,Proxy sample,own,8,0.3,1,2,82823,1228800,32
+Running,distance,Proxy sample,own,8,0.3,1,3,48692,1228800,32
+Running,distance,Proxy sample,own,8,0.3,1,5,2,1228800,32
+Running,distance,Proxy sample,own,8,0.3,1,6,120388,1228800,32
+Running,distance,Proxy sample,own,8,0.3,2,0,5841,1228800,32
+Running,distance,Proxy sample,own,8,0.3,2,1,26662,1228800,32
+Running,distance,Proxy sample,own,8,0.3,2,2,20015,1228800,32
+Running,distance,Proxy sample,own,8,0.3,2,3,32908,1228800,32
+Running,distance,Proxy sample,own,8,0.3,2,6,30974,1228800,32
+Running,distance,Proxy sample,own,8,0.3,3,0,1106,1228800,32
+Running,distance,Proxy sample,own,8,0.3,3,1,5783,1228800,32
+Running,distance,Proxy sample,own,8,0.3,3,2,5773,1228800,32
+Running,distance,Proxy sample,own,8,0.3,3,3,29586,1228800,32
+Running,distance,Proxy sample,own,8,0.3,3,5,2,1228800,32
+Running,distance,Proxy sample,own,8,0.3,3,6,42450,1228800,32
+Running,distance,Proxy sample,common,8,0.3,0,0,153964,1228800,32
+Running,distance,Proxy sample,common,8,0.3,0,1,51125,1228800,32
+Running,distance,Proxy sample,common,8,0.3,0,2,1392,1228800,32
+Running,distance,Proxy sample,common,8,0.3,0,3,411,1228800,32
+Running,distance,Proxy sample,common,8,0.3,0,5,1,1228800,32
+Running,distance,Proxy sample,common,8,0.3,0,6,91807,1228800,32
+Running,distance,Proxy sample,common,8,0.3,1,0,133447,1228800,32
+Running,distance,Proxy sample,common,8,0.3,1,1,343648,1228800,32
+Running,distance,Proxy sample,common,8,0.3,1,2,82823,1228800,32
+Running,distance,Proxy sample,common,8,0.3,1,3,48692,1228800,32
+Running,distance,Proxy sample,common,8,0.3,1,5,2,1228800,32
+Running,distance,Proxy sample,common,8,0.3,1,6,120388,1228800,32
+Running,distance,Proxy sample,common,8,0.3,2,0,5841,1228800,32
+Running,distance,Proxy sample,common,8,0.3,2,1,26662,1228800,32
+Running,distance,Proxy sample,common,8,0.3,2,2,20015,1228800,32
+Running,distance,Proxy sample,common,8,0.3,2,3,32908,1228800,32
+Running,distance,Proxy sample,common,8,0.3,2,6,30974,1228800,32
+Running,distance,Proxy sample,common,8,0.3,3,0,1106,1228800,32
+Running,distance,Proxy sample,common,8,0.3,3,1,5783,1228800,32
+Running,distance,Proxy sample,common,8,0.3,3,2,5773,1228800,32
+Running,distance,Proxy sample,common,8,0.3,3,3,29586,1228800,32
+Running,distance,Proxy sample,common,8,0.3,3,5,2,1228800,32
+Running,distance,Proxy sample,common,8,0.3,3,6,42450,1228800,32

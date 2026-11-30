@@ -1,0 +1,12 @@
+original,deduplicated,n,users,ratio_mae,dataset,load_type,unit,configuration,original_label,deduplicated_label
+0,0,3618,38,0.0026452909304975,SoccerMon,srpe,AU,keep_vs_dedup,Reduced Load,Reduced Load
+0,1,40,17,0.0372243877104659,SoccerMon,srpe,AU,keep_vs_dedup,Reduced Load,Stable Load
+1,0,30,15,0.107676818171348,SoccerMon,srpe,AU,keep_vs_dedup,Stable Load,Reduced Load
+1,1,8978,38,0.0045111044579256,SoccerMon,srpe,AU,keep_vs_dedup,Stable Load,Stable Load
+1,2,20,13,0.0825382334371519,SoccerMon,srpe,AU,keep_vs_dedup,Stable Load,Increased Load
+2,1,31,11,0.1220253177185986,SoccerMon,srpe,AU,keep_vs_dedup,Increased Load,Stable Load
+2,2,1134,38,0.0036028736568702,SoccerMon,srpe,AU,keep_vs_dedup,Increased Load,Increased Load
+2,3,6,3,0.1026525548262549,SoccerMon,srpe,AU,keep_vs_dedup,Increased Load,Marked Load Increase
+3,1,1,1,0.2286751361161523,SoccerMon,srpe,AU,keep_vs_dedup,Marked Load Increase,Stable Load
+3,2,17,9,0.1742836345920536,SoccerMon,srpe,AU,keep_vs_dedup,Marked Load Increase,Increased Load
+3,3,1086,36,0.0119048781411382,SoccerMon,srpe,AU,keep_vs_dedup,Marked Load Increase,Marked Load Increase

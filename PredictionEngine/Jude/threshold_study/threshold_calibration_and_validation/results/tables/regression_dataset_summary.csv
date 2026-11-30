@@ -1,0 +1,4 @@
+dataset,split,load_type,configuration,outcome,n,users
+SoccerMon,Development,srpe,training_days,next_fatigue,7789,38
+SoccerMon,Development,srpe,training_days,next_readiness,7792,38
+SoccerMon,Development,srpe,all_days,next_fatigue,10089,38

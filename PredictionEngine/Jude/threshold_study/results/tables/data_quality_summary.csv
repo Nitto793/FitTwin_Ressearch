@@ -1,0 +1,15 @@
+day_state,n,users,mean_assumed_fraction28,dataset,load_type,unit,configuration
+Incomplete Record,6,6,0.3624338624338625,SoccerMon,srpe,AU,whole_dataset
+Training Day,14191,50,0.2883247507664404,SoccerMon,srpe,AU,whole_dataset
+Assumed Rest,10861,50,0.6132141763702941,SoccerMon,srpe,AU,whole_dataset
+Training Day,719,15,0.4139612450964643,PMData,srpe,AU,whole_dataset
+Assumed Rest,1018,15,0.6907720694812269,PMData,srpe,AU,whole_dataset
+Training Day,1205815,37432,0.8402591387344439,Fit20,exercise,seconds,whole_dataset
+Assumed Rest,10097655,29904,0.8947528445501375,Fit20,exercise,seconds,whole_dataset
+Incomplete Record,1945,1643,0.7787956964872289,Fit20,exercise,seconds,whole_dataset
+Training Day,1207760,37488,0.8401601568215336,Fit20,sessions,sessions,whole_dataset
+Assumed Rest,10097655,29904,0.8947528445499342,Fit20,sessions,sessions,whole_dataset
+Training Day,9259153,36412,0.4294541697956057,Running,duration,minutes,whole_dataset
+Assumed Rest,14883831,36231,0.7286390983925711,Running,duration,minutes,whole_dataset
+Training Day,9259153,36412,0.42945416979560685,Running,distance,km,whole_dataset
+Assumed Rest,14883831,36231,0.7286390983925414,Running,distance,km,whole_dataset

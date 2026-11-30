@@ -1,0 +1,9 @@
+{
+  "start": "2026-11-29T15:17:52.945026+00:00",
+  "completed": "2026-11-29T15:17:53.369721+00:00",
+  "sha256": "d5427a2005ae9c69b10683fcbe5ff39c067c4e196945cdcc7f4c2c91a368940a",
+  "matched": 2201,
+  "matched_users": 10,
+  "assigned_users": 10,
+  "training_source": "Frozen Development OLS; no validation intercept"
+}

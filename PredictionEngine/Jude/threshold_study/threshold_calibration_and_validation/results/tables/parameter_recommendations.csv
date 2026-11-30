@@ -1,0 +1,7 @@
+Parameter,Current Value,Proposed Value,Evidence,Validation Result,Recommendation,dataset,split,load_type,configuration
+Strain / Tolerance windows,7 / 28 days,7 / 28 days,Fixed design,Window audit passed,Retain,Cross-study interpretation,See evidence tables,Separate analyses,Step 5 decision
+Estimated Baseline,3 training days,3 training days,Fixed design,Alternative gates outside Step 5,Retain,Cross-study interpretation,See evidence tables,Separate analyses,Step 5 decision
+Full Classification,8 training days,8 training days,New feedback windows sparse,Default evaluated on Holdout,Retain,Cross-study interpretation,See evidence tables,Separate analyses,Step 5 decision
+Preliminary Classification,None,Study 4–7 days separately,Coverage gain for low frequency,Proxy robustness only for Fit20,Consider Changing,Cross-study interpretation,See evidence tables,Separate analyses,Step 5 decision
+Ratio boundaries,0.8 / 1.3 / 1.5,0.8 / 1.3 / 1.5,No 0.05-point improvement,Locked and default predictions coincide,Retain,Cross-study interpretation,See evidence tables,Separate analyses,Step 5 decision
+Low Baseline,20 AU/day,20 provisionally,Almost no observations near 20,Insufficient validation data,Insufficient Evidence,Cross-study interpretation,See evidence tables,Separate analyses,Step 5 decision

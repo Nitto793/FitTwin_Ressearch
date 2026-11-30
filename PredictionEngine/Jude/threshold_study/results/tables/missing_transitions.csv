@@ -1,0 +1,1081 @@
+rate,original,current,n,dataset,load_type,unit,configuration
+0.0,Reduced Load,Reduced Load,3658,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Stable Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Increased Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Marked Load Increase,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Sparse Training History,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Reduced Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Stable Load,9028,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Increased Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Marked Load Increase,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Sparse Training History,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Stable Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Reduced Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Stable Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Increased Load,1171,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Marked Load Increase,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Sparse Training History,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Increased Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Reduced Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Stable Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Increased Load,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Marked Load Increase,1104,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Sparse Training History,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Reduced Load,329617,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Stable Load,30843,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Increased Load,6,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Marked Load Increase,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Sparse Training History,5334,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Reduced Load,57768,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Stable Load,799586,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Increased Load,40825,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Marked Load Increase,2161,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Sparse Training History,2460,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Stable Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Reduced Load,353,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Stable Load,19091,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Increased Load,80228,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Marked Load Increase,16489,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Sparse Training History,939,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Increased Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Reduced Load,67,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Stable Load,2498,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Increased Load,6594,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Marked Load Increase,95888,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Sparse Training History,5353,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Reduced Load,304975,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Stable Load,48837,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Increased Load,48,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Marked Load Increase,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Sparse Training History,11940,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Reduced Load,99425,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Stable Load,719186,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Increased Load,70076,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Marked Load Increase,8418,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Sparse Training History,5695,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Stable Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Reduced Load,1121,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Stable Load,28967,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Increased Load,57573,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Marked Load Increase,27473,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Sparse Training History,1966,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Increased Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Reduced Load,224,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Stable Load,4672,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Increased Load,9685,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Marked Load Increase,84827,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Sparse Training History,10992,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Reduced Load,270286,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Stable Load,66109,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Increased Load,405,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Marked Load Increase,71,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Sparse Training History,28929,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Reduced Load,158202,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Stable Load,597215,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Increased Load,100184,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Marked Load Increase,32404,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Sparse Training History,14795,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Stable Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Reduced Load,3738,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Stable Load,35677,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Increased Load,35283,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Marked Load Increase,37579,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Sparse Training History,4823,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Increased Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Reduced Load,747,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Stable Load,7890,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Increased Load,10275,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Marked Load Increase,67647,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Sparse Training History,23841,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Reduced Load,237802,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Stable Load,72358,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Increased Load,1762,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Marked Load Increase,465,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Sparse Training History,53413,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Reduced Load,199358,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Stable Load,498798,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Increased Load,111005,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Marked Load Increase,62802,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Sparse Training History,30837,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Stable Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Reduced Load,6573,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Stable Load,35434,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Increased Load,25349,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Marked Load Increase,39819,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,No Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Sparse Training History,9925,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Increased Load,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Reduced Load,1531,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Stable Load,9237,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Increased Load,9313,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Marked Load Increase,52079,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Cold Start,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,No Baseline,4,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Sparse Training History,38236,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Low Baseline,0,SoccerMon,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Incomplete Record,0,SoccerMon,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Reduced Load,269,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Stable Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Increased Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Marked Load Increase,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Sparse Training History,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Reduced Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Stable Load,422,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Increased Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Marked Load Increase,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Sparse Training History,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Stable Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Reduced Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Stable Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Increased Load,93,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Marked Load Increase,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Sparse Training History,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Increased Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Reduced Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Stable Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Increased Load,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Marked Load Increase,100,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Sparse Training History,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.0,Marked Load Increase,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Reduced Load,23689,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Stable Load,2016,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Increased Load,0,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Marked Load Increase,0,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Sparse Training History,1195,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Reduced Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Reduced Load,2625,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Stable Load,35729,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Increased Load,2529,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Marked Load Increase,198,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Sparse Training History,1119,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Stable Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Reduced Load,28,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Stable Load,1280,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Increased Load,6436,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Marked Load Increase,1092,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Sparse Training History,464,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Increased Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Reduced Load,5,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Stable Load,188,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Increased Load,420,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Marked Load Increase,8186,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Sparse Training History,1201,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.05,Marked Load Increase,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Reduced Load,21279,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Stable Load,3287,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Increased Load,2,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Marked Load Increase,0,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Sparse Training History,2332,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Reduced Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Reduced Load,4667,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Stable Load,30909,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Increased Load,3771,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Marked Load Increase,599,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Sparse Training History,2254,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Stable Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Reduced Load,97,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Stable Load,1831,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Increased Load,4559,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Marked Load Increase,1985,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Sparse Training History,828,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Increased Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Reduced Load,19,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Stable Load,312,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Increased Load,639,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Marked Load Increase,6991,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Sparse Training History,2039,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.1,Marked Load Increase,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Reduced Load,17620,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Stable Load,4432,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Increased Load,19,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Marked Load Increase,2,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Sparse Training History,4827,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Reduced Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Reduced Load,7060,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Stable Load,23958,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Increased Load,4972,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Marked Load Increase,1840,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Sparse Training History,4370,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Stable Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Reduced Load,263,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Stable Load,2288,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Increased Load,2528,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Marked Load Increase,2602,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Sparse Training History,1619,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Increased Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Reduced Load,59,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Stable Load,510,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Increased Load,685,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Marked Load Increase,5340,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Sparse Training History,3406,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.2,Marked Load Increase,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Reduced Load,14909,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Stable Load,4796,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Increased Load,104,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Marked Load Increase,35,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Sparse Training History,7056,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Reduced Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Reduced Load,8219,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Stable Load,18426,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Increased Load,4905,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Marked Load Increase,3252,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Sparse Training History,7398,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Stable Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Reduced Load,439,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Stable Load,2144,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Increased Load,1675,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Marked Load Increase,2723,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Sparse Training History,2319,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Increased Load,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Reduced Load,123,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Stable Load,681,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Increased Load,630,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Marked Load Increase,4148,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Cold Start,0,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,No Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Sparse Training History,4418,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Low Baseline,0,PMData,srpe,AU,pooled_repetitions
+0.3,Marked Load Increase,Incomplete Record,0,PMData,srpe,AU,pooled_repetitions
+0.0,Reduced Load,Reduced Load,47,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Stable Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Sparse Training History,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Stable Load,562,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Sparse Training History,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Stable Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Stable Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Increased Load,23,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Sparse Training History,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Increased Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Stable Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Marked Load Increase,14,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Sparse Training History,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Marked Load Increase,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Reduced Load,3175,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Stable Load,40,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Sparse Training History,1485,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Reduced Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Reduced Load,131,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Stable Load,36832,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Increased Load,70,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Marked Load Increase,5,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Sparse Training History,19162,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Stable Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Stable Load,19,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Increased Load,1518,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Marked Load Increase,22,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Sparse Training History,741,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Increased Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Stable Load,7,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Increased Load,18,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Marked Load Increase,1034,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Sparse Training History,341,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.05,Marked Load Increase,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Reduced Load,2178,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Stable Load,39,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Sparse Training History,2483,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Reduced Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Reduced Load,174,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Stable Load,24713,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Increased Load,74,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Marked Load Increase,9,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Sparse Training History,31230,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Stable Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Stable Load,29,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Increased Load,1018,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Marked Load Increase,24,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Sparse Training History,1229,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Increased Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Stable Load,9,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Increased Load,18,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Marked Load Increase,756,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Sparse Training History,617,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.1,Marked Load Increase,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Reduced Load,933,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Stable Load,33,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Sparse Training History,3734,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Reduced Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Reduced Load,136,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Stable Load,9818,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Increased Load,52,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Marked Load Increase,13,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Sparse Training History,46181,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Stable Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Stable Load,21,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Increased Load,366,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Marked Load Increase,24,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Sparse Training History,1889,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Increased Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Reduced Load,1,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Stable Load,12,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Increased Load,9,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Marked Load Increase,412,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Sparse Training History,966,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.2,Marked Load Increase,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Reduced Load,360,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Stable Load,17,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Increased Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Marked Load Increase,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Sparse Training History,4323,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Reduced Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Reduced Load,78,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Stable Load,3581,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Increased Load,21,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Marked Load Increase,1,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,No Baseline,4,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Sparse Training History,52515,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Stable Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Stable Load,5,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Increased Load,140,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Marked Load Increase,6,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Sparse Training History,2149,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Increased Load,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Reduced Load,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Stable Load,10,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Increased Load,6,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Marked Load Increase,169,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Cold Start,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,No Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Sparse Training History,1215,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Low Baseline,0,Fit20,exercise,seconds,pooled_repetitions
+0.3,Marked Load Increase,Incomplete Record,0,Fit20,exercise,seconds,pooled_repetitions
+0.0,Reduced Load,Reduced Load,39,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Sparse Training History,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Stable Load,998,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Sparse Training History,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Stable Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Increased Load,50,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Sparse Training History,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Increased Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Marked Load Increase,4,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Sparse Training History,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Marked Load Increase,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Reduced Load,2746,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Sparse Training History,1154,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Reduced Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Reduced Load,88,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Stable Load,65688,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Increased Load,81,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Sparse Training History,33943,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Stable Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Stable Load,77,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Increased Load,3420,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Sparse Training History,1503,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Increased Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Stable Load,6,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Increased Load,45,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Marked Load Increase,309,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Sparse Training History,40,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.05,Marked Load Increase,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Reduced Load,1830,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Sparse Training History,2070,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Reduced Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Reduced Load,130,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Stable Load,42870,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Increased Load,118,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Sparse Training History,56682,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Stable Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Stable Load,103,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Increased Load,2293,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Sparse Training History,2604,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Increased Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Stable Load,6,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Increased Load,81,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Marked Load Increase,236,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Sparse Training History,77,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.1,Marked Load Increase,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Reduced Load,764,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Sparse Training History,3136,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Reduced Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Reduced Load,93,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Stable Load,17003,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Increased Load,116,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Sparse Training History,82588,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Stable Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Stable Load,66,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Increased Load,947,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Sparse Training History,3987,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Increased Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Stable Load,12,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Increased Load,60,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Marked Load Increase,137,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Sparse Training History,191,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.2,Marked Load Increase,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Reduced Load,308,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Stable Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Increased Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Sparse Training History,3592,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Reduced Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Reduced Load,64,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Stable Load,5978,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Increased Load,56,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Sparse Training History,93702,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Stable Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Stable Load,38,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Increased Load,408,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Marked Load Increase,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Sparse Training History,4554,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Increased Load,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Reduced Load,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Stable Load,21,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Increased Load,42,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Marked Load Increase,60,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Cold Start,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,No Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Sparse Training History,277,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Low Baseline,0,Fit20,sessions,sessions,pooled_repetitions
+0.3,Marked Load Increase,Incomplete Record,0,Fit20,sessions,sessions,pooled_repetitions
+0.0,Reduced Load,Reduced Load,6774,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Stable Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Increased Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Marked Load Increase,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Sparse Training History,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Reduced Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Stable Load,13456,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Increased Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Marked Load Increase,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Sparse Training History,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Stable Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Reduced Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Stable Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Increased Load,2424,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Marked Load Increase,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Sparse Training History,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Increased Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Reduced Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Stable Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Increased Load,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Marked Load Increase,2323,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Sparse Training History,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.0,Marked Load Increase,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Reduced Load,602291,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Stable Load,46110,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Increased Load,173,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Marked Load Increase,126,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Sparse Training History,28700,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Reduced Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Reduced Load,82030,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Stable Load,1159686,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Increased Load,67336,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Marked Load Increase,7164,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Sparse Training History,29384,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Stable Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Reduced Load,2301,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Stable Load,30219,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Increased Load,166566,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Marked Load Increase,34321,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Sparse Training History,8993,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Increased Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Reduced Load,1079,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Stable Load,5990,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Increased Load,11055,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Marked Load Increase,199074,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Sparse Training History,15102,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.05,Marked Load Increase,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Reduced Load,539490,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Stable Load,76291,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Increased Load,416,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Marked Load Increase,330,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Sparse Training History,60873,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Reduced Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Reduced Load,142239,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Stable Load,1009083,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Increased Load,111136,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Marked Load Increase,20027,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Sparse Training History,63115,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Stable Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Reduced Load,4758,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Stable Load,45963,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Increased Load,117231,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Marked Load Increase,54482,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Sparse Training History,19966,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Increased Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Reduced Load,2199,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Stable Load,10566,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Increased Load,15994,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Marked Load Increase,172539,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Sparse Training History,31002,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.1,Marked Load Increase,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Reduced Load,439866,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Stable Load,102293,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Increased Load,1532,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Marked Load Increase,658,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Sparse Training History,133051,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Reduced Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Reduced Load,216471,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Stable Load,777471,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Increased Load,149198,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Marked Load Increase,57290,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Sparse Training History,145170,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Stable Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Reduced Load,9628,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Stable Load,53900,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Increased Load,65664,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Marked Load Increase,68651,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Sparse Training History,44557,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Increased Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Reduced Load,4071,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Stable Load,15720,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Increased Load,18177,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Marked Load Increase,129828,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,No Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Sparse Training History,64504,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.2,Marked Load Increase,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Reduced Load,350831,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Stable Load,102952,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Increased Load,3270,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Marked Load Increase,1460,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,No Baseline,2,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Sparse Training History,218885,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.3,Reduced Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Reduced Load,250507,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Stable Load,597020,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Increased Load,146876,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Marked Load Increase,93224,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,No Baseline,3,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Sparse Training History,257970,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.3,Stable Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Reduced Load,13448,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Stable Load,49220,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Increased Load,40211,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Marked Load Increase,65453,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,No Baseline,3,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Sparse Training History,74065,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.3,Increased Load,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Reduced Load,5767,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Stable Load,16784,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Increased Load,14372,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Marked Load Increase,94088,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Cold Start,0,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,No Baseline,2,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Sparse Training History,101287,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Low Baseline,0,Running,duration,minutes,pooled_repetitions
+0.3,Marked Load Increase,Incomplete Record,0,Running,duration,minutes,pooled_repetitions
+0.0,Reduced Load,Reduced Load,6388,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Stable Load,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Increased Load,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Marked Load Increase,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Sparse Training History,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Reduced Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Reduced Load,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Stable Load,14026,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Increased Load,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Marked Load Increase,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Sparse Training History,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Stable Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Reduced Load,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Stable Load,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Increased Load,2449,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Marked Load Increase,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Sparse Training History,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Increased Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Reduced Load,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Stable Load,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Increased Load,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Marked Load Increase,2114,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Cold Start,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,No Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Sparse Training History,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.0,Marked Load Increase,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Reduced Load,565185,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Stable Load,46292,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Increased Load,85,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Marked Load Increase,39,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Sparse Training History,27199,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Reduced Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Reduced Load,84542,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Stable Load,1212911,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Increased Load,67222,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Marked Load Increase,6516,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.05,Stable Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Sparse Training History,31409,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Stable Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Reduced Load,1939,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Stable Load,31733,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Increased Load,168400,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Marked Load Increase,34281,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.05,Increased Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Sparse Training History,8547,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Increased Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Reduced Load,639,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Stable Load,5400,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Increased Load,11084,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Marked Load Increase,179253,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Cold Start,0,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,No Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Sparse Training History,15024,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.05,Marked Load Increase,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Reduced Load,505149,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Stable Load,75349,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Increased Load,240,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Marked Load Increase,100,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Sparse Training History,57962,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Reduced Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Reduced Load,146168,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Stable Load,1057552,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Increased Load,112480,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Marked Load Increase,19285,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.1,Stable Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Sparse Training History,67115,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Stable Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Reduced Load,4230,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Stable Load,48349,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Increased Load,118447,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Marked Load Increase,54631,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.1,Increased Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Sparse Training History,19243,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Increased Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Reduced Load,1403,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Stable Load,9535,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Increased Load,15745,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Marked Load Increase,154081,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Cold Start,0,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,No Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Sparse Training History,30636,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.1,Marked Load Increase,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Reduced Load,409812,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Stable Load,100466,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Increased Load,1060,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Marked Load Increase,298,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Sparse Training History,127164,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Reduced Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Reduced Load,222765,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Stable Load,816784,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Increased Load,153114,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Marked Load Increase,56784,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.2,Stable Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Sparse Training History,153153,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Stable Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Reduced Load,8795,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Stable Load,56417,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Increased Load,66424,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Marked Load Increase,68841,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.2,Increased Load,No Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Sparse Training History,44423,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Increased Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Reduced Load,2684,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Stable Load,14416,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Increased Load,17439,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Marked Load Increase,114319,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Cold Start,0,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,No Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Sparse Training History,62542,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.2,Marked Load Increase,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Reduced Load,325684,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Stable Load,100141,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Increased Load,2698,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Marked Load Increase,858,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,No Baseline,2,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Sparse Training History,209417,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.3,Reduced Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Reduced Load,258432,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Stable Load,627531,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Increased Load,152181,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Marked Load Increase,93483,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.3,Stable Load,No Baseline,3,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Sparse Training History,270970,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.3,Stable Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Reduced Load,12308,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Stable Load,51549,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Increased Load,41284,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Marked Load Increase,64952,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Cold Start,0,Running,distance,km,pooled_repetitions
+0.3,Increased Load,No Baseline,2,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Sparse Training History,74805,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.3,Increased Load,Incomplete Record,0,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Reduced Load,3659,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Stable Load,15060,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Increased Load,13944,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Marked Load Increase,81719,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Cold Start,0,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,No Baseline,3,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Sparse Training History,97015,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Low Baseline,0,Running,distance,km,pooled_repetitions
+0.3,Marked Load Increase,Incomplete Record,0,Running,distance,km,pooled_repetitions

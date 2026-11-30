@@ -1,0 +1,7 @@
+n,users,first_date,last_date,training_days,date28_8,classified,dataset,load_type,unit,configuration,raw_rows,raw_ids,session_rows,valid_sessions,wellness_rows
+25058,50,2020-01-09,2021-12-31,14191.0,19076,18918,SoccerMon,srpe,AU,whole_dataset,16265,50,16265.0,16259.0,17006.0
+1737,15,2019-11-01,2020-03-30,719.0,884,884,PMData,srpe,AU,whole_dataset,783,16,783.0,772.0,1747.0
+11305415,37488,2010-04-09,2018-06-30,1207760.0,6507,6334,Fit20,exercise,seconds,whole_dataset,3675994,80700,1207920.0,1205975.0,
+11305415,37488,2010-04-09,2018-06-30,1207760.0,6507,6507,Fit20,sessions,sessions,whole_dataset,3675994,80700,1207920.0,1207920.0,
+24142984,36412,2019-01-01,2020-12-31,9259153.0,14293934,14293934,Running,duration,minutes,whole_dataset,26617172,36412,,,
+24142984,36412,2019-01-01,2020-12-31,9259153.0,14293934,14293934,Running,distance,km,whole_dataset,26617172,36412,,,

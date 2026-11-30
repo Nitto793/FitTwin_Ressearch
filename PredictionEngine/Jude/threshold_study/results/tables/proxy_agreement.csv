@@ -1,0 +1,8 @@
+band,n,users,agreement,primary_ratio_median,auxiliary_ratio_median,dataset,load_type,unit,configuration
+>2-4,440,91,0.9340909090909091,0.9942196531791907,1.0,Fit20,exercise,seconds,paired_with_sessions
+1-2,3921,193,0.9194083142055598,0.9989110707803993,1.0,Fit20,exercise,seconds,paired_with_sessions
+<1,1973,229,0.9381652306132793,0.9958664546899841,1.0,Fit20,exercise,seconds,paired_with_sessions
+1-2,1825342,8639,0.9109251855268766,1.0068029485091152,1.0125849008741676,Running,duration,minutes,paired_with_distance
+<1,192032,3823,0.9138581069821696,0.9990025289033647,1.0063998990877652,Running,duration,minutes,paired_with_distance
+>2-4,7771090,14983,0.9130855517051019,1.0108225915334927,1.015716553843201,Running,duration,minutes,paired_with_distance
+>4,4505470,6827,0.9308964436562667,1.01381145609481,1.016923315480574,Running,duration,minutes,paired_with_distance

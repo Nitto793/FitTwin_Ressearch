@@ -1,0 +1,16 @@
+dataset,split,load_type,configuration,model,reference,n,users,gain,gain_low,gain_high
+PMData,External,srpe,frozen_transfer,M0,default_M9,333,11,0.021016946817451147,-0.0168824603087303,0.07001700326141647
+PMData,External,srpe,frozen_transfer,M0,M5,333,11,0.017797130381092062,-0.01933818741243159,0.06653803609554797
+PMData,External,srpe,frozen_transfer,M0,M0,333,11,0.0,0.0,0.0
+PMData,External,srpe,frozen_transfer,M5,default_M9,333,11,0.003219816436359087,0.0011505038715668733,0.005475185141986084
+PMData,External,srpe,frozen_transfer,M5,M5,333,11,0.0,0.0,0.0
+PMData,External,srpe,frozen_transfer,M5,M0,333,11,-0.017797130381092062,-0.06653803609554798,0.019338187412431578
+PMData,External,srpe,frozen_transfer,continuous,default_M9,333,11,0.0010958466280298384,-0.0013996144613964401,0.0038660815518745187
+PMData,External,srpe,frozen_transfer,continuous,M5,333,11,-0.0021239698083292484,-0.004473289552051634,0.00028956852692744355
+PMData,External,srpe,frozen_transfer,continuous,M0,333,11,-0.01992110018942131,-0.06947667769938214,0.018124131249721936
+PMData,External,srpe,frozen_transfer,default_M9,default_M9,333,11,0.0,0.0,0.0
+PMData,External,srpe,frozen_transfer,default_M9,M5,333,11,-0.003219816436359087,-0.005475185141986087,-0.0011505038715668736
+PMData,External,srpe,frozen_transfer,default_M9,M0,333,11,-0.021016946817451147,-0.07001700326141647,0.01688246030873025
+PMData,External,srpe,frozen_transfer,locked_M9,default_M9,333,11,0.0,0.0,0.0
+PMData,External,srpe,frozen_transfer,locked_M9,M5,333,11,-0.003219816436359087,-0.005475185141986087,-0.0011505038715668736
+PMData,External,srpe,frozen_transfer,locked_M9,M0,333,11,-0.021016946817451147,-0.07001700326141647,0.01688246030873025

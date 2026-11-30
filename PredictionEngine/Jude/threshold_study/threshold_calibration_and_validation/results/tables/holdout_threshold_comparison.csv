@@ -1,0 +1,16 @@
+dataset,split,load_type,configuration,model,reference,n,users,gain,gain_low,gain_high
+SoccerMon,Holdout,srpe,frozen_transfer,M0,default_M9,2201,10,-0.03486304402255937,-0.09504951279115785,0.01244935758557212
+SoccerMon,Holdout,srpe,frozen_transfer,M0,M5,2201,10,-0.03841017940277339,-0.09764254845602134,0.007910699624302455
+SoccerMon,Holdout,srpe,frozen_transfer,M0,M0,2201,10,0.0,0.0,0.0
+SoccerMon,Holdout,srpe,frozen_transfer,M5,default_M9,2201,10,0.0035471353802140142,0.0020441907054101834,0.0051437103702237155
+SoccerMon,Holdout,srpe,frozen_transfer,M5,M5,2201,10,0.0,0.0,0.0
+SoccerMon,Holdout,srpe,frozen_transfer,M5,M0,2201,10,0.03841017940277339,-0.00791069962430246,0.09764254845602131
+SoccerMon,Holdout,srpe,frozen_transfer,continuous,default_M9,2201,10,0.0019102115069199704,0.0008866446945429496,0.0029453677078240008
+SoccerMon,Holdout,srpe,frozen_transfer,continuous,M5,2201,10,-0.0016369238732940438,-0.0030346643688476866,-0.0003715730383540104
+SoccerMon,Holdout,srpe,frozen_transfer,continuous,M0,2201,10,0.03677325552947934,-0.009855710479065662,0.09639078599574485
+SoccerMon,Holdout,srpe,frozen_transfer,default_M9,default_M9,2201,10,0.0,0.0,0.0
+SoccerMon,Holdout,srpe,frozen_transfer,default_M9,M5,2201,10,-0.0035471353802140142,-0.0051437103702237155,-0.002044190705410184
+SoccerMon,Holdout,srpe,frozen_transfer,default_M9,M0,2201,10,0.03486304402255937,-0.012449357585572128,0.09504951279115785
+SoccerMon,Holdout,srpe,frozen_transfer,locked_M9,default_M9,2201,10,0.0,0.0,0.0
+SoccerMon,Holdout,srpe,frozen_transfer,locked_M9,M5,2201,10,-0.0035471353802140142,-0.0051437103702237155,-0.002044190705410184
+SoccerMon,Holdout,srpe,frozen_transfer,locked_M9,M0,2201,10,0.03486304402255937,-0.012449357585572128,0.09504951279115785

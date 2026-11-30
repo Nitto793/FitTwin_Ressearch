@@ -1,0 +1,16 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pyarrow": "21.0.0",
+    "numba": "0.62.1",
+    "duckdb": "2.0.1",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "statsmodels": "0.14.5",
+    "matplotlib": "3.10.6",
+    "pytest": "8.4.2"
+  }
+}

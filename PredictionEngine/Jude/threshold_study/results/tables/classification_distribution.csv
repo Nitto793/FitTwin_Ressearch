@@ -1,0 +1,45 @@
+status,n,users,dataset,load_type,unit,configuration,status_label
+0,4544,48,SoccerMon,srpe,AU,whole_dataset,Reduced Load
+1,11520,48,SoccerMon,srpe,AU,whole_dataset,Stable Load
+2,1473,48,SoccerMon,srpe,AU,whole_dataset,Increased Load
+3,1381,46,SoccerMon,srpe,AU,whole_dataset,Marked Load Increase
+4,1350,50,SoccerMon,srpe,AU,whole_dataset,Cold Start
+5,2218,26,SoccerMon,srpe,AU,whole_dataset,No Baseline
+6,2414,36,SoccerMon,srpe,AU,whole_dataset,Sparse Training History
+8,158,6,SoccerMon,srpe,AU,whole_dataset,Incomplete Record
+0,269,11,PMData,srpe,AU,whole_dataset,Reduced Load
+1,422,11,PMData,srpe,AU,whole_dataset,Stable Load
+2,93,11,PMData,srpe,AU,whole_dataset,Increased Load
+3,100,11,PMData,srpe,AU,whole_dataset,Marked Load Increase
+4,385,15,PMData,srpe,AU,whole_dataset,Cold Start
+5,30,3,PMData,srpe,AU,whole_dataset,No Baseline
+6,438,9,PMData,srpe,AU,whole_dataset,Sparse Training History
+0,415,124,Fit20,exercise,seconds,whole_dataset,Reduced Load
+1,5533,481,Fit20,exercise,seconds,whole_dataset,Stable Load
+2,239,100,Fit20,exercise,seconds,whole_dataset,Increased Load
+3,147,64,Fit20,exercise,seconds,whole_dataset,Marked Load Increase
+4,778272,37488,Fit20,exercise,seconds,whole_dataset,Cold Start
+5,934556,12459,Fit20,exercise,seconds,whole_dataset,No Baseline
+6,9546449,27001,Fit20,exercise,seconds,whole_dataset,Sparse Training History
+8,39804,1548,Fit20,exercise,seconds,whole_dataset,Incomplete Record
+0,283,95,Fit20,sessions,sessions,whole_dataset,Reduced Load
+1,5844,491,Fit20,sessions,sessions,whole_dataset,Stable Load
+2,341,143,Fit20,sessions,sessions,whole_dataset,Increased Load
+3,39,7,Fit20,sessions,sessions,whole_dataset,Marked Load Increase
+4,778272,37488,Fit20,sessions,sessions,whole_dataset,Cold Start
+5,934556,12459,Fit20,sessions,sessions,whole_dataset,No Baseline
+6,9586080,27006,Fit20,sessions,sessions,whole_dataset,Sparse Training History
+0,3665522,33930,Running,duration,minutes,whole_dataset,Reduced Load
+1,8069111,34035,Running,duration,minutes,whole_dataset,Stable Load
+2,1315986,33403,Running,duration,minutes,whole_dataset,Increased Load
+3,1243315,33412,Running,duration,minutes,whole_dataset,Marked Load Increase
+4,978147,36412,Running,duration,minutes,whole_dataset,Cold Start
+5,2062725,20644,Running,duration,minutes,whole_dataset,No Baseline
+6,6808178,32443,Running,duration,minutes,whole_dataset,Sparse Training History
+0,3545496,33919,Running,distance,km,whole_dataset,Reduced Load
+1,8246277,34046,Running,distance,km,whole_dataset,Stable Load
+2,1320483,33404,Running,distance,km,whole_dataset,Increased Load
+3,1181678,33383,Running,distance,km,whole_dataset,Marked Load Increase
+4,978147,36412,Running,distance,km,whole_dataset,Cold Start
+5,2062725,20644,Running,distance,km,whole_dataset,No Baseline
+6,6808178,32443,Running,distance,km,whole_dataset,Sparse Training History
