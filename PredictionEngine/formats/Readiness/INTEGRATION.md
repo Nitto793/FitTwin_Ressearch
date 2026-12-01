@@ -2,7 +2,7 @@
 
 Keep the FitTwin prototype's existing pages and components. Add score calculation, DeepSeek explanations and assessment questions through the three API endpoints below. Use the standalone demo to try the features and see one possible layout.
 
-The browser calls the FitTwin backend, which sends the user's assessment to the Readiness service. The service holds the DeepSeek key and handles question classification and replies. The frontend displays the results and keeps the recent chat turns.
+The browser calls the FitTwin backend, which sends the user's assessment to the Readiness service. Configure the key Ethan shares in the project group chat on the machine running Readiness. The service classifies questions and returns replies, and the frontend displays the results and keeps the recent chat turns. [DeepSeek setup](README.md#deepseek-access)
 
 ## Start the service
 

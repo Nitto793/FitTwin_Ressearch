@@ -29,28 +29,34 @@ The API returns the research estimate as `research.estimate.standard_score`. See
 
 ## Run the demo locally
 
-Requires Python 3.13. Run the commands for your operating system from the root of this repository.
+Requires Python 3.13. In your terminal, first change to the `FitTwin_Ressearch` repository folder on your machine. Run `git rev-parse --show-toplevel` and check that the path it prints ends in `FitTwin_Ressearch`. Then run the block for your operating system.
 
 ### Start the service on macOS
 
-Check `python3 --version` first. If it points to another version, replace `python3` with `python3.13` on line 2.
+Check `python3 --version` first. If it points to another version, use `python3.13` in the command that creates `.venv`.
 
 ```sh
-cd PredictionEngine/formats/Readiness/service
-test -x .venv/bin/python || python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
+cd PredictionEngine/formats/Readiness/service &&
+(test -x .venv/bin/python || python3 -m venv .venv) &&
+.venv/bin/python -m pip install -r requirements.txt &&
 .venv/bin/python -m uvicorn app:app --host 127.0.0.1 --port 8001
 ```
 
 ### Start the service on Windows (PowerShell)
 
-If your machine uses `python` instead of `py`, check `python --version` and replace `py -3.13` with `python` on line 2.
+If your machine uses `python` instead of `py`, check `python --version` and use `python -m venv .venv` to create the environment.
 
 ```powershell
-Set-Location PredictionEngine/formats/Readiness/service
-if (-not (Test-Path .\.venv\Scripts\python.exe)) { py -3.13 -m venv .venv }
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8001
+& {
+    Set-Location PredictionEngine/formats/Readiness/service -ErrorAction Stop
+    if (-not (Test-Path .\.venv\Scripts\python.exe)) {
+        py -3.13 -m venv .venv
+        if ($LASTEXITCODE -ne 0) { throw 'Could not create the virtual environment.' }
+    }
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    if ($LASTEXITCODE -ne 0) { throw 'Could not install the dependencies.' }
+    .\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8001
+}
 ```
 
 ### Open the demo
@@ -73,7 +79,9 @@ In the demo page, choose a sample and click **Calculate only** to compute the sc
 
 ### DeepSeek access
 
-I (Ethan) have already configured my DeepSeek API key for my local demo. To enable DeepSeek on your machine, set `DEEPSEEK_API_KEY` in the service environment or copy [service/.env.example](service/.env.example) to `service/.env` and add your key.
+I (Ethan) will share my DeepSeek API key in the project group chat. Use that key when you run the demo or connect Readiness to FitTwin.
+
+On the machine running the Readiness service, open `PredictionEngine/formats/Readiness/service/.env`. If the file is missing, run the command for your operating system from the repository root to copy the [template](service/.env.example).
 
 macOS:
 
@@ -86,6 +94,15 @@ Windows (PowerShell):
 ```powershell
 Copy-Item PredictionEngine/formats/Readiness/service/.env.example PredictionEngine/formats/Readiness/service/.env
 ```
+
+In `.env`, replace `PASTE_KEY_FROM_GROUP_CHAT_HERE` with the key from the group chat and save the file.
+
+```dotenv
+DEEPSEEK_API_KEY=PASTE_KEY_FROM_GROUP_CHAT_HERE
+DEEPSEEK_MODEL=deepseek-flash
+```
+
+With the service running, open [its status page](http://127.0.0.1:8001/health). When `deepseek_configured` is `true`, the service has loaded a key. Click **Explain with DeepSeek** in the demo to check that the key works.
 
 If the demo runs out of DeepSeek credits, please let me know. The page shows a notice when you request an explanation or ask a question, and **Calculate only** still works.
 
