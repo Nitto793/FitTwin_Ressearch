@@ -1,0 +1,65 @@
+{
+  "calculation": {
+    "recovery_signals": {
+      "sleep": {"hours": 6.5, "typical_hours": 7.5, "difference_hours": -1},
+      "training_load": {
+        "window_hours": 72,
+        "observed_weighted_load": 345,
+        "typical_weighted_load": 220,
+        "difference": 125,
+        "complete": true,
+        "sessions": 2,
+        "sessions_with_load": 2,
+        "contributions": [
+          {"hours_ago": 24, "duration_minutes": 60, "session_rpe": 8, "weighted_load": 240},
+          {"hours_ago": 48, "duration_minutes": 60, "session_rpe": 7, "weighted_load": 105}
+        ]
+      }
+    },
+    "subjective_readiness": {
+      "estimate": null,
+      "scale": [
+        0,
+        10
+      ],
+      "method": "insufficient_validation",
+      "detail": "The recovery view shows sleep and training load relative to your own records."
+    },
+    "exercise_performance": null,
+    "recent_exercise": null,
+    "research": {
+      "very_short_sleep": false,
+      "very_high_load": false,
+      "load_ratio": 1.5681818181818181,
+      "missing_inputs": [],
+      "missing_averages": [],
+      "estimate": {
+        "baseline": 7,
+        "standard_score": 6.95,
+        "stress_test_score": 6.95,
+        "adjustments": {
+          "sleep": 0,
+          "training_load": -0.0338277429092192,
+          "prior_day_soreness": -0.012782949056260842,
+          "extra_sleep": 0,
+          "extra_load": 0
+        },
+        "imputed_inputs": {},
+        "omitted_inputs": []
+      }
+    },
+    "recorded_context": {"training_load_last_24h": null, "hours_since_last_training": null}
+  },
+  "explanation": {
+    "source": "deepseek",
+    "model": "deepseek-flash",
+    "narrative": {
+      "summary": "Your score is close to usual. Recent workouts made the biggest difference.",
+      "sleep": "You slept a little less than usual, and your sleep made no difference to the score.",
+      "training_load": "You did more training than usual recently. That brought your score down a little.",
+      "prior_day_soreness": "You reported more soreness than normal yesterday. That also brought the score down a little.",
+      "limitation": "The estimate describes how ready you might feel in the morning. Assessing muscle recovery needs separate measurements."
+    },
+    "error": null
+  }
+}

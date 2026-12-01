@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morning readiness | FitTwin</title>
+  <link rel="icon" href="/recovery-assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/recovery-assets/recovery.css">
+  <link rel="stylesheet" href="/recovery-assets/demo.css">
+  <script src="/recovery-assets/shared.js" defer></script>
+  <script src="/recovery-assets/charts.js" defer></script>
+  <script src="/recovery-assets/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="/recovery/demo"><img src="/recovery-assets/mark.svg" alt="" width="28" height="28">FitTwin</a>
+      <nav aria-label="Main navigation">
+        <a href="/recovery/demo" aria-current="page">Morning readiness</a>
+        <a href="/recovery/ask">Ask assessment</a>
+        <a href="/recovery">Training log</a>
+        <a href="/docs">API docs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame">
+    <div class="page-header">
+      <div class="page-title-block">
+        <h1>Morning readiness</h1>
+        <p class="subtitle">See how sleep, training load and soreness adjust your personal baseline.</p>
+      </div>
+      <div class="header-actions">
+        <span class="meta" id="sampleNote">Synthetic record</span>
+        <div class="scenarios" role="group" aria-label="Sample record">
+          <button type="button" data-sample="extreme" aria-pressed="true">Extreme</button>
+          <button type="button" data-sample="regular" aria-pressed="false">Typical</button>
+          <button type="button" data-sample="missing" aria-pressed="false">Missing data</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-grid">
+      <section class="panel input-panel" aria-labelledby="inputHeading">
+        <div class="panel-head">
+          <h2 id="inputHeading"><span class="heading-icon" data-icon="sessions"></span>Input record</h2>
+          <span class="meta">JSON</span>
+        </div>
+        <form id="demoForm">
+          <label class="sr-only" for="demoInput">Input JSON</label>
+          <textarea id="demoInput" aria-describedby="dataNotice" rows="15" spellcheck="false" autocapitalize="off"></textarea>
+          <div class="actions">
+            <button class="primary" type="submit" id="analyzeButton">Explain with DeepSeek</button>
+            <button class="text-button" type="button" id="localButton">Calculate only</button>
+          </div>
+          <p class="subtle" id="dataNotice">Use synthetic data only. DeepSeek receives a numeric summary, not the raw log. API charges may apply.</p>
+          <p id="demoError" class="error" role="alert" hidden></p>
+          <p id="demoStatus" class="subtle" role="status"></p>
+        </form>
+      </section>
+
+      <div class="demo-results">
+        <section class="panel" aria-labelledby="formulaHeading">
+          <div class="panel-head">
+            <h2 id="formulaHeading"><span class="heading-icon" data-icon="readiness"></span>Readiness estimate</h2>
+            <span class="meta">Research formula</span>
+          </div>
+          <p class="subtle" id="formulaEmpty">Run the formula to see how each input changes the score.</p>
+          <p class="notice" id="estimateAssumption" role="status" hidden></p>
+          <div id="formulaResult" hidden>
+            <div id="demoGauge"></div>
+            <div class="demo-contrib-block">
+              <h3 class="subsection-heading">Factor contributions</h3>
+              <div id="demoContribs"></div>
+            </div>
+            <dl class="score-ledger" id="scoreLedger"></dl>
+            <p class="notice" id="stressNote" hidden></p>
+          </div>
+          <details class="missing-data" id="missingData" hidden>
+            <summary>Add missing data</summary>
+            <form id="missingDataForm">
+              <div class="missing-field" id="missingSleep" hidden>
+                <label for="fillSleep">Last night's sleep (hours)</label>
+                <input id="fillSleep" name="sleep" type="number" min="0" max="24" step="any">
+              </div>
+              <div class="missing-field" id="missingSoreness" hidden>
+                <label for="fillSoreness">Yesterday's soreness</label>
+                <select id="fillSoreness" name="soreness">
+                  <option value="">Choose a rating</option>
+                  <option value="1">1 · Much more sore than usual</option>
+                  <option value="2">2 · More sore than usual</option>
+                  <option value="3">3 · About usual</option>
+                  <option value="4">4 · Less sore than usual</option>
+                  <option value="5">5 · Much less sore than usual</option>
+                </select>
+              </div>
+              <fieldset id="missingTraining" hidden>
+                <legend>Workouts in the past 72 hours</legend>
+                <p class="subtle">Fill in what you know. Leave the workout fields blank if you're unsure.</p>
+                <div id="incompleteSessions"></div>
+                <fieldset class="session-fields" id="newSession">
+                  <legend>Add a workout</legend>
+                  <label>End time (local) <input name="endedAt" type="datetime-local"></label>
+                  <label>Duration (minutes) <input name="duration" type="number" min="1" max="1440" step="any"></label>
+                  <label>Effort (0 to 10) <input name="effort" type="number" min="0" max="10" step="any"></label>
+                </fieldset>
+                <label class="missing-check" id="confirmRest"><input name="rest" type="checkbox"> I didn't train in the past 72 hours</label>
+                <label class="missing-check" id="confirmComplete"><input name="complete" type="checkbox"> All workouts for this period are now logged</label>
+              </fieldset>
+              <p class="error" id="missingDataError" role="alert" hidden></p>
+              <button class="primary" type="submit">Save and recalculate</button>
+            </form>
+          </details>
+          <details class="formula-details">
+            <summary>How the formula works</summary>
+            <div class="formula-copy">
+              <p>The formula estimates how ready you might feel, not whether your muscles have recovered. It starts at your historical average, adds the adjustments below and limits the result to 0 to 10. Yesterday's readiness rating is not a separate input.</p>
+              <p><strong>Sleep:</strong> -0.35 x max(0, usual hours - last night's hours - 1.5).</p>
+              <p><strong>Load:</strong> -0.02706 x (weighted load - usual load) / 100. Each session contributes minutes x perceived effort (RPE). Its weight halves every 24 hours over a 72-hour window.</p>
+              <p><strong>Soreness:</strong> -0.01278 x max(0, 3 - yesterday's PMData rating). A higher rating means less soreness.</p>
+              <p>When one factor is missing, the estimate uses your usual value. If your logged workouts already exceed your usual amount, it uses that total as a minimum.</p>
+              <p>The experimental stress test applies extra deductions below 4 hours of sleep and above the higher of 3 x usual load or usual load + 300. These extra penalties have not been validated.</p>
+            </div>
+          </details>
+        </section>
+
+        <section class="panel" aria-labelledby="analysisHeading">
+          <div class="panel-head">
+            <h2 id="analysisHeading"><span class="heading-icon" data-icon="ask"></span>DeepSeek explanation</h2>
+            <span class="meta" id="modelLabel"></span>
+          </div>
+          <div id="modelOutput" class="narrative">
+            <p class="subtle">Choose "Explain with DeepSeek" to see what shaped this score.</p>
+          </div>
+          <div class="handoff-bar">
+            <p class="subtle">Explore what moved this score or test sleep changes on the interactive assessment page.</p>
+            <a class="primary handoff-link" id="askPageLink" href="/recovery/ask">Ask about this assessment<span class="heading-icon" data-icon="arrowRight"></span></a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <details class="raw-panel" id="rawPanel" hidden>
+      <summary>Full JSON response</summary>
+      <pre id="rawResponse" tabindex="0"></pre>
+    </details>
+    <footer><span>FitTwin recovery research</span><span>Research prototype</span></footer>
+  </main>
+  <script id="initial" type="application/json">__SAMPLE_RECORDS__</script>
+</body>
+</html>

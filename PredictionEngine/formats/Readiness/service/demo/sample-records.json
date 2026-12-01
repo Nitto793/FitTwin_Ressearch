@@ -1,0 +1,56 @@
+{
+  "sleep_hours": 6.5,
+  "personal_baseline": {
+    "days": 60,
+    "sleep_hours": 7.5,
+    "weighted_load_72h": 220
+  },
+  "training_history": {
+    "as_of": "2026-11-24T10:00:00+08:00",
+    "complete": true,
+    "sessions": [
+      {
+        "ended_at": "2026-11-23T10:00:00+08:00",
+        "duration_minutes": 60,
+        "session_rpe": 8
+      },
+      {
+        "ended_at": "2026-11-22T10:00:00+08:00",
+        "duration_minutes": 60,
+        "session_rpe": 7
+      }
+    ]
+  },
+  "last_bout": {
+    "exercise": "barbell_bench_press",
+    "hours_since_end": 24,
+    "work_set_rir": [
+      2,
+      1,
+      0
+    ]
+  },
+  "lift": {
+    "exercise": "Barbell bench press",
+    "as_of": "2026-11-24T10:00:00+08:00",
+    "target_load_kg": 60,
+    "observed_reps": 6,
+    "history": [
+      {
+        "recorded_at": "2026-11-05T10:00:00+08:00",
+        "load_kg": 60,
+        "reps": 8
+      },
+      {
+        "recorded_at": "2026-11-12T10:00:00+08:00",
+        "load_kg": 60,
+        "reps": 8
+      },
+      {
+        "recorded_at": "2026-11-19T10:00:00+08:00",
+        "load_kg": 60,
+        "reps": 9
+      }
+    ]
+  }
+}
