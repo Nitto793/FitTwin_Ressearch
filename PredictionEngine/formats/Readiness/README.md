@@ -10,7 +10,7 @@ R_{\text{raw}} &= R_{\text{avg}}
   - 0.35 \cdot \max\!\left(0,\, S_{\text{avg}} - S - 1.5\right) \\
   &\quad - 0.02706219432737536 \cdot \frac{L - L_{\text{avg}}}{100} \\
   &\quad - 0.012782949056260842 \cdot \max(0,\, 3 - P) \\[6pt]
-R &= \operatorname{round}\!\left(\min\!\left(10,\, \max(0,\, R_{\text{raw}})\right),\, 2\right) \\[6pt]
+R &= \mathrm{round}\!\left(\min\!\left(10,\, \max(0,\, R_{\text{raw}})\right),\, 2\right) \\[6pt]
 L &= \sum_{i \in W_{72}} m_i \cdot \text{RPE}_i \cdot 0.5^{\,h_i / 24}
 \end{aligned}
 ```
